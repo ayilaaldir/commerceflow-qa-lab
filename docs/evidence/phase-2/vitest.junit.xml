@@ -1,0 +1,48 @@
+<testsuites name="vitest tests" tests="21" failures="0" errors="0" time="2.2216275">
+    <testsuite name="apps/api/test/pricing.test.ts" timestamp="2026-11-27T06:16:57.873Z" tests="9" failures="0" errors="0" skipped="0" time="0.0059708">
+        <testcase classname="apps/api/test/pricing.test.ts" name="Integer IDR pricing &gt; UNIT-PRICE-001 has zero balances for an empty cart" time="0.0021467">
+        </testcase>
+        <testcase classname="apps/api/test/pricing.test.ts" name="Integer IDR pricing &gt; UNIT-PRICE-002 applies the shipping threshold after discount including its exact boundary" time="0.0003458">
+        </testcase>
+        <testcase classname="apps/api/test/pricing.test.ts" name="Integer IDR pricing &gt; UNIT-PRICE-003 caps percentage discounts and keeps the unit snapshots in whole IDR" time="0.0001102">
+        </testcase>
+        <testcase classname="apps/api/test/pricing.test.ts" name="Integer IDR pricing &gt; UNIT-PRICE-004 floors fractional rupiah on the eligible category subtotal only" time="0.0001095">
+        </testcase>
+        <testcase classname="apps/api/test/pricing.test.ts" name="Integer IDR pricing &gt; UNIT-PRICE-005 requires the minimum spend in the eligible category" time="0.0007121">
+        </testcase>
+        <testcase classname="apps/api/test/pricing.test.ts" name="Integer IDR pricing &gt; UNIT-PRICE-006 clamps oversized fixed discounts to eligible merchandise" time="0.0001338">
+        </testcase>
+        <testcase classname="apps/api/test/pricing.test.ts" name="Integer IDR pricing &gt; UNIT-PRICE-007 accepts the expiration day and rejects the next day" time="0.0002233">
+        </testcase>
+        <testcase classname="apps/api/test/pricing.test.ts" name="Integer IDR pricing &gt; UNIT-PRICE-008 aggregates eligible lines before rounding" time="0.0001189">
+        </testcase>
+        <testcase classname="apps/api/test/pricing.test.ts" name="Integer IDR pricing &gt; UNIT-PRICE-009 accepts the exact minimum while excluding other categories from the discount" time="0.0001408">
+        </testcase>
+    </testsuite>
+    <testsuite name="apps/api/test/store.test.ts" timestamp="2026-11-27T06:16:57.877Z" tests="12" failures="0" errors="0" skipped="0" time="2.2156567">
+        <testcase classname="apps/api/test/store.test.ts" name="API and SQLite baseline &gt; INT-STORE-001 authenticates, rejects duplicates, validates input and invalidates logout" time="0.3028649">
+        </testcase>
+        <testcase classname="apps/api/test/store.test.ts" name="API and SQLite baseline &gt; INT-STORE-002 filters, sorts and pages deterministic products and returns empty matches" time="0.1476971">
+        </testcase>
+        <testcase classname="apps/api/test/store.test.ts" name="API and SQLite baseline &gt; INT-STORE-003 uses server prices and enforces quantity, stock and removal" time="0.1618296">
+        </testcase>
+        <testcase classname="apps/api/test/store.test.ts" name="API and SQLite baseline &gt; INT-STORE-004 rejects expired, unknown and below-minimum discounts; revalidates edited carts" time="0.1533128">
+        </testcase>
+        <testcase classname="apps/api/test/store.test.ts" name="API and SQLite baseline &gt; INT-STORE-005 commits snapshots and authoritative totals once across duplicate requests" time="0.1589881">
+        </testcase>
+        <testcase classname="apps/api/test/store.test.ts" name="API and SQLite baseline &gt; INT-STORE-006 records a decline once while leaving stock and the cart intact" time="0.1401989">
+        </testcase>
+        <testcase classname="apps/api/test/store.test.ts" name="API and SQLite baseline &gt; INT-STORE-007 requires authentication, delivery and a current quote before committing" time="0.1913194">
+        </testcase>
+        <testcase classname="apps/api/test/store.test.ts" name="API and SQLite baseline &gt; INT-STORE-008 enforces backend roles and ownership while allowing inventory and order administration" time="0.2036802">
+        </testcase>
+        <testcase classname="apps/api/test/store.test.ts" name="API and SQLite baseline &gt; INT-STORE-009 allows only one buyer to purchase the last unit" time="0.227932">
+        </testcase>
+        <testcase classname="apps/api/test/store.test.ts" name="API and SQLite baseline &gt; INT-STORE-010 rolls back an interrupted multi-line order without losing stock or cart data" time="0.1401483">
+        </testcase>
+        <testcase classname="apps/api/test/store.test.ts" name="API and SQLite baseline &gt; INT-STORE-011 seeds a second clean store identically and preserves an existing store on reseed" time="0.2083208">
+        </testcase>
+        <testcase classname="apps/api/test/store.test.ts" name="API and SQLite baseline &gt; INT-STORE-012 scopes matching retry keys to separate buyers" time="0.1777574">
+        </testcase>
+    </testsuite>
+</testsuites>

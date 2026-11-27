@@ -1,0 +1,107 @@
+[
+  {
+    "id": "UNIT-PRICE-001",
+    "requirements": ["DATA-001"],
+    "expected": "No merchandise, discount, shipping or final charge."
+  },
+  {
+    "id": "UNIT-PRICE-002",
+    "requirements": ["DATA-001", "DISC-002"],
+    "expected": "Shipping changes at the exact post-discount threshold."
+  },
+  {
+    "id": "UNIT-PRICE-003",
+    "requirements": ["DISC-002", "DATA-001"],
+    "expected": "The capped discount leaves an integer total of 800000."
+  },
+  {
+    "id": "UNIT-PRICE-004",
+    "requirements": ["DISC-002", "DATA-001"],
+    "expected": "Only eligible amounts contribute and the percentage rounds down."
+  },
+  {
+    "id": "UNIT-PRICE-005",
+    "requirements": ["DISC-002"],
+    "expected": "Ineligible merchandise does not satisfy the minimum."
+  },
+  {
+    "id": "UNIT-PRICE-006",
+    "requirements": ["DISC-003"],
+    "expected": "The discount cannot exceed eligible merchandise."
+  },
+  {
+    "id": "UNIT-PRICE-007",
+    "requirements": ["DISC-001"],
+    "expected": "The last valid day succeeds and the next day rejects."
+  },
+  {
+    "id": "UNIT-PRICE-008",
+    "requirements": ["DISC-002", "DATA-001"],
+    "expected": "Two small lines earn three rupiah in aggregate."
+  },
+  {
+    "id": "UNIT-PRICE-009",
+    "requirements": ["DISC-002"],
+    "expected": "Exactly 100000 eligible rupiah earns the percentage discount."
+  },
+  {
+    "id": "INT-STORE-001",
+    "requirements": ["AUTH-001", "AUTH-002"],
+    "expected": "The session identifies the user, duplicates fail and logout invalidates access."
+  },
+  {
+    "id": "INT-STORE-002",
+    "requirements": ["CAT-001", "CAT-002"],
+    "expected": "Matching products appear in price order and an unrelated term returns zero."
+  },
+  {
+    "id": "INT-STORE-003",
+    "requirements": ["CART-001", "CART-002", "CART-003"],
+    "expected": "Invalid mutations fail and removing the last item yields zero balance."
+  },
+  {
+    "id": "INT-STORE-004",
+    "requirements": ["DISC-001", "DISC-002"],
+    "expected": "An ineligible coupon prevents checkout."
+  },
+  {
+    "id": "INT-STORE-005",
+    "requirements": ["ORD-002", "ORD-004", "DATA-001", "DATA-003"],
+    "expected": "One order, payment and retry record reconcile with the stock change."
+  },
+  {
+    "id": "INT-STORE-006",
+    "requirements": ["ORD-003", "DATA-002"],
+    "expected": "A declined retry writes one attempt and preserves the cart and stock."
+  },
+  {
+    "id": "INT-STORE-007",
+    "requirements": ["ORD-001", "CART-003"],
+    "expected": "Invalid delivery, absent session and a stale quote prevent commitment."
+  },
+  {
+    "id": "INT-STORE-008",
+    "requirements": ["AUTH-003", "ORD-006", "DATA-002"],
+    "expected": "Administrative writes enforce role and customer order detail enforces ownership."
+  },
+  {
+    "id": "INT-STORE-009",
+    "requirements": ["ORD-005", "DATA-002"],
+    "expected": "Only one buyer commits the last unit and stock reaches zero."
+  },
+  {
+    "id": "INT-STORE-010",
+    "requirements": ["ORD-002", "DATA-002", "DATA-003"],
+    "expected": "An interrupted transaction restores cart and all original stock."
+  },
+  {
+    "id": "INT-STORE-011",
+    "requirements": ["CAT-002"],
+    "expected": "Independent seeds match and reseeding preserves existing stock."
+  },
+  {
+    "id": "INT-STORE-012",
+    "requirements": ["ORD-004", "ORD-006"],
+    "expected": "The same retry key across buyers yields two independent orders."
+  }
+]

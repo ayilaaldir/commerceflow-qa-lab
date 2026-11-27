@@ -1,0 +1,47 @@
+{
+  "executedAt": "2026-11-27T07:57:14.481Z",
+  "browser": "159.0.8154.6",
+  "staticSubpath": "/commerceflow-qa-lab/",
+  "desktop": [
+    1440,
+    1050
+  ],
+  "mobile": [
+    [
+      390,
+      844
+    ],
+    [
+      360,
+      780
+    ]
+  ],
+  "views": 8,
+  "screenshots": 3,
+  "accessibility": [
+    {
+      "name": "desktop overview",
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "desktop executions",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "name": "desktop performance",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "name": "390px mobile overview",
+      "violations": [],
+      "incomplete": []
+    }
+  ]
+}

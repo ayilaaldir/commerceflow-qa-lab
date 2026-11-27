@@ -1,0 +1,662 @@
+[
+  {
+    "id": "AUTH-001",
+    "statement": "Valid credentials permit login.",
+    "risk": "high",
+    "automated": [
+      "API-AUTH-001",
+      "API-AUTH-002",
+      "API-AUTH-004",
+      "API-AUTH-005",
+      "E2E-AUTH-001",
+      "E2E-AUTH-002",
+      "E2E-AUTH-003",
+      "E2E-AUTH-004",
+      "E2E-AUTH-005",
+      "E2E-AUTH-008",
+      "E2E-ORD-001",
+      "INT-STORE-001"
+    ],
+    "manualWalkthroughSteps": [
+      2
+    ],
+    "passing": [
+      "API-AUTH-001",
+      "API-AUTH-002",
+      "API-AUTH-004",
+      "API-AUTH-005",
+      "E2E-AUTH-001",
+      "E2E-AUTH-002",
+      "E2E-AUTH-003",
+      "E2E-AUTH-004",
+      "E2E-AUTH-005",
+      "E2E-AUTH-008",
+      "E2E-ORD-001",
+      "INT-STORE-001"
+    ],
+    "failing": [],
+    "unavailable": [],
+    "evidence": "all mapped cases passed",
+    "disposition": "verified within mapped scenarios",
+    "remaining": null
+  },
+  {
+    "id": "AUTH-002",
+    "statement": "Duplicate registration is rejected.",
+    "risk": "high",
+    "automated": [
+      "API-AUTH-003",
+      "API-AUTH-004",
+      "E2E-AUTH-005",
+      "E2E-AUTH-006",
+      "E2E-AUTH-007",
+      "INT-STORE-001"
+    ],
+    "manualWalkthroughSteps": [
+      2
+    ],
+    "passing": [
+      "API-AUTH-003",
+      "API-AUTH-004",
+      "E2E-AUTH-005",
+      "E2E-AUTH-006",
+      "E2E-AUTH-007",
+      "INT-STORE-001"
+    ],
+    "failing": [],
+    "unavailable": [],
+    "evidence": "all mapped cases passed",
+    "disposition": "verified within mapped scenarios",
+    "remaining": null
+  },
+  {
+    "id": "AUTH-003",
+    "statement": "Customers cannot access administrative resources.",
+    "risk": "critical",
+    "automated": [
+      "API-ADMIN-001",
+      "API-AUTHZ-001",
+      "API-AUTHZ-002",
+      "E2E-ADMIN-001",
+      "E2E-ADMIN-003",
+      "INT-STORE-008"
+    ],
+    "manualWalkthroughSteps": [
+      6
+    ],
+    "passing": [
+      "API-AUTHZ-001",
+      "API-AUTHZ-002",
+      "API-ADMIN-001",
+      "E2E-ADMIN-001",
+      "E2E-ADMIN-003",
+      "INT-STORE-008"
+    ],
+    "failing": [],
+    "unavailable": [],
+    "evidence": "all mapped cases passed",
+    "disposition": "verified within mapped scenarios",
+    "remaining": null
+  },
+  {
+    "id": "CAT-001",
+    "statement": "Product search returns matching products.",
+    "risk": "medium",
+    "automated": [
+      "API-CAT-003",
+      "API-CAT-004",
+      "E2E-CAT-002",
+      "E2E-CAT-003",
+      "E2E-CAT-004",
+      "INT-STORE-002"
+    ],
+    "manualWalkthroughSteps": [
+      1
+    ],
+    "passing": [
+      "API-CAT-003",
+      "API-CAT-004",
+      "E2E-CAT-002",
+      "E2E-CAT-003",
+      "E2E-CAT-004",
+      "INT-STORE-002"
+    ],
+    "failing": [],
+    "unavailable": [],
+    "evidence": "all mapped cases passed",
+    "disposition": "verified within mapped scenarios",
+    "remaining": null
+  },
+  {
+    "id": "CAT-002",
+    "statement": "Filtering and sorting produce correct results.",
+    "risk": "medium",
+    "automated": [
+      "API-CAT-001",
+      "API-CAT-002",
+      "API-CAT-005",
+      "API-CAT-006",
+      "API-CAT-007",
+      "E2E-CAT-001",
+      "E2E-CAT-005",
+      "E2E-CAT-006",
+      "E2E-CAT-007",
+      "E2E-CAT-008",
+      "INT-STORE-002",
+      "INT-STORE-011"
+    ],
+    "manualWalkthroughSteps": [
+      1
+    ],
+    "passing": [
+      "API-CAT-001",
+      "API-CAT-002",
+      "API-CAT-005",
+      "API-CAT-006",
+      "API-CAT-007",
+      "E2E-CAT-001",
+      "E2E-CAT-005",
+      "E2E-CAT-006",
+      "E2E-CAT-007",
+      "E2E-CAT-008",
+      "INT-STORE-002",
+      "INT-STORE-011"
+    ],
+    "failing": [],
+    "unavailable": [],
+    "evidence": "all mapped cases passed",
+    "disposition": "verified within mapped scenarios",
+    "remaining": null
+  },
+  {
+    "id": "CART-001",
+    "statement": "Quantities must be positive integers within the per-product maximum.",
+    "risk": "high",
+    "automated": [
+      "API-CART-003",
+      "API-CART-004",
+      "API-CART-006",
+      "E2E-CART-001",
+      "E2E-CART-002",
+      "E2E-CART-005",
+      "INT-STORE-003"
+    ],
+    "manualWalkthroughSteps": [
+      3,
+      7
+    ],
+    "passing": [
+      "API-CART-003",
+      "API-CART-004",
+      "API-CART-006",
+      "E2E-CART-001",
+      "E2E-CART-002",
+      "E2E-CART-005",
+      "INT-STORE-003"
+    ],
+    "failing": [],
+    "unavailable": [],
+    "evidence": "all mapped cases passed",
+    "disposition": "verified within mapped scenarios",
+    "remaining": null
+  },
+  {
+    "id": "CART-002",
+    "statement": "Quantities cannot exceed available stock.",
+    "risk": "high",
+    "automated": [
+      "API-CART-005",
+      "API-ORD-009",
+      "E2E-ADMIN-001",
+      "E2E-CART-004",
+      "E2E-CAT-009",
+      "INT-STORE-003"
+    ],
+    "manualWalkthroughSteps": [
+      7
+    ],
+    "passing": [
+      "API-CART-005",
+      "API-ORD-009",
+      "E2E-ADMIN-001",
+      "E2E-CART-004",
+      "E2E-CAT-009",
+      "INT-STORE-003"
+    ],
+    "failing": [],
+    "unavailable": [],
+    "evidence": "all mapped cases passed",
+    "disposition": "verified within mapped scenarios",
+    "remaining": null
+  },
+  {
+    "id": "CART-003",
+    "statement": "Totals use authoritative product prices.",
+    "risk": "critical",
+    "automated": [
+      "API-CART-001",
+      "API-CART-002",
+      "API-CART-006",
+      "API-CART-007",
+      "API-CART-008",
+      "API-CAT-002",
+      "API-ORD-001",
+      "API-ORD-007",
+      "E2E-CART-001",
+      "E2E-CART-002",
+      "E2E-CART-003",
+      "E2E-CAT-002",
+      "E2E-ORD-001",
+      "INT-STORE-003",
+      "INT-STORE-007"
+    ],
+    "manualWalkthroughSteps": [
+      3
+    ],
+    "passing": [
+      "API-CART-001",
+      "API-CART-002",
+      "API-CART-006",
+      "API-CART-007",
+      "API-CART-008",
+      "API-CAT-002",
+      "API-ORD-001",
+      "API-ORD-007",
+      "E2E-CART-001",
+      "E2E-CART-002",
+      "E2E-CART-003",
+      "E2E-CAT-002",
+      "E2E-ORD-001",
+      "INT-STORE-003",
+      "INT-STORE-007"
+    ],
+    "failing": [],
+    "unavailable": [],
+    "evidence": "all mapped cases passed",
+    "disposition": "verified within mapped scenarios",
+    "remaining": null
+  },
+  {
+    "id": "DISC-001",
+    "statement": "Invalid and expired discounts are rejected.",
+    "risk": "high",
+    "automated": [
+      "API-DISC-001",
+      "E2E-DISC-001",
+      "INT-STORE-004",
+      "UNIT-PRICE-007"
+    ],
+    "manualWalkthroughSteps": [
+      3
+    ],
+    "passing": [
+      "API-DISC-001",
+      "E2E-DISC-001",
+      "UNIT-PRICE-007",
+      "INT-STORE-004"
+    ],
+    "failing": [],
+    "unavailable": [],
+    "evidence": "all mapped cases passed",
+    "disposition": "verified within mapped scenarios",
+    "remaining": null
+  },
+  {
+    "id": "DISC-002",
+    "statement": "Discount caps, minimums and eligibility rules are enforced.",
+    "risk": "high",
+    "automated": [
+      "API-CART-007",
+      "API-DISC-001",
+      "E2E-DISC-002",
+      "E2E-DISC-003",
+      "E2E-DISC-004",
+      "E2E-ORD-001",
+      "INT-STORE-004",
+      "UNIT-PRICE-002",
+      "UNIT-PRICE-003",
+      "UNIT-PRICE-004",
+      "UNIT-PRICE-005",
+      "UNIT-PRICE-008",
+      "UNIT-PRICE-009"
+    ],
+    "manualWalkthroughSteps": [
+      3,
+      7
+    ],
+    "passing": [
+      "API-CART-007",
+      "API-DISC-001",
+      "E2E-ORD-001",
+      "E2E-DISC-002",
+      "E2E-DISC-003",
+      "E2E-DISC-004",
+      "UNIT-PRICE-002",
+      "UNIT-PRICE-003",
+      "UNIT-PRICE-004",
+      "UNIT-PRICE-005",
+      "UNIT-PRICE-008",
+      "UNIT-PRICE-009",
+      "INT-STORE-004"
+    ],
+    "failing": [],
+    "unavailable": [],
+    "evidence": "all mapped cases passed",
+    "disposition": "verified within mapped scenarios",
+    "remaining": null
+  },
+  {
+    "id": "DISC-003",
+    "statement": "Discounts cannot produce negative totals.",
+    "risk": "high",
+    "automated": [
+      "UNIT-PRICE-006"
+    ],
+    "manualWalkthroughSteps": [],
+    "passing": [
+      "UNIT-PRICE-006"
+    ],
+    "failing": [],
+    "unavailable": [],
+    "evidence": "all mapped cases passed",
+    "disposition": "verified within mapped scenarios",
+    "remaining": null
+  },
+  {
+    "id": "ORD-001",
+    "statement": "Checkout requires an authenticated customer and valid delivery information.",
+    "risk": "high",
+    "automated": [
+      "API-AUTH-005",
+      "API-AUTHZ-001",
+      "API-ORD-002",
+      "API-ORD-003",
+      "API-ORD-007",
+      "E2E-ORD-002",
+      "E2E-ORD-003",
+      "E2E-ORD-005",
+      "INT-STORE-007"
+    ],
+    "manualWalkthroughSteps": [
+      4
+    ],
+    "passing": [
+      "API-AUTH-005",
+      "API-AUTHZ-001",
+      "API-ORD-002",
+      "API-ORD-003",
+      "API-ORD-007",
+      "E2E-ORD-002",
+      "E2E-ORD-003",
+      "E2E-ORD-005",
+      "INT-STORE-007"
+    ],
+    "failing": [],
+    "unavailable": [],
+    "evidence": "all mapped cases passed",
+    "disposition": "verified within mapped scenarios",
+    "remaining": null
+  },
+  {
+    "id": "ORD-002",
+    "statement": "Successful orders deduct correct stock.",
+    "risk": "critical",
+    "automated": [
+      "API-ORD-001",
+      "API-ORD-005",
+      "API-ORD-009",
+      "E2E-ORD-001",
+      "E2E-ORD-004",
+      "INT-STORE-005",
+      "INT-STORE-010"
+    ],
+    "manualWalkthroughSteps": [
+      5
+    ],
+    "passing": [
+      "API-ORD-001",
+      "API-ORD-005",
+      "API-ORD-009",
+      "E2E-ORD-004",
+      "E2E-ORD-001",
+      "INT-STORE-005",
+      "INT-STORE-010"
+    ],
+    "failing": [],
+    "unavailable": [],
+    "evidence": "all mapped cases passed",
+    "disposition": "verified within mapped scenarios",
+    "remaining": null
+  },
+  {
+    "id": "ORD-003",
+    "statement": "Failed payments do not deduct inventory.",
+    "risk": "critical",
+    "automated": [
+      "API-ORD-004",
+      "E2E-ORD-004",
+      "INT-STORE-006"
+    ],
+    "manualWalkthroughSteps": [
+      4
+    ],
+    "passing": [
+      "API-ORD-004",
+      "E2E-ORD-004",
+      "INT-STORE-006"
+    ],
+    "failing": [],
+    "unavailable": [],
+    "evidence": "all mapped cases passed",
+    "disposition": "verified within mapped scenarios",
+    "remaining": null
+  },
+  {
+    "id": "ORD-004",
+    "statement": "Duplicate checkout requests do not create duplicate orders.",
+    "risk": "critical",
+    "automated": [
+      "API-ORD-005",
+      "API-ORD-006",
+      "API-ORD-008",
+      "INT-STORE-005",
+      "INT-STORE-012"
+    ],
+    "manualWalkthroughSteps": [
+      8
+    ],
+    "passing": [
+      "API-ORD-005",
+      "API-ORD-006",
+      "API-ORD-008",
+      "INT-STORE-005",
+      "INT-STORE-012"
+    ],
+    "failing": [],
+    "unavailable": [],
+    "evidence": "all mapped cases passed",
+    "disposition": "partial",
+    "remaining": "Browser recovery after losing the committed HTTP response awaits a dedicated regression scenario."
+  },
+  {
+    "id": "ORD-005",
+    "statement": "Concurrent checkout cannot oversell inventory.",
+    "risk": "critical",
+    "automated": [
+      "INT-STORE-009"
+    ],
+    "manualWalkthroughSteps": [],
+    "passing": [
+      "INT-STORE-009"
+    ],
+    "failing": [],
+    "unavailable": [],
+    "evidence": "all mapped cases passed",
+    "disposition": "partial",
+    "remaining": "The preserved baseline exercises competing buyers. Broader multi-process scheduling belongs to Phase 3."
+  },
+  {
+    "id": "ORD-006",
+    "statement": "Customers can only access their own orders.",
+    "risk": "critical",
+    "automated": [
+      "API-AUTHZ-001",
+      "API-AUTHZ-003",
+      "API-CART-008",
+      "E2E-AUTH-008",
+      "E2E-ORD-001",
+      "INT-STORE-008",
+      "INT-STORE-012"
+    ],
+    "manualWalkthroughSteps": [
+      5,
+      6
+    ],
+    "passing": [
+      "API-AUTHZ-001",
+      "API-AUTHZ-003",
+      "API-CART-008",
+      "E2E-AUTH-008",
+      "E2E-ORD-001",
+      "INT-STORE-008",
+      "INT-STORE-012"
+    ],
+    "failing": [],
+    "unavailable": [],
+    "evidence": "all mapped cases passed",
+    "disposition": "verified within mapped scenarios",
+    "remaining": null
+  },
+  {
+    "id": "DATA-001",
+    "statement": "Monetary totals remain consistent.",
+    "risk": "critical",
+    "automated": [
+      "API-CART-001",
+      "API-CART-006",
+      "API-ORD-001",
+      "API-ORD-004",
+      "E2E-CART-002",
+      "E2E-CART-003",
+      "E2E-DISC-002",
+      "E2E-DISC-004",
+      "E2E-ORD-001",
+      "INT-STORE-005",
+      "UNIT-PRICE-001",
+      "UNIT-PRICE-002",
+      "UNIT-PRICE-003",
+      "UNIT-PRICE-004",
+      "UNIT-PRICE-008"
+    ],
+    "manualWalkthroughSteps": [
+      3,
+      5
+    ],
+    "passing": [
+      "API-CART-001",
+      "API-CART-006",
+      "API-ORD-001",
+      "API-ORD-004",
+      "E2E-CART-002",
+      "E2E-CART-003",
+      "E2E-ORD-001",
+      "E2E-DISC-002",
+      "E2E-DISC-004",
+      "UNIT-PRICE-001",
+      "UNIT-PRICE-002",
+      "UNIT-PRICE-003",
+      "UNIT-PRICE-004",
+      "UNIT-PRICE-008",
+      "INT-STORE-005"
+    ],
+    "failing": [],
+    "unavailable": [],
+    "evidence": "all mapped cases passed",
+    "disposition": "verified within mapped scenarios",
+    "remaining": null
+  },
+  {
+    "id": "DATA-002",
+    "statement": "Inventory cannot become negative.",
+    "risk": "critical",
+    "automated": [
+      "API-ADMIN-001",
+      "API-ADMIN-002",
+      "API-AUTHZ-002",
+      "API-CART-005",
+      "API-ORD-001",
+      "API-ORD-004",
+      "API-ORD-009",
+      "E2E-ADMIN-001",
+      "E2E-ADMIN-002",
+      "E2E-ORD-004",
+      "INT-STORE-006",
+      "INT-STORE-008",
+      "INT-STORE-009",
+      "INT-STORE-010"
+    ],
+    "manualWalkthroughSteps": [
+      6,
+      7
+    ],
+    "passing": [
+      "API-AUTHZ-002",
+      "API-ADMIN-001",
+      "API-ADMIN-002",
+      "API-CART-005",
+      "API-ORD-001",
+      "API-ORD-004",
+      "API-ORD-009",
+      "E2E-ADMIN-001",
+      "E2E-ADMIN-002",
+      "E2E-ORD-004",
+      "INT-STORE-006",
+      "INT-STORE-008",
+      "INT-STORE-009",
+      "INT-STORE-010"
+    ],
+    "failing": [],
+    "unavailable": [],
+    "evidence": "all mapped cases passed",
+    "disposition": "partial",
+    "remaining": "Concurrent inventory edits and purchases have only bounded examples in the current suite."
+  },
+  {
+    "id": "DATA-003",
+    "statement": "Order records and order items remain consistent.",
+    "risk": "critical",
+    "automated": [
+      "API-ADMIN-001",
+      "API-AUTHZ-003",
+      "API-ORD-001",
+      "API-ORD-003",
+      "API-ORD-005",
+      "API-ORD-006",
+      "E2E-ORD-001",
+      "E2E-ORD-005",
+      "INT-STORE-005",
+      "INT-STORE-010"
+    ],
+    "manualWalkthroughSteps": [
+      5,
+      8
+    ],
+    "passing": [
+      "API-AUTHZ-003",
+      "API-ADMIN-001",
+      "API-ORD-001",
+      "API-ORD-003",
+      "API-ORD-005",
+      "API-ORD-006",
+      "E2E-ORD-005",
+      "E2E-ORD-001",
+      "INT-STORE-005",
+      "INT-STORE-010"
+    ],
+    "failing": [],
+    "unavailable": [],
+    "evidence": "all mapped cases passed",
+    "disposition": "verified within mapped scenarios",
+    "remaining": null
+  }
+]

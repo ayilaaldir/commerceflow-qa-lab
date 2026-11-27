@@ -1,0 +1,1038 @@
+{
+  "schemaVersion": 1,
+  "run": "2026-11-27T06-43-38-833Z-gate-120a53bf",
+  "metrics": {
+    "total": 20,
+    "mapped": 20,
+    "withPassing": 20,
+    "fullyVerified": 20,
+    "partial": 0,
+    "critical": 10,
+    "criticalPassing": 10,
+    "criticalFullyVerified": 10
+  },
+  "requirements": [
+    {
+      "id": "AUTH-001",
+      "statement": "Valid credentials permit login.",
+      "risk": "high",
+      "automated": [
+        "API-AUTH-001",
+        "API-AUTH-002",
+        "API-AUTH-004",
+        "API-AUTH-005",
+        "E2E-AUTH-001",
+        "E2E-AUTH-002",
+        "E2E-AUTH-003",
+        "E2E-AUTH-004",
+        "E2E-AUTH-005",
+        "E2E-AUTH-008",
+        "E2E-ORD-001",
+        "INT-STORE-001"
+      ],
+      "relatedAudits": [
+        "A11Y-LOGIN-001"
+      ],
+      "levels": [
+        "API",
+        "UI/E2E",
+        "Integration"
+      ],
+      "manualWalkthroughSteps": [
+        2
+      ],
+      "passing": [
+        "API-AUTH-001",
+        "API-AUTH-002",
+        "API-AUTH-004",
+        "API-AUTH-005",
+        "E2E-AUTH-001",
+        "E2E-AUTH-002",
+        "E2E-AUTH-003",
+        "E2E-AUTH-004",
+        "E2E-AUTH-005",
+        "E2E-AUTH-008",
+        "E2E-ORD-001",
+        "INT-STORE-001"
+      ],
+      "failing": [],
+      "missing": [],
+      "scopeGates": [],
+      "status": "fully verified within documented scope",
+      "defectIds": [],
+      "evidenceSources": [
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json",
+        "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json",
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+      ]
+    },
+    {
+      "id": "AUTH-002",
+      "statement": "Duplicate registration is rejected.",
+      "risk": "high",
+      "automated": [
+        "API-AUTH-003",
+        "API-AUTH-004",
+        "E2E-AUTH-005",
+        "E2E-AUTH-006",
+        "E2E-AUTH-007",
+        "INT-STORE-001"
+      ],
+      "relatedAudits": [],
+      "levels": [
+        "API",
+        "UI/E2E",
+        "Integration"
+      ],
+      "manualWalkthroughSteps": [
+        2
+      ],
+      "passing": [
+        "API-AUTH-003",
+        "API-AUTH-004",
+        "E2E-AUTH-005",
+        "E2E-AUTH-006",
+        "E2E-AUTH-007",
+        "INT-STORE-001"
+      ],
+      "failing": [],
+      "missing": [],
+      "scopeGates": [],
+      "status": "fully verified within documented scope",
+      "defectIds": [],
+      "evidenceSources": [
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json",
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+      ]
+    },
+    {
+      "id": "AUTH-003",
+      "statement": "Customers cannot access administrative resources.",
+      "risk": "critical",
+      "automated": [
+        "API-ADMIN-001",
+        "API-AUTHZ-001",
+        "API-AUTHZ-002",
+        "E2E-ADMIN-001",
+        "E2E-ADMIN-003",
+        "INT-STORE-008"
+      ],
+      "relatedAudits": [],
+      "levels": [
+        "API",
+        "UI/E2E",
+        "Integration"
+      ],
+      "manualWalkthroughSteps": [
+        6
+      ],
+      "passing": [
+        "API-AUTHZ-001",
+        "API-AUTHZ-002",
+        "API-ADMIN-001",
+        "E2E-ADMIN-001",
+        "E2E-ADMIN-003",
+        "INT-STORE-008"
+      ],
+      "failing": [],
+      "missing": [],
+      "scopeGates": [],
+      "status": "fully verified within documented scope",
+      "defectIds": [],
+      "evidenceSources": [
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json",
+        "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json",
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+      ]
+    },
+    {
+      "id": "CAT-001",
+      "statement": "Product search returns matching products.",
+      "risk": "medium",
+      "automated": [
+        "API-CAT-003",
+        "API-CAT-004",
+        "E2E-CAT-002",
+        "E2E-CAT-003",
+        "E2E-CAT-004",
+        "INT-STORE-002",
+        "MOB-SHOP-001"
+      ],
+      "relatedAudits": [
+        "A11Y-CATALOG-001",
+        "A11Y-DETAIL-001"
+      ],
+      "levels": [
+        "API",
+        "UI/E2E",
+        "Integration",
+        "Mobile"
+      ],
+      "manualWalkthroughSteps": [
+        1
+      ],
+      "passing": [
+        "API-CAT-003",
+        "API-CAT-004",
+        "E2E-CAT-002",
+        "E2E-CAT-003",
+        "E2E-CAT-004",
+        "MOB-SHOP-001",
+        "INT-STORE-002"
+      ],
+      "failing": [],
+      "missing": [],
+      "scopeGates": [],
+      "status": "fully verified within documented scope",
+      "defectIds": [
+        "A11Y-001",
+        "A11Y-002",
+        "A11Y-003"
+      ],
+      "evidenceSources": [
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json",
+        "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json",
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+      ]
+    },
+    {
+      "id": "CAT-002",
+      "statement": "Filtering and sorting produce correct results.",
+      "risk": "medium",
+      "automated": [
+        "API-CAT-001",
+        "API-CAT-002",
+        "API-CAT-005",
+        "API-CAT-006",
+        "API-CAT-007",
+        "E2E-CAT-001",
+        "E2E-CAT-005",
+        "E2E-CAT-006",
+        "E2E-CAT-007",
+        "E2E-CAT-008",
+        "INT-STORE-002",
+        "INT-STORE-011"
+      ],
+      "relatedAudits": [],
+      "levels": [
+        "API",
+        "UI/E2E",
+        "Integration"
+      ],
+      "manualWalkthroughSteps": [
+        1
+      ],
+      "passing": [
+        "API-CAT-001",
+        "API-CAT-002",
+        "API-CAT-005",
+        "API-CAT-006",
+        "API-CAT-007",
+        "E2E-CAT-001",
+        "E2E-CAT-005",
+        "E2E-CAT-006",
+        "E2E-CAT-007",
+        "E2E-CAT-008",
+        "INT-STORE-002",
+        "INT-STORE-011"
+      ],
+      "failing": [],
+      "missing": [],
+      "scopeGates": [],
+      "status": "fully verified within documented scope",
+      "defectIds": [],
+      "evidenceSources": [
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json",
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+      ]
+    },
+    {
+      "id": "CART-001",
+      "statement": "Quantities must be positive integers within the per-product maximum.",
+      "risk": "high",
+      "automated": [
+        "API-BOUND-003",
+        "API-CART-003",
+        "API-CART-004",
+        "API-CART-006",
+        "E2E-CART-001",
+        "E2E-CART-002",
+        "E2E-CART-005",
+        "INT-STORE-003"
+      ],
+      "relatedAudits": [],
+      "levels": [
+        "API",
+        "UI/E2E",
+        "Integration"
+      ],
+      "manualWalkthroughSteps": [
+        3,
+        7
+      ],
+      "passing": [
+        "API-CART-003",
+        "API-CART-004",
+        "API-CART-006",
+        "E2E-CART-001",
+        "E2E-CART-002",
+        "E2E-CART-005",
+        "API-BOUND-003",
+        "INT-STORE-003"
+      ],
+      "failing": [],
+      "missing": [],
+      "scopeGates": [],
+      "status": "fully verified within documented scope",
+      "defectIds": [],
+      "evidenceSources": [
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json",
+        "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json",
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+      ]
+    },
+    {
+      "id": "CART-002",
+      "statement": "Quantities cannot exceed available stock.",
+      "risk": "high",
+      "automated": [
+        "API-CART-005",
+        "API-ORD-009",
+        "E2E-ADMIN-001",
+        "E2E-CART-004",
+        "E2E-CAT-009",
+        "INT-STORE-003"
+      ],
+      "relatedAudits": [],
+      "levels": [
+        "API",
+        "UI/E2E",
+        "Integration"
+      ],
+      "manualWalkthroughSteps": [
+        7
+      ],
+      "passing": [
+        "API-CART-005",
+        "API-ORD-009",
+        "E2E-ADMIN-001",
+        "E2E-CART-004",
+        "E2E-CAT-009",
+        "INT-STORE-003"
+      ],
+      "failing": [],
+      "missing": [],
+      "scopeGates": [],
+      "status": "fully verified within documented scope",
+      "defectIds": [],
+      "evidenceSources": [
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json",
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+      ]
+    },
+    {
+      "id": "CART-003",
+      "statement": "Totals use authoritative product prices.",
+      "risk": "critical",
+      "automated": [
+        "API-BOUND-003",
+        "API-CART-001",
+        "API-CART-002",
+        "API-CART-006",
+        "API-CART-007",
+        "API-CART-008",
+        "API-CAT-002",
+        "API-ORD-001",
+        "API-ORD-007",
+        "E2E-CART-001",
+        "E2E-CART-002",
+        "E2E-CART-003",
+        "E2E-CAT-002",
+        "E2E-ORD-001",
+        "INT-STORE-003",
+        "INT-STORE-007",
+        "MOB-SHOP-001"
+      ],
+      "relatedAudits": [
+        "A11Y-CART-001"
+      ],
+      "levels": [
+        "API",
+        "UI/E2E",
+        "Integration",
+        "Mobile"
+      ],
+      "manualWalkthroughSteps": [
+        3
+      ],
+      "passing": [
+        "API-CART-001",
+        "API-CART-002",
+        "API-CART-006",
+        "API-CART-007",
+        "API-CART-008",
+        "API-CAT-002",
+        "API-ORD-001",
+        "API-ORD-007",
+        "E2E-CART-001",
+        "E2E-CART-002",
+        "E2E-CART-003",
+        "E2E-CAT-002",
+        "E2E-ORD-001",
+        "API-BOUND-003",
+        "MOB-SHOP-001",
+        "INT-STORE-003",
+        "INT-STORE-007"
+      ],
+      "failing": [],
+      "missing": [],
+      "scopeGates": [],
+      "status": "fully verified within documented scope",
+      "defectIds": [
+        "A11Y-001"
+      ],
+      "evidenceSources": [
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json",
+        "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json",
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+      ]
+    },
+    {
+      "id": "DISC-001",
+      "statement": "Invalid and expired discounts are rejected.",
+      "risk": "high",
+      "automated": [
+        "API-DISC-001",
+        "E2E-DISC-001",
+        "INT-STORE-004",
+        "UNIT-PRICE-007"
+      ],
+      "relatedAudits": [],
+      "levels": [
+        "API",
+        "UI/E2E",
+        "Integration",
+        "Unit"
+      ],
+      "manualWalkthroughSteps": [
+        3
+      ],
+      "passing": [
+        "API-DISC-001",
+        "E2E-DISC-001",
+        "UNIT-PRICE-007",
+        "INT-STORE-004"
+      ],
+      "failing": [],
+      "missing": [],
+      "scopeGates": [],
+      "status": "fully verified within documented scope",
+      "defectIds": [],
+      "evidenceSources": [
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json",
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+      ]
+    },
+    {
+      "id": "DISC-002",
+      "statement": "Discount caps, minimums and eligibility rules are enforced.",
+      "risk": "high",
+      "automated": [
+        "API-CART-007",
+        "API-DISC-001",
+        "E2E-DISC-002",
+        "E2E-DISC-003",
+        "E2E-DISC-004",
+        "E2E-ORD-001",
+        "INT-STORE-004",
+        "REG-DISC-001",
+        "UNIT-PRICE-002",
+        "UNIT-PRICE-003",
+        "UNIT-PRICE-004",
+        "UNIT-PRICE-005",
+        "UNIT-PRICE-008",
+        "UNIT-PRICE-009"
+      ],
+      "relatedAudits": [],
+      "levels": [
+        "API",
+        "UI/E2E",
+        "Integration",
+        "Regression",
+        "Unit"
+      ],
+      "manualWalkthroughSteps": [
+        3,
+        7
+      ],
+      "passing": [
+        "API-CART-007",
+        "API-DISC-001",
+        "E2E-ORD-001",
+        "E2E-DISC-002",
+        "E2E-DISC-003",
+        "E2E-DISC-004",
+        "REG-DISC-001",
+        "UNIT-PRICE-002",
+        "UNIT-PRICE-003",
+        "UNIT-PRICE-004",
+        "UNIT-PRICE-005",
+        "UNIT-PRICE-008",
+        "UNIT-PRICE-009",
+        "INT-STORE-004"
+      ],
+      "failing": [],
+      "missing": [],
+      "scopeGates": [],
+      "status": "fully verified within documented scope",
+      "defectIds": [
+        "SEED-001"
+      ],
+      "evidenceSources": [
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json",
+        "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json",
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+      ]
+    },
+    {
+      "id": "DISC-003",
+      "statement": "Discounts cannot produce negative totals.",
+      "risk": "high",
+      "automated": [
+        "UNIT-PRICE-006"
+      ],
+      "relatedAudits": [],
+      "levels": [
+        "Unit"
+      ],
+      "manualWalkthroughSteps": [],
+      "passing": [
+        "UNIT-PRICE-006"
+      ],
+      "failing": [],
+      "missing": [],
+      "scopeGates": [],
+      "status": "fully verified within documented scope",
+      "defectIds": [],
+      "evidenceSources": [
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+      ]
+    },
+    {
+      "id": "ORD-001",
+      "statement": "Checkout requires an authenticated customer and valid delivery information.",
+      "risk": "high",
+      "automated": [
+        "API-AUTH-005",
+        "API-AUTHZ-001",
+        "API-ORD-002",
+        "API-ORD-003",
+        "API-ORD-007",
+        "E2E-ORD-002",
+        "E2E-ORD-003",
+        "E2E-ORD-005",
+        "INT-STORE-007",
+        "MOB-SHOP-001"
+      ],
+      "relatedAudits": [
+        "A11Y-CHECKOUT-001"
+      ],
+      "levels": [
+        "API",
+        "UI/E2E",
+        "Integration",
+        "Mobile"
+      ],
+      "manualWalkthroughSteps": [
+        4
+      ],
+      "passing": [
+        "API-AUTH-005",
+        "API-AUTHZ-001",
+        "API-ORD-002",
+        "API-ORD-003",
+        "API-ORD-007",
+        "E2E-ORD-002",
+        "E2E-ORD-003",
+        "E2E-ORD-005",
+        "MOB-SHOP-001",
+        "INT-STORE-007"
+      ],
+      "failing": [],
+      "missing": [],
+      "scopeGates": [],
+      "status": "fully verified within documented scope",
+      "defectIds": [],
+      "evidenceSources": [
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json",
+        "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json",
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+      ]
+    },
+    {
+      "id": "ORD-002",
+      "statement": "Successful orders deduct correct stock.",
+      "risk": "critical",
+      "automated": [
+        "API-BOUND-002",
+        "API-ORD-001",
+        "API-ORD-005",
+        "API-ORD-009",
+        "CONC-IDEMP-001",
+        "CONC-INV-002",
+        "CONC-ORD-001",
+        "CONC-ORD-002",
+        "CONC-ORD-003",
+        "E2E-ORD-001",
+        "E2E-ORD-004",
+        "E2E-RECOVERY-001",
+        "E2E-RECOVERY-002",
+        "INT-STORE-005",
+        "INT-STORE-010",
+        "MOB-SHOP-001",
+        "REG-STOCK-001"
+      ],
+      "relatedAudits": [
+        "A11Y-RECEIPT-001"
+      ],
+      "levels": [
+        "API",
+        "Concurrency",
+        "UI/E2E",
+        "Integration",
+        "Mobile",
+        "Regression"
+      ],
+      "manualWalkthroughSteps": [
+        5
+      ],
+      "passing": [
+        "API-ORD-001",
+        "API-ORD-005",
+        "API-ORD-009",
+        "E2E-ORD-004",
+        "E2E-ORD-001",
+        "CONC-ORD-001",
+        "CONC-ORD-002",
+        "CONC-ORD-003",
+        "CONC-INV-002",
+        "CONC-IDEMP-001",
+        "E2E-RECOVERY-001",
+        "E2E-RECOVERY-002",
+        "API-BOUND-002",
+        "MOB-SHOP-001",
+        "REG-STOCK-001",
+        "INT-STORE-005",
+        "INT-STORE-010"
+      ],
+      "failing": [],
+      "missing": [],
+      "scopeGates": [],
+      "status": "fully verified within documented scope",
+      "defectIds": [
+        "SEED-003"
+      ],
+      "evidenceSources": [
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json",
+        "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json",
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+      ]
+    },
+    {
+      "id": "ORD-003",
+      "statement": "Failed payments do not deduct inventory.",
+      "risk": "critical",
+      "automated": [
+        "API-BOUND-001",
+        "API-ORD-004",
+        "E2E-ORD-004",
+        "INT-STORE-006"
+      ],
+      "relatedAudits": [],
+      "levels": [
+        "API",
+        "UI/E2E",
+        "Integration"
+      ],
+      "manualWalkthroughSteps": [
+        4
+      ],
+      "passing": [
+        "API-ORD-004",
+        "E2E-ORD-004",
+        "API-BOUND-001",
+        "INT-STORE-006"
+      ],
+      "failing": [],
+      "missing": [],
+      "scopeGates": [],
+      "status": "fully verified within documented scope",
+      "defectIds": [],
+      "evidenceSources": [
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json",
+        "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json",
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+      ]
+    },
+    {
+      "id": "ORD-004",
+      "statement": "Duplicate checkout requests do not create duplicate orders.",
+      "risk": "critical",
+      "automated": [
+        "API-BOUND-001",
+        "API-BOUND-002",
+        "API-ORD-005",
+        "API-ORD-006",
+        "API-ORD-008",
+        "CONC-IDEMP-001",
+        "E2E-RECOVERY-001",
+        "E2E-RECOVERY-002",
+        "INT-STORE-005",
+        "INT-STORE-012",
+        "REG-IDEMP-001"
+      ],
+      "relatedAudits": [],
+      "levels": [
+        "API",
+        "Concurrency",
+        "UI/E2E",
+        "Integration",
+        "Regression"
+      ],
+      "manualWalkthroughSteps": [
+        8
+      ],
+      "passing": [
+        "API-ORD-005",
+        "API-ORD-006",
+        "API-ORD-008",
+        "CONC-IDEMP-001",
+        "E2E-RECOVERY-001",
+        "E2E-RECOVERY-002",
+        "API-BOUND-001",
+        "API-BOUND-002",
+        "REG-IDEMP-001",
+        "INT-STORE-005",
+        "INT-STORE-012"
+      ],
+      "failing": [],
+      "missing": [],
+      "scopeGates": [
+        "E2E-RECOVERY-001",
+        "E2E-RECOVERY-002",
+        "API-BOUND-001",
+        "CONC-IDEMP-001"
+      ],
+      "status": "fully verified within documented scope",
+      "defectIds": [
+        "SEED-002"
+      ],
+      "evidenceSources": [
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json",
+        "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json",
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+      ]
+    },
+    {
+      "id": "ORD-005",
+      "statement": "Concurrent checkout cannot oversell inventory.",
+      "risk": "critical",
+      "automated": [
+        "CONC-INV-002",
+        "CONC-ORD-001",
+        "CONC-ORD-002",
+        "CONC-ORD-003",
+        "INT-STORE-009"
+      ],
+      "relatedAudits": [],
+      "levels": [
+        "Concurrency",
+        "Integration"
+      ],
+      "manualWalkthroughSteps": [],
+      "passing": [
+        "CONC-ORD-001",
+        "CONC-ORD-002",
+        "CONC-ORD-003",
+        "CONC-INV-002",
+        "INT-STORE-009"
+      ],
+      "failing": [],
+      "missing": [],
+      "scopeGates": [
+        "CONC-ORD-001",
+        "CONC-ORD-002",
+        "CONC-ORD-003"
+      ],
+      "status": "fully verified within documented scope",
+      "defectIds": [],
+      "evidenceSources": [
+        "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json",
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+      ]
+    },
+    {
+      "id": "ORD-006",
+      "statement": "Customers can only access their own orders.",
+      "risk": "critical",
+      "automated": [
+        "API-AUTHZ-001",
+        "API-AUTHZ-003",
+        "API-CART-008",
+        "E2E-AUTH-008",
+        "E2E-ORD-001",
+        "INT-STORE-008",
+        "INT-STORE-012"
+      ],
+      "relatedAudits": [],
+      "levels": [
+        "API",
+        "UI/E2E",
+        "Integration"
+      ],
+      "manualWalkthroughSteps": [
+        5,
+        6
+      ],
+      "passing": [
+        "API-AUTHZ-001",
+        "API-AUTHZ-003",
+        "API-CART-008",
+        "E2E-AUTH-008",
+        "E2E-ORD-001",
+        "INT-STORE-008",
+        "INT-STORE-012"
+      ],
+      "failing": [],
+      "missing": [],
+      "scopeGates": [],
+      "status": "fully verified within documented scope",
+      "defectIds": [],
+      "evidenceSources": [
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json",
+        "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json",
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+      ]
+    },
+    {
+      "id": "DATA-001",
+      "statement": "Monetary totals remain consistent.",
+      "risk": "critical",
+      "automated": [
+        "API-CART-001",
+        "API-CART-006",
+        "API-ORD-001",
+        "API-ORD-004",
+        "E2E-CART-002",
+        "E2E-CART-003",
+        "E2E-DISC-002",
+        "E2E-DISC-004",
+        "E2E-ORD-001",
+        "INT-STORE-005",
+        "REG-DISC-001",
+        "UNIT-PRICE-001",
+        "UNIT-PRICE-002",
+        "UNIT-PRICE-003",
+        "UNIT-PRICE-004",
+        "UNIT-PRICE-008"
+      ],
+      "relatedAudits": [],
+      "levels": [
+        "API",
+        "UI/E2E",
+        "Integration",
+        "Regression",
+        "Unit"
+      ],
+      "manualWalkthroughSteps": [
+        3,
+        5
+      ],
+      "passing": [
+        "API-CART-001",
+        "API-CART-006",
+        "API-ORD-001",
+        "API-ORD-004",
+        "E2E-CART-002",
+        "E2E-CART-003",
+        "E2E-ORD-001",
+        "E2E-DISC-002",
+        "E2E-DISC-004",
+        "REG-DISC-001",
+        "UNIT-PRICE-001",
+        "UNIT-PRICE-002",
+        "UNIT-PRICE-003",
+        "UNIT-PRICE-004",
+        "UNIT-PRICE-008",
+        "INT-STORE-005"
+      ],
+      "failing": [],
+      "missing": [],
+      "scopeGates": [],
+      "status": "fully verified within documented scope",
+      "defectIds": [
+        "SEED-001"
+      ],
+      "evidenceSources": [
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json",
+        "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json",
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+      ]
+    },
+    {
+      "id": "DATA-002",
+      "statement": "Inventory cannot become negative.",
+      "risk": "critical",
+      "automated": [
+        "API-ADMIN-001",
+        "API-ADMIN-002",
+        "API-AUTHZ-002",
+        "API-BOUND-002",
+        "API-CART-005",
+        "API-ORD-001",
+        "API-ORD-004",
+        "API-ORD-009",
+        "CONC-INV-001",
+        "CONC-INV-002",
+        "CONC-ORD-001",
+        "CONC-ORD-002",
+        "CONC-ORD-003",
+        "E2E-ADMIN-001",
+        "E2E-ADMIN-002",
+        "E2E-ORD-004",
+        "E2E-RECOVERY-001",
+        "E2E-RECOVERY-002",
+        "INT-STORE-006",
+        "INT-STORE-008",
+        "INT-STORE-009",
+        "INT-STORE-010",
+        "REG-STOCK-001"
+      ],
+      "relatedAudits": [
+        "A11Y-ADMIN-001"
+      ],
+      "levels": [
+        "API",
+        "Concurrency",
+        "UI/E2E",
+        "Integration",
+        "Regression"
+      ],
+      "manualWalkthroughSteps": [
+        6,
+        7
+      ],
+      "passing": [
+        "API-AUTHZ-002",
+        "API-ADMIN-001",
+        "API-ADMIN-002",
+        "API-CART-005",
+        "API-ORD-001",
+        "API-ORD-004",
+        "API-ORD-009",
+        "E2E-ADMIN-001",
+        "E2E-ADMIN-002",
+        "E2E-ORD-004",
+        "CONC-ORD-001",
+        "CONC-ORD-002",
+        "CONC-ORD-003",
+        "CONC-INV-001",
+        "CONC-INV-002",
+        "E2E-RECOVERY-001",
+        "E2E-RECOVERY-002",
+        "API-BOUND-002",
+        "REG-STOCK-001",
+        "INT-STORE-006",
+        "INT-STORE-008",
+        "INT-STORE-009",
+        "INT-STORE-010"
+      ],
+      "failing": [],
+      "missing": [],
+      "scopeGates": [
+        "CONC-INV-001",
+        "CONC-INV-002",
+        "CONC-ORD-003"
+      ],
+      "status": "fully verified within documented scope",
+      "defectIds": [
+        "SEED-003"
+      ],
+      "evidenceSources": [
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json",
+        "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json",
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+      ]
+    },
+    {
+      "id": "DATA-003",
+      "statement": "Order records and order items remain consistent.",
+      "risk": "critical",
+      "automated": [
+        "API-ADMIN-001",
+        "API-AUTHZ-003",
+        "API-ORD-001",
+        "API-ORD-003",
+        "API-ORD-005",
+        "API-ORD-006",
+        "CONC-IDEMP-001",
+        "CONC-ORD-001",
+        "CONC-ORD-002",
+        "CONC-ORD-003",
+        "E2E-ORD-001",
+        "E2E-ORD-005",
+        "E2E-RECOVERY-001",
+        "E2E-RECOVERY-002",
+        "INT-STORE-005",
+        "INT-STORE-010",
+        "REG-IDEMP-001",
+        "REG-STOCK-001"
+      ],
+      "relatedAudits": [],
+      "levels": [
+        "API",
+        "Concurrency",
+        "UI/E2E",
+        "Integration",
+        "Regression"
+      ],
+      "manualWalkthroughSteps": [
+        5,
+        8
+      ],
+      "passing": [
+        "API-AUTHZ-003",
+        "API-ADMIN-001",
+        "API-ORD-001",
+        "API-ORD-003",
+        "API-ORD-005",
+        "API-ORD-006",
+        "E2E-ORD-005",
+        "E2E-ORD-001",
+        "CONC-ORD-001",
+        "CONC-ORD-002",
+        "CONC-ORD-003",
+        "CONC-IDEMP-001",
+        "E2E-RECOVERY-001",
+        "E2E-RECOVERY-002",
+        "REG-IDEMP-001",
+        "REG-STOCK-001",
+        "INT-STORE-005",
+        "INT-STORE-010"
+      ],
+      "failing": [],
+      "missing": [],
+      "scopeGates": [],
+      "status": "fully verified within documented scope",
+      "defectIds": [
+        "SEED-002",
+        "SEED-003"
+      ],
+      "evidenceSources": [
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json",
+        "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json",
+        "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+      ]
+    }
+  ]
+}

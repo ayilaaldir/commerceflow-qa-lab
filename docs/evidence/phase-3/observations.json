@@ -1,0 +1,963 @@
+{
+  "schemaVersion": 1,
+  "run": "2026-11-27T06-43-38-833Z-gate-120a53bf",
+  "observations": [
+    {
+      "id": "CONC-ORD-001",
+      "requirements": [
+        "ORD-005",
+        "ORD-002",
+        "DATA-002",
+        "DATA-003"
+      ],
+      "engine": null,
+      "project": "last-unit",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [
+        {
+          "pids": [
+            35200,
+            24156
+          ],
+          "arrivals": 2,
+          "statuses": [
+            201,
+            409
+          ],
+          "initial": 1,
+          "remaining": 0,
+          "orders": 1,
+          "integrity": "ok",
+          "foreignKeyViolations": 0
+        }
+      ],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "CONC-ORD-001",
+      "requirements": [
+        "ORD-005",
+        "ORD-002",
+        "DATA-002",
+        "DATA-003"
+      ],
+      "engine": null,
+      "project": "last-unit",
+      "repeat": 1,
+      "status": "passed",
+      "measurements": [
+        {
+          "pids": [
+            14820,
+            15412
+          ],
+          "arrivals": 2,
+          "statuses": [
+            201,
+            409
+          ],
+          "initial": 1,
+          "remaining": 0,
+          "orders": 1,
+          "integrity": "ok",
+          "foreignKeyViolations": 0
+        }
+      ],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "CONC-ORD-001",
+      "requirements": [
+        "ORD-005",
+        "ORD-002",
+        "DATA-002",
+        "DATA-003"
+      ],
+      "engine": null,
+      "project": "last-unit",
+      "repeat": 2,
+      "status": "passed",
+      "measurements": [
+        {
+          "pids": [
+            17976,
+            24384
+          ],
+          "arrivals": 2,
+          "statuses": [
+            409,
+            201
+          ],
+          "initial": 1,
+          "remaining": 0,
+          "orders": 1,
+          "integrity": "ok",
+          "foreignKeyViolations": 0
+        }
+      ],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "CONC-ORD-001",
+      "requirements": [
+        "ORD-005",
+        "ORD-002",
+        "DATA-002",
+        "DATA-003"
+      ],
+      "engine": null,
+      "project": "last-unit",
+      "repeat": 3,
+      "status": "passed",
+      "measurements": [
+        {
+          "pids": [
+            35156,
+            16904
+          ],
+          "arrivals": 2,
+          "statuses": [
+            201,
+            409
+          ],
+          "initial": 1,
+          "remaining": 0,
+          "orders": 1,
+          "integrity": "ok",
+          "foreignKeyViolations": 0
+        }
+      ],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "CONC-ORD-001",
+      "requirements": [
+        "ORD-005",
+        "ORD-002",
+        "DATA-002",
+        "DATA-003"
+      ],
+      "engine": null,
+      "project": "last-unit",
+      "repeat": 4,
+      "status": "passed",
+      "measurements": [
+        {
+          "pids": [
+            17552,
+            2052
+          ],
+          "arrivals": 2,
+          "statuses": [
+            409,
+            201
+          ],
+          "initial": 1,
+          "remaining": 0,
+          "orders": 1,
+          "integrity": "ok",
+          "foreignKeyViolations": 0
+        }
+      ],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "CONC-ORD-002",
+      "requirements": [
+        "ORD-005",
+        "ORD-002",
+        "DATA-002",
+        "DATA-003"
+      ],
+      "engine": null,
+      "project": "contention",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [
+        {
+          "pids": [
+            26892,
+            36448
+          ],
+          "statuses": [
+            201,
+            409,
+            201
+          ],
+          "initial": 4,
+          "quantity": 2,
+          "remaining": 0,
+          "orders": 2,
+          "integrity": "ok",
+          "foreignKeyViolations": 0
+        }
+      ],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "CONC-ORD-003",
+      "requirements": [
+        "ORD-005",
+        "ORD-002",
+        "DATA-002",
+        "DATA-003"
+      ],
+      "engine": null,
+      "project": "contention",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [
+        {
+          "pids": [
+            10232,
+            10668
+          ],
+          "statuses": [
+            201,
+            409
+          ],
+          "initial": 1,
+          "quantity": 1,
+          "remaining": 0,
+          "orders": 1,
+          "integrity": "ok",
+          "foreignKeyViolations": 0
+        }
+      ],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "CONC-INV-001",
+      "requirements": [
+        "DATA-002"
+      ],
+      "engine": null,
+      "project": "contention",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [
+        {
+          "pids": [
+            35824,
+            7492
+          ],
+          "edits": [
+            2,
+            7
+          ],
+          "afterBoth": 7,
+          "nearZeroStatuses": [
+            200,
+            400
+          ],
+          "remaining": 0,
+          "integrity": "ok"
+        }
+      ],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "CONC-INV-002",
+      "requirements": [
+        "DATA-002",
+        "ORD-002",
+        "ORD-005"
+      ],
+      "engine": null,
+      "project": "contention",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [
+        {
+          "pids": [
+            12176,
+            36132
+          ],
+          "initial": 1,
+          "sale": 409,
+          "edit": 200,
+          "remaining": 0,
+          "orders": 0,
+          "integrity": "ok"
+        }
+      ],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "CONC-IDEMP-001",
+      "requirements": [
+        "ORD-004",
+        "ORD-002",
+        "DATA-003"
+      ],
+      "engine": null,
+      "project": "contention",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [
+        {
+          "pids": [
+            25968,
+            30692
+          ],
+          "statuses": [
+            200,
+            201
+          ],
+          "initial": 34,
+          "remaining": 32,
+          "orders": 1,
+          "integrity": "ok"
+        }
+      ],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-RECOVERY-001",
+      "requirements": [
+        "ORD-004",
+        "ORD-002",
+        "DATA-002",
+        "DATA-003"
+      ],
+      "engine": "chromium 159.0.8154.6",
+      "project": "recovery",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [
+        {
+          "forwarded": true,
+          "firstServerStatus": 201,
+          "ordersAtLoss": 1,
+          "retryStatus": 200,
+          "sameIdentityAndBody": true,
+          "initial": 34,
+          "remaining": 32,
+          "orders": 1,
+          "cartLines": 0
+        }
+      ],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-RECOVERY-002",
+      "requirements": [
+        "ORD-004",
+        "ORD-002",
+        "DATA-002",
+        "DATA-003"
+      ],
+      "engine": "chromium 159.0.8154.6",
+      "project": "recovery",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [
+        {
+          "forwarded": false,
+          "firstServerStatus": null,
+          "ordersAtLoss": 0,
+          "retryStatus": 201,
+          "sameIdentityAndBody": true,
+          "initial": 34,
+          "remaining": 32,
+          "orders": 1,
+          "cartLines": 0
+        }
+      ],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-ADMIN-003",
+      "requirements": [
+        "AUTH-003"
+      ],
+      "engine": "chromium 159.0.8154.6",
+      "project": "smoke-chromium",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-AUTH-001",
+      "requirements": [
+        "AUTH-001"
+      ],
+      "engine": "chromium 159.0.8154.6",
+      "project": "smoke-chromium",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-CART-001",
+      "requirements": [
+        "CART-001",
+        "CART-003"
+      ],
+      "engine": "chromium 159.0.8154.6",
+      "project": "smoke-chromium",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-CART-002",
+      "requirements": [
+        "CART-001",
+        "CART-003",
+        "DATA-001"
+      ],
+      "engine": "chromium 159.0.8154.6",
+      "project": "smoke-chromium",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-CAT-003",
+      "requirements": [
+        "CAT-001"
+      ],
+      "engine": "chromium 159.0.8154.6",
+      "project": "smoke-chromium",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-ORD-001",
+      "requirements": [
+        "AUTH-001",
+        "CART-003",
+        "DISC-002",
+        "ORD-002",
+        "ORD-006",
+        "DATA-001",
+        "DATA-003"
+      ],
+      "engine": "chromium 159.0.8154.6",
+      "project": "smoke-chromium",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-ADMIN-003",
+      "requirements": [
+        "AUTH-003"
+      ],
+      "engine": "firefox 159.0",
+      "project": "smoke-firefox",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-AUTH-001",
+      "requirements": [
+        "AUTH-001"
+      ],
+      "engine": "firefox 159.0",
+      "project": "smoke-firefox",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-CART-001",
+      "requirements": [
+        "CART-001",
+        "CART-003"
+      ],
+      "engine": "firefox 159.0",
+      "project": "smoke-firefox",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-CART-002",
+      "requirements": [
+        "CART-001",
+        "CART-003",
+        "DATA-001"
+      ],
+      "engine": "firefox 159.0",
+      "project": "smoke-firefox",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-CAT-003",
+      "requirements": [
+        "CAT-001"
+      ],
+      "engine": "firefox 159.0",
+      "project": "smoke-firefox",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-ORD-001",
+      "requirements": [
+        "AUTH-001",
+        "CART-003",
+        "DISC-002",
+        "ORD-002",
+        "ORD-006",
+        "DATA-001",
+        "DATA-003"
+      ],
+      "engine": "firefox 159.0",
+      "project": "smoke-firefox",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-ADMIN-003",
+      "requirements": [
+        "AUTH-003"
+      ],
+      "engine": "webkit 27.2",
+      "project": "smoke-webkit",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-AUTH-001",
+      "requirements": [
+        "AUTH-001"
+      ],
+      "engine": "webkit 27.2",
+      "project": "smoke-webkit",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-CART-001",
+      "requirements": [
+        "CART-001",
+        "CART-003"
+      ],
+      "engine": "webkit 27.2",
+      "project": "smoke-webkit",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-CART-002",
+      "requirements": [
+        "CART-001",
+        "CART-003",
+        "DATA-001"
+      ],
+      "engine": "webkit 27.2",
+      "project": "smoke-webkit",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-CAT-003",
+      "requirements": [
+        "CAT-001"
+      ],
+      "engine": "webkit 27.2",
+      "project": "smoke-webkit",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-ORD-001",
+      "requirements": [
+        "AUTH-001",
+        "CART-003",
+        "DISC-002",
+        "ORD-002",
+        "ORD-006",
+        "DATA-001",
+        "DATA-003"
+      ],
+      "engine": "webkit 27.2",
+      "project": "smoke-webkit",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "MOB-SHOP-001",
+      "requirements": [
+        "CAT-001",
+        "CART-003",
+        "ORD-001",
+        "ORD-002"
+      ],
+      "engine": "chromium 159.0.8154.6",
+      "project": "mobile-390",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [
+        {
+          "touch": true,
+          "widths": [
+            {
+              "page": "detail",
+              "layout": 390,
+              "content": 390
+            },
+            {
+              "page": "cart",
+              "layout": 390,
+              "content": 390
+            },
+            {
+              "page": "checkout",
+              "layout": 390,
+              "content": 390
+            },
+            {
+              "page": "confirmation",
+              "layout": 390,
+              "content": 390
+            }
+          ]
+        }
+      ],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "MOB-SHOP-001",
+      "requirements": [
+        "CAT-001",
+        "CART-003",
+        "ORD-001",
+        "ORD-002"
+      ],
+      "engine": "chromium 159.0.8154.6",
+      "project": "mobile-360",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [
+        {
+          "touch": true,
+          "widths": [
+            {
+              "page": "detail",
+              "layout": 360,
+              "content": 360
+            },
+            {
+              "page": "cart",
+              "layout": 360,
+              "content": 360
+            },
+            {
+              "page": "checkout",
+              "layout": 360,
+              "content": 360
+            },
+            {
+              "page": "confirmation",
+              "layout": 360,
+              "content": 360
+            }
+          ]
+        }
+      ],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "A11Y-LOGIN-001",
+      "requirements": [
+        "AUTH-001"
+      ],
+      "engine": "chromium 159.0.8154.6",
+      "project": "accessibility",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [
+        {
+          "page": "LOGIN",
+          "axe": "4.14.1",
+          "tags": [
+            "wcag2a",
+            "wcag2aa",
+            "wcag21a",
+            "wcag21aa",
+            "best-practice"
+          ],
+          "violations": [],
+          "incomplete": [],
+          "passedRules": 42
+        }
+      ],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "A11Y-CATALOG-001",
+      "requirements": [
+        "CAT-001"
+      ],
+      "engine": "chromium 159.0.8154.6",
+      "project": "accessibility",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [
+        {
+          "page": "CATALOG",
+          "axe": "4.14.1",
+          "tags": [
+            "wcag2a",
+            "wcag2aa",
+            "wcag21a",
+            "wcag21aa",
+            "best-practice"
+          ],
+          "violations": [],
+          "incomplete": [
+            "aria-prohibited-attr",
+            "color-contrast"
+          ],
+          "passedRules": 43
+        }
+      ],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "A11Y-DETAIL-001",
+      "requirements": [
+        "CAT-001"
+      ],
+      "engine": "chromium 159.0.8154.6",
+      "project": "accessibility",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [
+        {
+          "page": "DETAIL",
+          "axe": "4.14.1",
+          "tags": [
+            "wcag2a",
+            "wcag2aa",
+            "wcag21a",
+            "wcag21aa",
+            "best-practice"
+          ],
+          "violations": [],
+          "incomplete": [],
+          "passedRules": 41
+        }
+      ],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "A11Y-CART-001",
+      "requirements": [
+        "CART-003"
+      ],
+      "engine": "chromium 159.0.8154.6",
+      "project": "accessibility",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [
+        {
+          "page": "CART",
+          "axe": "4.14.1",
+          "tags": [
+            "wcag2a",
+            "wcag2aa",
+            "wcag21a",
+            "wcag21aa",
+            "best-practice"
+          ],
+          "violations": [],
+          "incomplete": [],
+          "passedRules": 43
+        }
+      ],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "A11Y-CHECKOUT-001",
+      "requirements": [
+        "ORD-001"
+      ],
+      "engine": "chromium 159.0.8154.6",
+      "project": "accessibility",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [
+        {
+          "page": "CHECKOUT",
+          "axe": "4.14.1",
+          "tags": [
+            "wcag2a",
+            "wcag2aa",
+            "wcag21a",
+            "wcag21aa",
+            "best-practice"
+          ],
+          "violations": [],
+          "incomplete": [
+            "color-contrast"
+          ],
+          "passedRules": 45
+        }
+      ],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "A11Y-RECEIPT-001",
+      "requirements": [
+        "ORD-002"
+      ],
+      "engine": "chromium 159.0.8154.6",
+      "project": "accessibility",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [
+        {
+          "page": "RECEIPT",
+          "axe": "4.14.1",
+          "tags": [
+            "wcag2a",
+            "wcag2aa",
+            "wcag21a",
+            "wcag21aa",
+            "best-practice"
+          ],
+          "violations": [],
+          "incomplete": [],
+          "passedRules": 43
+        }
+      ],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "A11Y-ADMIN-001",
+      "requirements": [
+        "DATA-002"
+      ],
+      "engine": "chromium 159.0.8154.6",
+      "project": "accessibility",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [
+        {
+          "page": "ADMIN",
+          "axe": "4.14.1",
+          "tags": [
+            "wcag2a",
+            "wcag2aa",
+            "wcag21a",
+            "wcag21aa",
+            "best-practice"
+          ],
+          "violations": [],
+          "incomplete": [],
+          "passedRules": 46
+        }
+      ],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "REG-DISC-001",
+      "requirements": [
+        "DISC-002",
+        "DATA-001"
+      ],
+      "engine": null,
+      "project": "corrected",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [
+        {
+          "metric": "discount-cap",
+          "inputs": {
+            "price": 425000,
+            "quantity": 2,
+            "percent": 10,
+            "cap": 50000
+          },
+          "expected": 50000,
+          "actual": 50000
+        }
+      ],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "REG-IDEMP-001",
+      "requirements": [
+        "ORD-004",
+        "DATA-003"
+      ],
+      "engine": null,
+      "project": "corrected",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [
+        {
+          "metric": "approved-replay-status",
+          "inputs": {
+            "requests": 2,
+            "orders": 1
+          },
+          "expected": 200,
+          "actual": 200
+        }
+      ],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "REG-STOCK-001",
+      "requirements": [
+        "ORD-002",
+        "DATA-002",
+        "DATA-003"
+      ],
+      "engine": null,
+      "project": "corrected",
+      "repeat": 0,
+      "status": "passed",
+      "measurements": [
+        {
+          "metric": "stock-deduction",
+          "inputs": {
+            "before": 34,
+            "after": 32,
+            "units": 2
+          },
+          "expected": 2,
+          "actual": 2
+        }
+      ],
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    }
+  ]
+}

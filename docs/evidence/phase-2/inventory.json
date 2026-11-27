@@ -1,0 +1,1266 @@
+[
+  {
+    "id": "API-ADMIN-001",
+    "description": "Administrator can inspect all sales and manage inventory",
+    "expected": "The admin listing contains the customer's purchase and an allowed stock update persists.",
+    "requirements": [
+      "AUTH-003",
+      "DATA-002",
+      "DATA-003"
+    ],
+    "reference": "tests/api/authorization/roles.spec.ts:75",
+    "type": "API",
+    "feature": "ADMIN",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "API-ADMIN-002",
+    "description": "Invalid stock updates cannot persist",
+    "expected": "Below-zero and fractional stock values return validation errors without inventory changes.",
+    "requirements": [
+      "DATA-002"
+    ],
+    "reference": "tests/api/authorization/roles.spec.ts:97",
+    "type": "API",
+    "feature": "ADMIN",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "API-AUTH-001",
+    "description": "Login issues a scoped session for the correct account",
+    "expected": "The customer identity and session cookie attributes are correct.",
+    "requirements": [
+      "AUTH-001"
+    ],
+    "reference": "tests/api/authentication/sessions.spec.ts:8",
+    "type": "API",
+    "feature": "AUTH",
+    "risk": "high",
+    "tags": [
+      "smoke"
+    ]
+  },
+  {
+    "id": "API-AUTH-002",
+    "description": "Wrong credentials leave the session anonymous",
+    "expected": "Login returns INVALID_CREDENTIALS and /me still requires authentication.",
+    "requirements": [
+      "AUTH-001"
+    ],
+    "reference": "tests/api/authentication/sessions.spec.ts:33",
+    "type": "API",
+    "feature": "AUTH",
+    "risk": "high",
+    "tags": []
+  },
+  {
+    "id": "API-AUTH-003",
+    "description": "Registration requires complete synthetic credentials",
+    "expected": "Missing fields, malformed email and a non-test domain cannot create accounts.",
+    "requirements": [
+      "AUTH-002"
+    ],
+    "reference": "tests/api/authentication/sessions.spec.ts:52",
+    "type": "API",
+    "feature": "AUTH",
+    "risk": "high",
+    "tags": []
+  },
+  {
+    "id": "API-AUTH-004",
+    "description": "Registration normalizes email and rejects a duplicate",
+    "expected": "The first call creates a customer and case-insensitive repetition returns conflict.",
+    "requirements": [
+      "AUTH-001",
+      "AUTH-002"
+    ],
+    "reference": "tests/api/authentication/sessions.spec.ts:75",
+    "type": "API",
+    "feature": "AUTH",
+    "risk": "high",
+    "tags": []
+  },
+  {
+    "id": "API-AUTH-005",
+    "description": "Logout revokes the saved session",
+    "expected": "A previously valid local session loses access after logout.",
+    "requirements": [
+      "AUTH-001",
+      "ORD-001"
+    ],
+    "reference": "tests/api/authentication/sessions.spec.ts:100",
+    "type": "API",
+    "feature": "AUTH",
+    "risk": "high",
+    "tags": []
+  },
+  {
+    "id": "API-AUTHZ-001",
+    "description": "Anonymous sessions cannot read protected resources",
+    "expected": "Cart, orders, admin records and checkout require authentication.",
+    "requirements": [
+      "AUTH-003",
+      "ORD-001",
+      "ORD-006"
+    ],
+    "reference": "tests/api/authorization/roles.spec.ts:7",
+    "type": "API",
+    "feature": "AUTHZ",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "API-AUTHZ-002",
+    "description": "Customer cannot update inventory or list all orders",
+    "expected": "Both admin operations return 403 and stock is unchanged.",
+    "requirements": [
+      "AUTH-003",
+      "DATA-002"
+    ],
+    "reference": "tests/api/authorization/roles.spec.ts:25",
+    "type": "API",
+    "feature": "AUTHZ",
+    "risk": "critical",
+    "tags": [
+      "smoke"
+    ]
+  },
+  {
+    "id": "API-AUTHZ-003",
+    "description": "Order detail and history are owner scoped",
+    "expected": "The owner sees the order while an independent customer sees empty history and a 404.",
+    "requirements": [
+      "ORD-006",
+      "DATA-003"
+    ],
+    "reference": "tests/api/authorization/roles.spec.ts:51",
+    "type": "API",
+    "feature": "AUTHZ",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "API-CART-001",
+    "description": "Distinct cart lines use catalog prices",
+    "expected": "One headphone and two notebooks cost Rp575,000 with free shipping.",
+    "requirements": [
+      "CART-003",
+      "DATA-001"
+    ],
+    "reference": "tests/api/cart/items.spec.ts:7",
+    "type": "API",
+    "feature": "CART",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "API-CART-002",
+    "description": "A nonexistent product cannot create a line",
+    "expected": "The request returns 404 and the cart stays empty.",
+    "requirements": [
+      "CART-003"
+    ],
+    "reference": "tests/api/cart/items.spec.ts:30",
+    "type": "API",
+    "feature": "CART",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "API-CART-003",
+    "description": "Quantity validation rejects missing, zero, negative and fractional units",
+    "expected": "Every invalid input returns VALIDATION and leaves quantities unchanged.",
+    "requirements": [
+      "CART-001"
+    ],
+    "reference": "tests/api/cart/items.spec.ts:49",
+    "type": "API",
+    "feature": "CART",
+    "risk": "high",
+    "tags": []
+  },
+  {
+    "id": "API-CART-004",
+    "description": "Cart increments enforce the maximum cumulatively",
+    "expected": "A quantity of ten is valid, adding one more returns 422 and preserves ten.",
+    "requirements": [
+      "CART-001"
+    ],
+    "reference": "tests/api/cart/items.spec.ts:69",
+    "type": "API",
+    "feature": "CART",
+    "risk": "high",
+    "tags": []
+  },
+  {
+    "id": "API-CART-005",
+    "description": "Available stock limits both add and replacement",
+    "expected": "Two available units may be selected and three are rejected without a partial edit.",
+    "requirements": [
+      "CART-002",
+      "DATA-002"
+    ],
+    "reference": "tests/api/cart/items.spec.ts:91",
+    "type": "API",
+    "feature": "CART",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "API-CART-006",
+    "description": "Replacing a quantity recalculates totals",
+    "expected": "Replacement sets three units and recalculates the authoritative subtotal.",
+    "requirements": [
+      "CART-001",
+      "CART-003",
+      "DATA-001"
+    ],
+    "reference": "tests/api/cart/items.spec.ts:116",
+    "type": "API",
+    "feature": "CART",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "API-CART-007",
+    "description": "Removing the last line clears coupon and shipping",
+    "expected": "The now-empty cart contains no coupon, discount or charge.",
+    "requirements": [
+      "CART-003",
+      "DISC-002"
+    ],
+    "reference": "tests/api/cart/items.spec.ts:137",
+    "type": "API",
+    "feature": "CART",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "API-CART-008",
+    "description": "Customer cart modifications are owner scoped",
+    "expected": "A second customer cannot modify the first customer's line through the cart route.",
+    "requirements": [
+      "ORD-006",
+      "CART-003"
+    ],
+    "reference": "tests/api/cart/items.spec.ts:163",
+    "type": "API",
+    "feature": "CART",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "API-CAT-001",
+    "description": "Default catalog page obeys the response contract",
+    "expected": "The page contains 12 seed-ordered products and reports 96 total across eight pages.",
+    "requirements": [
+      "CAT-002"
+    ],
+    "reference": "tests/api/catalog/products.spec.ts:7",
+    "type": "API",
+    "feature": "CAT",
+    "risk": "medium",
+    "tags": []
+  },
+  {
+    "id": "API-CAT-002",
+    "description": "Product details match independent database fields",
+    "expected": "Detail has the correct category, description, price and stock.",
+    "requirements": [
+      "CART-003",
+      "CAT-002"
+    ],
+    "reference": "tests/api/catalog/products.spec.ts:28",
+    "type": "API",
+    "feature": "CAT",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "API-CAT-003",
+    "description": "Unknown product has a structured 404",
+    "expected": "An unknown product returns PRODUCT_UNKNOWN.",
+    "requirements": [
+      "CAT-001"
+    ],
+    "reference": "tests/api/catalog/products.spec.ts:49",
+    "type": "API",
+    "feature": "CAT",
+    "risk": "medium",
+    "tags": []
+  },
+  {
+    "id": "API-CAT-004",
+    "description": "Text search matches description and ignores case",
+    "expected": "The uppercase description term matches every folding-headband edition and unrelated terms yield no items.",
+    "requirements": [
+      "CAT-001"
+    ],
+    "reference": "tests/api/catalog/products.spec.ts:65",
+    "type": "API",
+    "feature": "CAT",
+    "risk": "medium",
+    "tags": []
+  },
+  {
+    "id": "API-CAT-005",
+    "description": "Category and price bounds compose",
+    "expected": "Every returned name satisfies the category and inclusive price bounds.",
+    "requirements": [
+      "CAT-002"
+    ],
+    "reference": "tests/api/catalog/products.spec.ts:87",
+    "type": "API",
+    "feature": "CAT",
+    "risk": "medium",
+    "tags": []
+  },
+  {
+    "id": "API-CAT-006",
+    "description": "Price sorting and pagination retain stable ties",
+    "expected": "The second page agrees with SQL for both sort directions.",
+    "requirements": [
+      "CAT-002"
+    ],
+    "reference": "tests/api/catalog/products.spec.ts:109",
+    "type": "API",
+    "feature": "CAT",
+    "risk": "medium",
+    "tags": []
+  },
+  {
+    "id": "API-CAT-007",
+    "description": "Invalid pagination and price range return validation errors",
+    "expected": "Page zero, an oversized page and inverted bounds are rejected.",
+    "requirements": [
+      "CAT-002"
+    ],
+    "reference": "tests/api/catalog/products.spec.ts:135",
+    "type": "API",
+    "feature": "CAT",
+    "risk": "medium",
+    "tags": []
+  },
+  {
+    "id": "API-DISC-001",
+    "description": "Applying an invalid coupon preserves an existing eligible code",
+    "expected": "Rejected unknown and expired codes leave the approved percentage discount in place.",
+    "requirements": [
+      "DISC-001",
+      "DISC-002"
+    ],
+    "reference": "tests/api/cart/items.spec.ts:187",
+    "type": "API",
+    "feature": "DISC",
+    "risk": "high",
+    "tags": []
+  },
+  {
+    "id": "API-ORD-001",
+    "description": "Successful multi-line order reconciles with stored order and settlement",
+    "expected": "Stored line totals, payment, stock deltas and cleared cart reconcile.",
+    "requirements": [
+      "ORD-002",
+      "CART-003",
+      "DATA-001",
+      "DATA-002",
+      "DATA-003"
+    ],
+    "reference": "tests/api/checkout/orders.spec.ts:13",
+    "type": "API",
+    "feature": "ORD",
+    "risk": "critical",
+    "tags": [
+      "smoke",
+      "db"
+    ]
+  },
+  {
+    "id": "API-ORD-002",
+    "description": "Delivery validation prevents incomplete or blank orders",
+    "expected": "Missing delivery and trimmed blank address both return 400 without writing an order.",
+    "requirements": [
+      "ORD-001"
+    ],
+    "reference": "tests/api/checkout/orders.spec.ts:50",
+    "type": "API",
+    "feature": "ORD",
+    "risk": "high",
+    "tags": []
+  },
+  {
+    "id": "API-ORD-003",
+    "description": "An empty cart cannot be submitted",
+    "expected": "An empty quote returns EMPTY_CART without a payment or order.",
+    "requirements": [
+      "ORD-001",
+      "DATA-003"
+    ],
+    "reference": "tests/api/checkout/orders.spec.ts:72",
+    "type": "API",
+    "feature": "ORD",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "API-ORD-004",
+    "description": "A decline records the attempt without reducing stock",
+    "expected": "One declined payment records the correct amount, the cart and stock are preserved.",
+    "requirements": [
+      "ORD-003",
+      "DATA-001",
+      "DATA-002"
+    ],
+    "reference": "tests/api/checkout/orders.spec.ts:89",
+    "type": "API",
+    "feature": "ORD",
+    "risk": "critical",
+    "tags": [
+      "smoke",
+      "db"
+    ]
+  },
+  {
+    "id": "API-ORD-005",
+    "description": "Replayed success returns the original order even after cart clearing",
+    "expected": "The same key produces 201 then 200 with identical records and only one stock deduction.",
+    "requirements": [
+      "ORD-004",
+      "ORD-002",
+      "DATA-003"
+    ],
+    "reference": "tests/api/checkout/orders.spec.ts:117",
+    "type": "API",
+    "feature": "ORD",
+    "risk": "critical",
+    "tags": [
+      "smoke",
+      "db"
+    ]
+  },
+  {
+    "id": "API-ORD-006",
+    "description": "A conflicting key reuse cannot change a settled outcome",
+    "expected": "An already committed key with a different intention returns KEY_REUSED.",
+    "requirements": [
+      "ORD-004",
+      "DATA-003"
+    ],
+    "reference": "tests/api/checkout/orders.spec.ts:142",
+    "type": "API",
+    "feature": "ORD",
+    "risk": "critical",
+    "tags": [
+      "db"
+    ]
+  },
+  {
+    "id": "API-ORD-007",
+    "description": "Changed cart invalidates a previously reviewed quote",
+    "expected": "A stale quote returns QUOTE_CHANGED with both cart lines intact.",
+    "requirements": [
+      "CART-003",
+      "ORD-001"
+    ],
+    "reference": "tests/api/checkout/orders.spec.ts:166",
+    "type": "API",
+    "feature": "ORD",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "API-ORD-008",
+    "description": "Checkout requires a valid idempotency key",
+    "expected": "Missing and malformed keys are rejected before creating an order.",
+    "requirements": [
+      "ORD-004"
+    ],
+    "reference": "tests/api/checkout/orders.spec.ts:182",
+    "type": "API",
+    "feature": "ORD",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "API-ORD-009",
+    "description": "Stock is checked again at checkout",
+    "expected": "Stock reduced after review causes a conflict with no completed order.",
+    "requirements": [
+      "CART-002",
+      "DATA-002",
+      "ORD-002"
+    ],
+    "reference": "tests/api/checkout/orders.spec.ts:205",
+    "type": "API",
+    "feature": "ORD",
+    "risk": "critical",
+    "tags": [
+      "db"
+    ]
+  },
+  {
+    "id": "E2E-ADMIN-001",
+    "description": "Administrator updates stock and storefront availability",
+    "expected": "A zero-stock update disables purchasing on the product page.",
+    "requirements": [
+      "AUTH-003",
+      "CART-002",
+      "DATA-002"
+    ],
+    "reference": "tests/e2e/administration/inventory.spec.ts:9",
+    "type": "UI/E2E",
+    "feature": "ADMIN",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "E2E-ADMIN-002",
+    "description": "Negative inventory is rejected at the form",
+    "expected": "An invalid stock value remains unsaved and the database retains its original stock.",
+    "requirements": [
+      "DATA-002"
+    ],
+    "reference": "tests/e2e/administration/inventory.spec.ts:32",
+    "type": "UI/E2E",
+    "feature": "ADMIN",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "E2E-ADMIN-003",
+    "description": "Customer is stopped at the inventory route",
+    "expected": "The access message replaces inventory editing controls.",
+    "requirements": [
+      "AUTH-003"
+    ],
+    "reference": "tests/e2e/administration/inventory.spec.ts:56",
+    "type": "UI/E2E",
+    "feature": "ADMIN",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "E2E-AUTH-001",
+    "description": "Sign in and return to the requested cart",
+    "expected": "A signed-out visitor returns to their empty cart as the seeded customer.",
+    "requirements": [
+      "AUTH-001"
+    ],
+    "reference": "tests/e2e/authentication/accounts.spec.ts:7",
+    "type": "UI/E2E",
+    "feature": "AUTH",
+    "risk": "high",
+    "tags": [
+      "smoke"
+    ]
+  },
+  {
+    "id": "E2E-AUTH-002",
+    "description": "Invalid password leaves the visitor signed out",
+    "expected": "The error is visible and the session endpoint denies access.",
+    "requirements": [
+      "AUTH-001"
+    ],
+    "reference": "tests/e2e/authentication/accounts.spec.ts:28",
+    "type": "UI/E2E",
+    "feature": "AUTH",
+    "risk": "high",
+    "tags": []
+  },
+  {
+    "id": "E2E-AUTH-003",
+    "description": "Unknown synthetic user cannot sign in",
+    "expected": "Unknown account stays on the login form without a session.",
+    "requirements": [
+      "AUTH-001"
+    ],
+    "reference": "tests/e2e/authentication/accounts.spec.ts:45",
+    "type": "UI/E2E",
+    "feature": "AUTH",
+    "risk": "high",
+    "tags": []
+  },
+  {
+    "id": "E2E-AUTH-004",
+    "description": "Required credentials block an empty submission",
+    "expected": "The browser focuses the missing email and the visitor remains anonymous.",
+    "requirements": [
+      "AUTH-001"
+    ],
+    "reference": "tests/e2e/authentication/accounts.spec.ts:64",
+    "type": "UI/E2E",
+    "feature": "AUTH",
+    "risk": "high",
+    "tags": []
+  },
+  {
+    "id": "E2E-AUTH-005",
+    "description": "Registration creates an authenticated customer",
+    "expected": "The signed-in account matches the newly registered synthetic identity.",
+    "requirements": [
+      "AUTH-001",
+      "AUTH-002"
+    ],
+    "reference": "tests/e2e/authentication/accounts.spec.ts:84",
+    "type": "UI/E2E",
+    "feature": "AUTH",
+    "risk": "high",
+    "tags": []
+  },
+  {
+    "id": "E2E-AUTH-006",
+    "description": "Duplicate registration preserves the original account",
+    "expected": "The duplicate email message appears and there are still two users.",
+    "requirements": [
+      "AUTH-002"
+    ],
+    "reference": "tests/e2e/authentication/accounts.spec.ts:102",
+    "type": "UI/E2E",
+    "feature": "AUTH",
+    "risk": "high",
+    "tags": []
+  },
+  {
+    "id": "E2E-AUTH-007",
+    "description": "Malformed email is rejected by the registration form",
+    "expected": "The native email constraint stops registration and leaves user count unchanged.",
+    "requirements": [
+      "AUTH-002"
+    ],
+    "reference": "tests/e2e/authentication/accounts.spec.ts:121",
+    "type": "UI/E2E",
+    "feature": "AUTH",
+    "risk": "high",
+    "tags": []
+  },
+  {
+    "id": "E2E-AUTH-008",
+    "description": "Signing out closes access to order history",
+    "expected": "Revisiting order history returns to sign-in after logout.",
+    "requirements": [
+      "AUTH-001",
+      "ORD-006"
+    ],
+    "reference": "tests/e2e/authentication/accounts.spec.ts:140",
+    "type": "UI/E2E",
+    "feature": "AUTH",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "E2E-CART-001",
+    "description": "Adding two products and repeating one merges the line",
+    "expected": "The basket holds two headphone units and one notebook with subtotal Rp925,000.",
+    "requirements": [
+      "CART-001",
+      "CART-003"
+    ],
+    "reference": "tests/e2e/cart/basket.spec.ts:7",
+    "type": "UI/E2E",
+    "feature": "CART",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "E2E-CART-002",
+    "description": "Quantity changes reprice shipping and survive a refresh",
+    "expected": "Two units qualify for free shipping and decreasing restores the single-unit total.",
+    "requirements": [
+      "CART-001",
+      "CART-003",
+      "DATA-001"
+    ],
+    "reference": "tests/e2e/cart/basket.spec.ts:36",
+    "type": "UI/E2E",
+    "feature": "CART",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "E2E-CART-003",
+    "description": "Removing the last line clears the cart",
+    "expected": "Empty cart navigation appears and the authenticated cart total becomes zero.",
+    "requirements": [
+      "CART-003",
+      "DATA-001"
+    ],
+    "reference": "tests/e2e/cart/basket.spec.ts:57",
+    "type": "UI/E2E",
+    "feature": "CART",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "E2E-CART-004",
+    "description": "The stock boundary disables further quantity increases",
+    "expected": "A two-unit product cannot be incremented above its stock.",
+    "requirements": [
+      "CART-002"
+    ],
+    "reference": "tests/e2e/cart/basket.spec.ts:79",
+    "type": "UI/E2E",
+    "feature": "CART",
+    "risk": "high",
+    "tags": []
+  },
+  {
+    "id": "E2E-CART-005",
+    "description": "The ten-unit policy applies to well-stocked products",
+    "expected": "Increase is disabled at ten and enabled again at nine.",
+    "requirements": [
+      "CART-001"
+    ],
+    "reference": "tests/e2e/cart/basket.spec.ts:95",
+    "type": "UI/E2E",
+    "feature": "CART",
+    "risk": "high",
+    "tags": []
+  },
+  {
+    "id": "E2E-CAT-001",
+    "description": "Featured products match the first seed page",
+    "expected": "Twelve products are listed in seed order and the catalog reports 96.",
+    "requirements": [
+      "CAT-002"
+    ],
+    "reference": "tests/e2e/catalog/discovery.spec.ts:7",
+    "type": "UI/E2E",
+    "feature": "CAT",
+    "risk": "medium",
+    "tags": []
+  },
+  {
+    "id": "E2E-CAT-002",
+    "description": "Product detail reflects the selected catalog item",
+    "expected": "The selected item shows its stored price, description and availability.",
+    "requirements": [
+      "CAT-001",
+      "CART-003"
+    ],
+    "reference": "tests/e2e/catalog/discovery.spec.ts:23",
+    "type": "UI/E2E",
+    "feature": "CAT",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "E2E-CAT-003",
+    "description": "Search finds every keyboard edition",
+    "expected": "All eight matching names agree with the seed query.",
+    "requirements": [
+      "CAT-001"
+    ],
+    "reference": "tests/e2e/catalog/discovery.spec.ts:47",
+    "type": "UI/E2E",
+    "feature": "CAT",
+    "risk": "medium",
+    "tags": []
+  },
+  {
+    "id": "E2E-CAT-004",
+    "description": "An empty search can be cleared",
+    "expected": "No matches are shown until clearing restores the first page.",
+    "requirements": [
+      "CAT-001"
+    ],
+    "reference": "tests/e2e/catalog/discovery.spec.ts:67",
+    "type": "UI/E2E",
+    "feature": "CAT",
+    "risk": "medium",
+    "tags": []
+  },
+  {
+    "id": "E2E-CAT-005",
+    "description": "Office category excludes other merchandise",
+    "expected": "The visible first page matches Office product IDs in order.",
+    "requirements": [
+      "CAT-002"
+    ],
+    "reference": "tests/e2e/catalog/discovery.spec.ts:89",
+    "type": "UI/E2E",
+    "feature": "CAT",
+    "risk": "medium",
+    "tags": []
+  },
+  {
+    "id": "E2E-CAT-006",
+    "description": "Inclusive price filters accept an exact price boundary",
+    "expected": "Only products priced at exactly Rp425,000 remain.",
+    "requirements": [
+      "CAT-002"
+    ],
+    "reference": "tests/e2e/catalog/discovery.spec.ts:108",
+    "type": "UI/E2E",
+    "feature": "CAT",
+    "risk": "medium",
+    "tags": []
+  },
+  {
+    "id": "E2E-CAT-007",
+    "description": "Both price sort directions have stable ties",
+    "expected": "The cheapest and most expensive pages match independent SQL ordering.",
+    "requirements": [
+      "CAT-002"
+    ],
+    "reference": "tests/e2e/catalog/discovery.spec.ts:128",
+    "type": "UI/E2E",
+    "feature": "CAT",
+    "risk": "medium",
+    "tags": []
+  },
+  {
+    "id": "E2E-CAT-008",
+    "description": "Pagination changes the product set and returns to the first page",
+    "expected": "Page two has the second twelve IDs and previous restores page one.",
+    "requirements": [
+      "CAT-002"
+    ],
+    "reference": "tests/e2e/catalog/discovery.spec.ts:152",
+    "type": "UI/E2E",
+    "feature": "CAT",
+    "risk": "medium",
+    "tags": []
+  },
+  {
+    "id": "E2E-CAT-009",
+    "description": "Sold-out product cannot be added",
+    "expected": "The zero-stock detail disables adding to cart.",
+    "requirements": [
+      "CART-002"
+    ],
+    "reference": "tests/e2e/catalog/discovery.spec.ts:175",
+    "type": "UI/E2E",
+    "feature": "CAT",
+    "risk": "high",
+    "tags": []
+  },
+  {
+    "id": "E2E-DISC-001",
+    "description": "Unknown and expired codes leave the original price",
+    "expected": "Each rejection explains its cause and leaves the total Rp445,000.",
+    "requirements": [
+      "DISC-001"
+    ],
+    "reference": "tests/e2e/discounts/coupons.spec.ts:6",
+    "type": "UI/E2E",
+    "feature": "DISC",
+    "risk": "high",
+    "tags": []
+  },
+  {
+    "id": "E2E-DISC-002",
+    "description": "A fixed discount can be applied and removed",
+    "expected": "TAKE25 reduces total by Rp25,000 and removal restores the quote.",
+    "requirements": [
+      "DISC-002",
+      "DATA-001"
+    ],
+    "reference": "tests/e2e/discounts/coupons.spec.ts:28",
+    "type": "UI/E2E",
+    "feature": "DISC",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "E2E-DISC-003",
+    "description": "Reducing eligible spend invalidates the applied discount",
+    "expected": "A cart below the minimum shows the reason and blocks checkout.",
+    "requirements": [
+      "DISC-002"
+    ],
+    "reference": "tests/e2e/discounts/coupons.spec.ts:46",
+    "type": "UI/E2E",
+    "feature": "DISC",
+    "risk": "high",
+    "tags": []
+  },
+  {
+    "id": "E2E-DISC-004",
+    "description": "Office discount only applies to qualifying items",
+    "expected": "Electronics alone fail eligibility and adding a desk mat earns Rp24,750.",
+    "requirements": [
+      "DISC-002",
+      "DATA-001"
+    ],
+    "reference": "tests/e2e/discounts/coupons.spec.ts:67",
+    "type": "UI/E2E",
+    "feature": "DISC",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "E2E-ORD-001",
+    "description": "Customer purchases two headphones and finds the receipt in history",
+    "expected": "The receipt, owned API order and stored line agree on two units and Rp800,000.",
+    "requirements": [
+      "AUTH-001",
+      "CART-003",
+      "DISC-002",
+      "ORD-002",
+      "ORD-006",
+      "DATA-001",
+      "DATA-003"
+    ],
+    "reference": "tests/e2e/checkout/purchase.spec.ts:11",
+    "type": "UI/E2E",
+    "feature": "ORD",
+    "risk": "critical",
+    "tags": [
+      "smoke",
+      "db"
+    ]
+  },
+  {
+    "id": "E2E-ORD-002",
+    "description": "Checkout with an empty cart returns to product discovery",
+    "expected": "No submit action is offered and no order is created.",
+    "requirements": [
+      "ORD-001"
+    ],
+    "reference": "tests/e2e/checkout/outcomes.spec.ts:12",
+    "type": "UI/E2E",
+    "feature": "ORD",
+    "risk": "high",
+    "tags": []
+  },
+  {
+    "id": "E2E-ORD-003",
+    "description": "Delivery fields are required and have meaningful minimum lengths",
+    "expected": "Missing or too-short recipient blocks review without creating an order.",
+    "requirements": [
+      "ORD-001"
+    ],
+    "reference": "tests/e2e/checkout/outcomes.spec.ts:30",
+    "type": "UI/E2E",
+    "feature": "ORD",
+    "risk": "high",
+    "tags": []
+  },
+  {
+    "id": "E2E-ORD-004",
+    "description": "A decline preserves the cart and permits a subsequent approval",
+    "expected": "Declining keeps both stock and cart, then approval records exactly one order.",
+    "requirements": [
+      "ORD-002",
+      "ORD-003",
+      "DATA-002"
+    ],
+    "reference": "tests/e2e/checkout/outcomes.spec.ts:57",
+    "type": "UI/E2E",
+    "feature": "ORD",
+    "risk": "critical",
+    "tags": [
+      "smoke",
+      "db"
+    ]
+  },
+  {
+    "id": "E2E-ORD-005",
+    "description": "Review can be edited before the order is placed",
+    "expected": "The final receipt contains the revised fictional city and the reviewed total.",
+    "requirements": [
+      "ORD-001",
+      "DATA-003"
+    ],
+    "reference": "tests/e2e/checkout/outcomes.spec.ts:86",
+    "type": "UI/E2E",
+    "feature": "ORD",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "INT-STORE-001",
+    "description": "authenticates, rejects duplicates, validates input and invalidates logout",
+    "expected": "The session identifies the user, duplicates fail and logout invalidates access.",
+    "requirements": [
+      "AUTH-001",
+      "AUTH-002"
+    ],
+    "reference": "apps/api/test/store.test.ts",
+    "type": "Integration",
+    "feature": "STORE",
+    "risk": "high",
+    "tags": []
+  },
+  {
+    "id": "INT-STORE-002",
+    "description": "filters, sorts and pages deterministic products and returns empty matches",
+    "expected": "Matching products appear in price order and an unrelated term returns zero.",
+    "requirements": [
+      "CAT-001",
+      "CAT-002"
+    ],
+    "reference": "apps/api/test/store.test.ts",
+    "type": "Integration",
+    "feature": "STORE",
+    "risk": "medium",
+    "tags": []
+  },
+  {
+    "id": "INT-STORE-003",
+    "description": "uses server prices and enforces quantity, stock and removal",
+    "expected": "Invalid mutations fail and removing the last item yields zero balance.",
+    "requirements": [
+      "CART-001",
+      "CART-002",
+      "CART-003"
+    ],
+    "reference": "apps/api/test/store.test.ts",
+    "type": "Integration",
+    "feature": "STORE",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "INT-STORE-004",
+    "description": "rejects expired, unknown and below-minimum discounts; revalidates edited carts",
+    "expected": "An ineligible coupon prevents checkout.",
+    "requirements": [
+      "DISC-001",
+      "DISC-002"
+    ],
+    "reference": "apps/api/test/store.test.ts",
+    "type": "Integration",
+    "feature": "STORE",
+    "risk": "high",
+    "tags": []
+  },
+  {
+    "id": "INT-STORE-005",
+    "description": "commits snapshots and authoritative totals once across duplicate requests",
+    "expected": "One order, payment and retry record reconcile with the stock change.",
+    "requirements": [
+      "ORD-002",
+      "ORD-004",
+      "DATA-001",
+      "DATA-003"
+    ],
+    "reference": "apps/api/test/store.test.ts",
+    "type": "Integration",
+    "feature": "STORE",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "INT-STORE-006",
+    "description": "records a decline once while leaving stock and the cart intact",
+    "expected": "A declined retry writes one attempt and preserves the cart and stock.",
+    "requirements": [
+      "ORD-003",
+      "DATA-002"
+    ],
+    "reference": "apps/api/test/store.test.ts",
+    "type": "Integration",
+    "feature": "STORE",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "INT-STORE-007",
+    "description": "requires authentication, delivery and a current quote before committing",
+    "expected": "Invalid delivery, absent session and a stale quote prevent commitment.",
+    "requirements": [
+      "ORD-001",
+      "CART-003"
+    ],
+    "reference": "apps/api/test/store.test.ts",
+    "type": "Integration",
+    "feature": "STORE",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "INT-STORE-008",
+    "description": "enforces backend roles and ownership while allowing inventory and order administration",
+    "expected": "Administrative writes enforce role and customer order detail enforces ownership.",
+    "requirements": [
+      "AUTH-003",
+      "ORD-006",
+      "DATA-002"
+    ],
+    "reference": "apps/api/test/store.test.ts",
+    "type": "Integration",
+    "feature": "STORE",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "INT-STORE-009",
+    "description": "allows only one buyer to purchase the last unit",
+    "expected": "Only one buyer commits the last unit and stock reaches zero.",
+    "requirements": [
+      "ORD-005",
+      "DATA-002"
+    ],
+    "reference": "apps/api/test/store.test.ts",
+    "type": "Integration",
+    "feature": "STORE",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "INT-STORE-010",
+    "description": "rolls back an interrupted multi-line order without losing stock or cart data",
+    "expected": "An interrupted transaction restores cart and all original stock.",
+    "requirements": [
+      "ORD-002",
+      "DATA-002",
+      "DATA-003"
+    ],
+    "reference": "apps/api/test/store.test.ts",
+    "type": "Integration",
+    "feature": "STORE",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "INT-STORE-011",
+    "description": "seeds a second clean store identically and preserves an existing store on reseed",
+    "expected": "Independent seeds match and reseeding preserves existing stock.",
+    "requirements": [
+      "CAT-002"
+    ],
+    "reference": "apps/api/test/store.test.ts",
+    "type": "Integration",
+    "feature": "STORE",
+    "risk": "medium",
+    "tags": []
+  },
+  {
+    "id": "INT-STORE-012",
+    "description": "scopes matching retry keys to separate buyers",
+    "expected": "The same retry key across buyers yields two independent orders.",
+    "requirements": [
+      "ORD-004",
+      "ORD-006"
+    ],
+    "reference": "apps/api/test/store.test.ts",
+    "type": "Integration",
+    "feature": "STORE",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "UNIT-PRICE-001",
+    "description": "has zero balances for an empty cart",
+    "expected": "No merchandise, discount, shipping or final charge.",
+    "requirements": [
+      "DATA-001"
+    ],
+    "reference": "apps/api/test/pricing.test.ts",
+    "type": "Unit",
+    "feature": "PRICE",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "UNIT-PRICE-002",
+    "description": "applies the shipping threshold after discount including its exact boundary",
+    "expected": "Shipping changes at the exact post-discount threshold.",
+    "requirements": [
+      "DATA-001",
+      "DISC-002"
+    ],
+    "reference": "apps/api/test/pricing.test.ts",
+    "type": "Unit",
+    "feature": "PRICE",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "UNIT-PRICE-003",
+    "description": "caps percentage discounts and keeps the unit snapshots in whole IDR",
+    "expected": "The capped discount leaves an integer total of 800000.",
+    "requirements": [
+      "DISC-002",
+      "DATA-001"
+    ],
+    "reference": "apps/api/test/pricing.test.ts",
+    "type": "Unit",
+    "feature": "PRICE",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "UNIT-PRICE-004",
+    "description": "floors fractional rupiah on the eligible category subtotal only",
+    "expected": "Only eligible amounts contribute and the percentage rounds down.",
+    "requirements": [
+      "DISC-002",
+      "DATA-001"
+    ],
+    "reference": "apps/api/test/pricing.test.ts",
+    "type": "Unit",
+    "feature": "PRICE",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "UNIT-PRICE-005",
+    "description": "requires the minimum spend in the eligible category",
+    "expected": "Ineligible merchandise does not satisfy the minimum.",
+    "requirements": [
+      "DISC-002"
+    ],
+    "reference": "apps/api/test/pricing.test.ts",
+    "type": "Unit",
+    "feature": "PRICE",
+    "risk": "high",
+    "tags": []
+  },
+  {
+    "id": "UNIT-PRICE-006",
+    "description": "clamps oversized fixed discounts to eligible merchandise",
+    "expected": "The discount cannot exceed eligible merchandise.",
+    "requirements": [
+      "DISC-003"
+    ],
+    "reference": "apps/api/test/pricing.test.ts",
+    "type": "Unit",
+    "feature": "PRICE",
+    "risk": "high",
+    "tags": []
+  },
+  {
+    "id": "UNIT-PRICE-007",
+    "description": "accepts the expiration day and rejects the next day",
+    "expected": "The last valid day succeeds and the next day rejects.",
+    "requirements": [
+      "DISC-001"
+    ],
+    "reference": "apps/api/test/pricing.test.ts",
+    "type": "Unit",
+    "feature": "PRICE",
+    "risk": "high",
+    "tags": []
+  },
+  {
+    "id": "UNIT-PRICE-008",
+    "description": "aggregates eligible lines before rounding",
+    "expected": "Two small lines earn three rupiah in aggregate.",
+    "requirements": [
+      "DISC-002",
+      "DATA-001"
+    ],
+    "reference": "apps/api/test/pricing.test.ts",
+    "type": "Unit",
+    "feature": "PRICE",
+    "risk": "critical",
+    "tags": []
+  },
+  {
+    "id": "UNIT-PRICE-009",
+    "description": "accepts the exact minimum while excluding other categories from the discount",
+    "expected": "Exactly 100000 eligible rupiah earns the percentage discount.",
+    "requirements": [
+      "DISC-002"
+    ],
+    "reference": "apps/api/test/pricing.test.ts",
+    "type": "Unit",
+    "feature": "PRICE",
+    "risk": "high",
+    "tags": []
+  }
+]

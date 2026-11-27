@@ -1,0 +1,2750 @@
+{
+  "schemaVersion": 1,
+  "gate": {
+    "schemaVersion": 1,
+    "run": "2026-11-27T06-43-38-833Z-gate-120a53bf",
+    "startedAt": "2026-11-27T06:43:38.833Z",
+    "node": "v26.13.0",
+    "platform": "win32",
+    "arch": "x64",
+    "commit": null,
+    "before": "d6360d63b8147f8e22860f989a98960b02e8eaa9eccc67bcfae2799d4646184b",
+    "initialCaseDirectories": 0,
+    "steps": [
+      {
+        "step": "lint",
+        "startedAt": "2026-11-27T06:43:38.873Z",
+        "durationMs": 3524,
+        "exit": 0
+      },
+      {
+        "step": "typecheck",
+        "startedAt": "2026-11-27T06:43:42.397Z",
+        "durationMs": 7326,
+        "exit": 0
+      },
+      {
+        "step": "build",
+        "startedAt": "2026-11-27T06:43:49.723Z",
+        "durationMs": 8800,
+        "exit": 0
+      },
+      {
+        "step": "test:metadata",
+        "startedAt": "2026-11-27T06:43:58.523Z",
+        "durationMs": 4124,
+        "exit": 0
+      },
+      {
+        "step": "test:vitest",
+        "startedAt": "2026-11-27T06:44:02.648Z",
+        "durationMs": 4275,
+        "exit": 0
+      },
+      {
+        "step": "test:automation",
+        "startedAt": "2026-11-27T06:44:06.923Z",
+        "durationMs": 41749,
+        "exit": 0
+      },
+      {
+        "step": "test:advanced",
+        "startedAt": "2026-11-27T06:44:48.672Z",
+        "durationMs": 57614,
+        "exit": 0
+      },
+      {
+        "step": "test:defects",
+        "startedAt": "2026-11-27T06:45:46.286Z",
+        "durationMs": 14770,
+        "exit": 0
+      }
+    ],
+    "finishedAt": "2026-11-27T06:46:01.056Z",
+    "after": "d6360d63b8147f8e22860f989a98960b02e8eaa9eccc67bcfae2799d4646184b",
+    "finalCaseDirectories": 0,
+    "status": "passed"
+  },
+  "clock": "2026-01-15",
+  "lockfileSha256": "75c35376e201317d22dc0fe77003dc2e99875190d22e55f39661e177e10f917e",
+  "playwright": "1.65.1",
+  "axe": "4.14.1",
+  "sources": [
+    {
+      "path": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json",
+      "sha256": "0d4a9b61d70749a9089a0caabc175ecae721ed707b6cd51f6a4b8903edcf1a6a",
+      "suite": "all",
+      "startedAt": "2026-11-27T06:44:07.914Z",
+      "durationMs": 40638.46,
+      "status": "passed",
+      "playwright": "1.65.1",
+      "node": "v26.13.0",
+      "platform": "win32",
+      "arch": "x64",
+      "workers": 2,
+      "retries": 0,
+      "projects": [
+        "api",
+        "chromium"
+      ]
+    },
+    {
+      "path": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json",
+      "sha256": "ced52a42351992429e09c385a4cac506543ab8b0d08afd9048f9b30662aa8854",
+      "suite": "advanced",
+      "startedAt": "2026-11-27T06:44:49.616Z",
+      "durationMs": 56535.597,
+      "status": "passed",
+      "playwright": "1.65.1",
+      "node": "v26.13.0",
+      "platform": "win32",
+      "arch": "x64",
+      "workers": 2,
+      "retries": 0,
+      "projects": [
+        "last-unit",
+        "contention",
+        "recovery",
+        "boundary",
+        "smoke-chromium",
+        "smoke-firefox",
+        "smoke-webkit",
+        "mobile-390",
+        "mobile-360",
+        "accessibility",
+        "corrected"
+      ]
+    },
+    {
+      "path": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json",
+      "sha256": "1405052b34334487b43752909569700f6f01405ef69798378f9b7e462b2a8e8a",
+      "startedAt": "2026-11-27T06:44:03.024Z",
+      "durationMs": 3864,
+      "exitCode": 0,
+      "node": "v26.13.0",
+      "platform": "win32",
+      "version": "4.1.12"
+    }
+  ],
+  "logicalCases": 112,
+  "instances": [
+    {
+      "id": "API-AUTH-001",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1052
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "API-AUTH-002",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1049
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "API-AUTH-003",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 848
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "API-AUTH-004",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 901
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "API-AUTH-005",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 858
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "API-AUTHZ-001",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 773
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "API-AUTHZ-002",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 819
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "API-AUTHZ-003",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 913
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "API-ADMIN-001",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 940
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "API-ADMIN-002",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 846
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "API-CART-001",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 836
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "API-CART-002",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 802
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "API-CART-003",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 850
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "API-CART-004",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 834
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "API-CART-005",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 827
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "API-CART-006",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 807
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "API-CART-007",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 844
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "API-CART-008",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 888
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "API-DISC-001",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 835
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "API-CAT-001",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 729
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "API-CAT-002",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 756
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "API-CAT-003",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 760
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "API-CAT-004",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 747
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "API-CAT-005",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 742
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "API-CAT-006",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 731
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "API-CAT-007",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 727
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "API-ORD-001",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 872
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "API-ORD-002",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 844
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "API-ORD-003",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 812
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "API-ORD-004",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 816
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "API-ORD-005",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 828
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "API-ORD-006",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 834
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "API-ORD-007",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 811
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "API-ORD-008",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 806
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "API-ORD-009",
+      "project": "api",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 873
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "E2E-ADMIN-001",
+      "project": "chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1407
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "E2E-ADMIN-002",
+      "project": "chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1389
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "E2E-ADMIN-003",
+      "project": "chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1131
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "E2E-AUTH-001",
+      "project": "chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1230
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "E2E-AUTH-002",
+      "project": "chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1191
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "E2E-AUTH-003",
+      "project": "chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1134
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "E2E-AUTH-004",
+      "project": "chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1075
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "E2E-AUTH-005",
+      "project": "chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1335
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "E2E-AUTH-006",
+      "project": "chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1142
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "E2E-AUTH-007",
+      "project": "chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1186
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "E2E-AUTH-008",
+      "project": "chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1311
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "E2E-CART-001",
+      "project": "chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1665
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "E2E-CART-002",
+      "project": "chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1530
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "E2E-CART-003",
+      "project": "chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1392
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "E2E-CART-004",
+      "project": "chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1338
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "E2E-CART-005",
+      "project": "chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1360
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "E2E-CAT-001",
+      "project": "chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1312
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "E2E-CAT-002",
+      "project": "chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1486
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "E2E-CAT-003",
+      "project": "chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1472
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "E2E-CAT-004",
+      "project": "chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1438
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "E2E-CAT-005",
+      "project": "chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1307
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "E2E-CAT-006",
+      "project": "chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1484
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "E2E-CAT-007",
+      "project": "chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1414
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "E2E-CAT-008",
+      "project": "chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1338
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "E2E-CAT-009",
+      "project": "chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1237
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "E2E-ORD-002",
+      "project": "chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1271
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "E2E-ORD-003",
+      "project": "chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1310
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "E2E-ORD-004",
+      "project": "chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1372
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "E2E-ORD-005",
+      "project": "chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1387
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "E2E-ORD-001",
+      "project": "chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1955
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "E2E-DISC-001",
+      "project": "chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1235
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "E2E-DISC-002",
+      "project": "chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1276
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "E2E-DISC-003",
+      "project": "chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1307
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "E2E-DISC-004",
+      "project": "chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1381
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-all/summary.json"
+    },
+    {
+      "id": "CONC-ORD-001",
+      "project": "last-unit",
+      "engine": null,
+      "observations": [
+        {
+          "pids": [
+            35200,
+            24156
+          ],
+          "arrivals": 2,
+          "statuses": [
+            201,
+            409
+          ],
+          "initial": 1,
+          "remaining": 0,
+          "orders": 1,
+          "integrity": "ok",
+          "foreignKeyViolations": 0
+        }
+      ],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 2132
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "CONC-ORD-001",
+      "project": "last-unit",
+      "engine": null,
+      "observations": [
+        {
+          "pids": [
+            14820,
+            15412
+          ],
+          "arrivals": 2,
+          "statuses": [
+            201,
+            409
+          ],
+          "initial": 1,
+          "remaining": 0,
+          "orders": 1,
+          "integrity": "ok",
+          "foreignKeyViolations": 0
+        }
+      ],
+      "repeatIndex": 1,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 2123
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "CONC-ORD-001",
+      "project": "last-unit",
+      "engine": null,
+      "observations": [
+        {
+          "pids": [
+            17976,
+            24384
+          ],
+          "arrivals": 2,
+          "statuses": [
+            409,
+            201
+          ],
+          "initial": 1,
+          "remaining": 0,
+          "orders": 1,
+          "integrity": "ok",
+          "foreignKeyViolations": 0
+        }
+      ],
+      "repeatIndex": 2,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1890
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "CONC-ORD-001",
+      "project": "last-unit",
+      "engine": null,
+      "observations": [
+        {
+          "pids": [
+            35156,
+            16904
+          ],
+          "arrivals": 2,
+          "statuses": [
+            201,
+            409
+          ],
+          "initial": 1,
+          "remaining": 0,
+          "orders": 1,
+          "integrity": "ok",
+          "foreignKeyViolations": 0
+        }
+      ],
+      "repeatIndex": 3,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1889
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "CONC-ORD-001",
+      "project": "last-unit",
+      "engine": null,
+      "observations": [
+        {
+          "pids": [
+            17552,
+            2052
+          ],
+          "arrivals": 2,
+          "statuses": [
+            409,
+            201
+          ],
+          "initial": 1,
+          "remaining": 0,
+          "orders": 1,
+          "integrity": "ok",
+          "foreignKeyViolations": 0
+        }
+      ],
+      "repeatIndex": 4,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1873
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "CONC-ORD-002",
+      "project": "contention",
+      "engine": null,
+      "observations": [
+        {
+          "pids": [
+            26892,
+            36448
+          ],
+          "statuses": [
+            201,
+            409,
+            201
+          ],
+          "initial": 4,
+          "quantity": 2,
+          "remaining": 0,
+          "orders": 2,
+          "integrity": "ok",
+          "foreignKeyViolations": 0
+        }
+      ],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1904
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "CONC-ORD-003",
+      "project": "contention",
+      "engine": null,
+      "observations": [
+        {
+          "pids": [
+            10232,
+            10668
+          ],
+          "statuses": [
+            201,
+            409
+          ],
+          "initial": 1,
+          "quantity": 1,
+          "remaining": 0,
+          "orders": 1,
+          "integrity": "ok",
+          "foreignKeyViolations": 0
+        }
+      ],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 2535
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "CONC-INV-001",
+      "project": "contention",
+      "engine": null,
+      "observations": [
+        {
+          "pids": [
+            35824,
+            7492
+          ],
+          "edits": [
+            2,
+            7
+          ],
+          "afterBoth": 7,
+          "nearZeroStatuses": [
+            200,
+            400
+          ],
+          "remaining": 0,
+          "integrity": "ok"
+        }
+      ],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 2246
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "CONC-INV-002",
+      "project": "contention",
+      "engine": null,
+      "observations": [
+        {
+          "pids": [
+            12176,
+            36132
+          ],
+          "initial": 1,
+          "sale": 409,
+          "edit": 200,
+          "remaining": 0,
+          "orders": 0,
+          "integrity": "ok"
+        }
+      ],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 2086
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "CONC-IDEMP-001",
+      "project": "contention",
+      "engine": null,
+      "observations": [
+        {
+          "pids": [
+            25968,
+            30692
+          ],
+          "statuses": [
+            200,
+            201
+          ],
+          "initial": 34,
+          "remaining": 32,
+          "orders": 1,
+          "integrity": "ok"
+        }
+      ],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 2155
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-RECOVERY-001",
+      "project": "recovery",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [
+        {
+          "forwarded": true,
+          "firstServerStatus": 201,
+          "ordersAtLoss": 1,
+          "retryStatus": 200,
+          "sameIdentityAndBody": true,
+          "initial": 34,
+          "remaining": 32,
+          "orders": 1,
+          "cartLines": 0
+        }
+      ],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 2165
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-RECOVERY-002",
+      "project": "recovery",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [
+        {
+          "forwarded": false,
+          "firstServerStatus": null,
+          "ordersAtLoss": 0,
+          "retryStatus": 201,
+          "sameIdentityAndBody": true,
+          "initial": 34,
+          "remaining": 32,
+          "orders": 1,
+          "cartLines": 0
+        }
+      ],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1923
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "API-BOUND-001",
+      "project": "boundary",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 977
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "API-BOUND-002",
+      "project": "boundary",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 950
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "API-BOUND-003",
+      "project": "boundary",
+      "engine": null,
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 849
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-ADMIN-003",
+      "project": "smoke-chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1322
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-AUTH-001",
+      "project": "smoke-chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1431
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-CART-001",
+      "project": "smoke-chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1587
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-CART-002",
+      "project": "smoke-chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1428
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-CAT-003",
+      "project": "smoke-chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1263
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-ORD-001",
+      "project": "smoke-chromium",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 2099
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-ADMIN-003",
+      "project": "smoke-firefox",
+      "engine": "firefox 159.0",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 2898
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-AUTH-001",
+      "project": "smoke-firefox",
+      "engine": "firefox 159.0",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 3858
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-CART-001",
+      "project": "smoke-firefox",
+      "engine": "firefox 159.0",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 3057
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-CART-002",
+      "project": "smoke-firefox",
+      "engine": "firefox 159.0",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 2630
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-CAT-003",
+      "project": "smoke-firefox",
+      "engine": "firefox 159.0",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 2439
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-ORD-001",
+      "project": "smoke-firefox",
+      "engine": "firefox 159.0",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 3487
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-ADMIN-003",
+      "project": "smoke-webkit",
+      "engine": "webkit 27.2",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1772
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-AUTH-001",
+      "project": "smoke-webkit",
+      "engine": "webkit 27.2",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1886
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-CART-001",
+      "project": "smoke-webkit",
+      "engine": "webkit 27.2",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 2240
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-CART-002",
+      "project": "smoke-webkit",
+      "engine": "webkit 27.2",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 2071
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-CAT-003",
+      "project": "smoke-webkit",
+      "engine": "webkit 27.2",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1455
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "E2E-ORD-001",
+      "project": "smoke-webkit",
+      "engine": "webkit 27.2",
+      "observations": [],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 3788
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "MOB-SHOP-001",
+      "project": "mobile-390",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [
+        {
+          "touch": true,
+          "widths": [
+            {
+              "page": "detail",
+              "layout": 390,
+              "content": 390
+            },
+            {
+              "page": "cart",
+              "layout": 390,
+              "content": 390
+            },
+            {
+              "page": "checkout",
+              "layout": 390,
+              "content": 390
+            },
+            {
+              "page": "confirmation",
+              "layout": 390,
+              "content": 390
+            }
+          ]
+        }
+      ],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 2227
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "MOB-SHOP-001",
+      "project": "mobile-360",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [
+        {
+          "touch": true,
+          "widths": [
+            {
+              "page": "detail",
+              "layout": 360,
+              "content": 360
+            },
+            {
+              "page": "cart",
+              "layout": 360,
+              "content": 360
+            },
+            {
+              "page": "checkout",
+              "layout": 360,
+              "content": 360
+            },
+            {
+              "page": "confirmation",
+              "layout": 360,
+              "content": 360
+            }
+          ]
+        }
+      ],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 2285
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "A11Y-LOGIN-001",
+      "project": "accessibility",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [
+        {
+          "page": "LOGIN",
+          "axe": "4.14.1",
+          "tags": [
+            "wcag2a",
+            "wcag2aa",
+            "wcag21a",
+            "wcag21aa",
+            "best-practice"
+          ],
+          "violations": [],
+          "incomplete": [],
+          "passedRules": 42
+        }
+      ],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 2273
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "A11Y-CATALOG-001",
+      "project": "accessibility",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [
+        {
+          "page": "CATALOG",
+          "axe": "4.14.1",
+          "tags": [
+            "wcag2a",
+            "wcag2aa",
+            "wcag21a",
+            "wcag21aa",
+            "best-practice"
+          ],
+          "violations": [],
+          "incomplete": [
+            "aria-prohibited-attr",
+            "color-contrast"
+          ],
+          "passedRules": 43
+        }
+      ],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 2087
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "A11Y-DETAIL-001",
+      "project": "accessibility",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [
+        {
+          "page": "DETAIL",
+          "axe": "4.14.1",
+          "tags": [
+            "wcag2a",
+            "wcag2aa",
+            "wcag21a",
+            "wcag21aa",
+            "best-practice"
+          ],
+          "violations": [],
+          "incomplete": [],
+          "passedRules": 41
+        }
+      ],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1621
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "A11Y-CART-001",
+      "project": "accessibility",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [
+        {
+          "page": "CART",
+          "axe": "4.14.1",
+          "tags": [
+            "wcag2a",
+            "wcag2aa",
+            "wcag21a",
+            "wcag21aa",
+            "best-practice"
+          ],
+          "violations": [],
+          "incomplete": [],
+          "passedRules": 43
+        }
+      ],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1784
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "A11Y-CHECKOUT-001",
+      "project": "accessibility",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [
+        {
+          "page": "CHECKOUT",
+          "axe": "4.14.1",
+          "tags": [
+            "wcag2a",
+            "wcag2aa",
+            "wcag21a",
+            "wcag21aa",
+            "best-practice"
+          ],
+          "violations": [],
+          "incomplete": [
+            "color-contrast"
+          ],
+          "passedRules": 45
+        }
+      ],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1774
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "A11Y-RECEIPT-001",
+      "project": "accessibility",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [
+        {
+          "page": "RECEIPT",
+          "axe": "4.14.1",
+          "tags": [
+            "wcag2a",
+            "wcag2aa",
+            "wcag21a",
+            "wcag21aa",
+            "best-practice"
+          ],
+          "violations": [],
+          "incomplete": [],
+          "passedRules": 43
+        }
+      ],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1923
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "A11Y-ADMIN-001",
+      "project": "accessibility",
+      "engine": "chromium 159.0.8154.6",
+      "observations": [
+        {
+          "page": "ADMIN",
+          "axe": "4.14.1",
+          "tags": [
+            "wcag2a",
+            "wcag2aa",
+            "wcag21a",
+            "wcag21aa",
+            "best-practice"
+          ],
+          "violations": [],
+          "incomplete": [],
+          "passedRules": 46
+        }
+      ],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1884
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "REG-DISC-001",
+      "project": "corrected",
+      "engine": null,
+      "observations": [
+        {
+          "metric": "discount-cap",
+          "inputs": {
+            "price": 425000,
+            "quantity": 2,
+            "percent": 10,
+            "cap": 50000
+          },
+          "expected": 50000,
+          "actual": 50000
+        }
+      ],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 898
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "REG-IDEMP-001",
+      "project": "corrected",
+      "engine": null,
+      "observations": [
+        {
+          "metric": "approved-replay-status",
+          "inputs": {
+            "requests": 2,
+            "orders": 1
+          },
+          "expected": 200,
+          "actual": 200
+        }
+      ],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 876
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "REG-STOCK-001",
+      "project": "corrected",
+      "engine": null,
+      "observations": [
+        {
+          "metric": "stock-deduction",
+          "inputs": {
+            "before": 34,
+            "after": 32,
+            "units": 2
+          },
+          "expected": 2,
+          "actual": 2
+        }
+      ],
+      "repeatIndex": 0,
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 819
+        }
+      ],
+      "cleaned": true,
+      "source": "artifacts/phase-3/2026-11-27T06-43-38-833Z-gate-120a53bf-advanced/summary.json"
+    },
+    {
+      "id": "UNIT-PRICE-001",
+      "project": "vitest",
+      "status": "passed",
+      "engine": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 1.990000000000009
+        }
+      ],
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+    },
+    {
+      "id": "UNIT-PRICE-002",
+      "project": "vitest",
+      "status": "passed",
+      "engine": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 0.4198000000000093
+        }
+      ],
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+    },
+    {
+      "id": "UNIT-PRICE-003",
+      "project": "vitest",
+      "status": "passed",
+      "engine": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 0.147199999999998
+        }
+      ],
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+    },
+    {
+      "id": "UNIT-PRICE-004",
+      "project": "vitest",
+      "status": "passed",
+      "engine": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 0.12329999999997199
+        }
+      ],
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+    },
+    {
+      "id": "UNIT-PRICE-005",
+      "project": "vitest",
+      "status": "passed",
+      "engine": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 0.8159999999999741
+        }
+      ],
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+    },
+    {
+      "id": "UNIT-PRICE-006",
+      "project": "vitest",
+      "status": "passed",
+      "engine": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 0.19760000000002265
+        }
+      ],
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+    },
+    {
+      "id": "UNIT-PRICE-007",
+      "project": "vitest",
+      "status": "passed",
+      "engine": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 0.23619999999999663
+        }
+      ],
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+    },
+    {
+      "id": "UNIT-PRICE-008",
+      "project": "vitest",
+      "status": "passed",
+      "engine": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 0.1301000000000272
+        }
+      ],
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+    },
+    {
+      "id": "UNIT-PRICE-009",
+      "project": "vitest",
+      "status": "passed",
+      "engine": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 0.16100000000000136
+        }
+      ],
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+    },
+    {
+      "id": "INT-STORE-001",
+      "project": "vitest",
+      "status": "passed",
+      "engine": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 304.9792000000001
+        }
+      ],
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+    },
+    {
+      "id": "INT-STORE-002",
+      "project": "vitest",
+      "status": "passed",
+      "engine": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 146.04279999999994
+        }
+      ],
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+    },
+    {
+      "id": "INT-STORE-003",
+      "project": "vitest",
+      "status": "passed",
+      "engine": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 159.05999999999995
+        }
+      ],
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+    },
+    {
+      "id": "INT-STORE-004",
+      "project": "vitest",
+      "status": "passed",
+      "engine": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 158.59080000000017
+        }
+      ],
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+    },
+    {
+      "id": "INT-STORE-005",
+      "project": "vitest",
+      "status": "passed",
+      "engine": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 150.32690000000002
+        }
+      ],
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+    },
+    {
+      "id": "INT-STORE-006",
+      "project": "vitest",
+      "status": "passed",
+      "engine": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 142.59310000000005
+        }
+      ],
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+    },
+    {
+      "id": "INT-STORE-007",
+      "project": "vitest",
+      "status": "passed",
+      "engine": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 202.14170000000013
+        }
+      ],
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+    },
+    {
+      "id": "INT-STORE-008",
+      "project": "vitest",
+      "status": "passed",
+      "engine": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 193.38859999999977
+        }
+      ],
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+    },
+    {
+      "id": "INT-STORE-009",
+      "project": "vitest",
+      "status": "passed",
+      "engine": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 242.7130000000002
+        }
+      ],
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+    },
+    {
+      "id": "INT-STORE-010",
+      "project": "vitest",
+      "status": "passed",
+      "engine": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 141.97690000000011
+        }
+      ],
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+    },
+    {
+      "id": "INT-STORE-011",
+      "project": "vitest",
+      "status": "passed",
+      "engine": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 217.12390000000005
+        }
+      ],
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+    },
+    {
+      "id": "INT-STORE-012",
+      "project": "vitest",
+      "status": "passed",
+      "engine": null,
+      "attempts": [
+        {
+          "status": "passed",
+          "retry": 0,
+          "durationMs": 184.42380000000003
+        }
+      ],
+      "source": "artifacts/phase-2/2026-11-27T06-43-38-833Z-gate-120a53bf-vitest/results.json"
+    }
+  ],
+  "distinctExecuted": 112
+}

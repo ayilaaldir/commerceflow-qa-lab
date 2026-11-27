@@ -1,0 +1,927 @@
+{
+  "schemaVersion": 1,
+  "baseline": {
+    "playwright": "artifacts/phase-2/2026-11-27T06-29-46-307Z-all-ee1044ab/summary.json",
+    "vitest": "artifacts/phase-2/2026-11-27T06-29-41-682Z-vitest-e2cea93a/results.json",
+    "hashBefore": "d6360d63b8147f8e22860f989a98960b02e8eaa9eccc67bcfae2799d4646184b",
+    "passedPW": 69,
+    "passedVitest": 21
+  },
+  "accessibility": {
+    "run": "2026-11-27T06-34-24-563Z-accessibility-9e91edc7",
+    "startedAt": "2026-11-27T06:34:25.169Z",
+    "playwright": "1.65.1",
+    "cases": [
+      {
+        "id": "A11Y-LOGIN-001",
+        "observations": [
+          {
+            "page": "LOGIN",
+            "axe": "4.14.1",
+            "tags": [
+              "wcag2a",
+              "wcag2aa",
+              "wcag21a",
+              "wcag21aa",
+              "best-practice"
+            ],
+            "violations": [
+              {
+                "rule": "label-content-name-mismatch",
+                "impact": "serious",
+                "nodes": [
+                  [
+                    ".brand"
+                  ],
+                  [
+                    "a[aria-label=\"Cart, 0 items\"]"
+                  ]
+                ],
+                "description": "Elements must have their visible text as part of their accessible name"
+              },
+              {
+                "rule": "region",
+                "impact": "moderate",
+                "nodes": [
+                  [
+                    ".service-bar"
+                  ]
+                ],
+                "description": "All page content should be contained by landmarks"
+              }
+            ],
+            "incomplete": [],
+            "passedRules": 42
+          }
+        ],
+        "status": "failed"
+      },
+      {
+        "id": "A11Y-CATALOG-001",
+        "observations": [
+          {
+            "page": "CATALOG",
+            "axe": "4.14.1",
+            "tags": [
+              "wcag2a",
+              "wcag2aa",
+              "wcag21a",
+              "wcag21aa",
+              "best-practice"
+            ],
+            "violations": [
+              {
+                "rule": "heading-order",
+                "impact": "moderate",
+                "nodes": [
+                  [
+                    "article:nth-child(1) > .card-info > h3"
+                  ]
+                ],
+                "description": "Heading levels should only increase by one"
+              },
+              {
+                "rule": "label-content-name-mismatch",
+                "impact": "serious",
+                "nodes": [
+                  [
+                    ".brand"
+                  ],
+                  [
+                    "a[aria-label=\"Cart, 0 items\"]"
+                  ]
+                ],
+                "description": "Elements must have their visible text as part of their accessible name"
+              },
+              {
+                "rule": "region",
+                "impact": "moderate",
+                "nodes": [
+                  [
+                    ".service-bar"
+                  ]
+                ],
+                "description": "All page content should be contained by landmarks"
+              }
+            ],
+            "incomplete": [
+              "aria-prohibited-attr",
+              "color-contrast"
+            ],
+            "passedRules": 43
+          }
+        ],
+        "status": "failed"
+      },
+      {
+        "id": "A11Y-DETAIL-001",
+        "observations": [
+          {
+            "page": "DETAIL",
+            "axe": "4.14.1",
+            "tags": [
+              "wcag2a",
+              "wcag2aa",
+              "wcag21a",
+              "wcag21aa",
+              "best-practice"
+            ],
+            "violations": [
+              {
+                "rule": "label-content-name-mismatch",
+                "impact": "serious",
+                "nodes": [
+                  [
+                    ".brand"
+                  ],
+                  [
+                    "a[aria-label=\"Cart, 0 items\"]"
+                  ],
+                  [
+                    ".button"
+                  ]
+                ],
+                "description": "Elements must have their visible text as part of their accessible name"
+              },
+              {
+                "rule": "region",
+                "impact": "moderate",
+                "nodes": [
+                  [
+                    ".service-bar"
+                  ]
+                ],
+                "description": "All page content should be contained by landmarks"
+              }
+            ],
+            "incomplete": [],
+            "passedRules": 41
+          }
+        ],
+        "status": "failed"
+      },
+      {
+        "id": "A11Y-CART-001",
+        "observations": [
+          {
+            "page": "CART",
+            "axe": "4.14.1",
+            "tags": [
+              "wcag2a",
+              "wcag2aa",
+              "wcag21a",
+              "wcag21aa",
+              "best-practice"
+            ],
+            "violations": [
+              {
+                "rule": "label-content-name-mismatch",
+                "impact": "serious",
+                "nodes": [
+                  [
+                    ".brand"
+                  ],
+                  [
+                    "a[aria-label=\"Cart, 1 items\"]"
+                  ]
+                ],
+                "description": "Elements must have their visible text as part of their accessible name"
+              },
+              {
+                "rule": "region",
+                "impact": "moderate",
+                "nodes": [
+                  [
+                    ".service-bar"
+                  ]
+                ],
+                "description": "All page content should be contained by landmarks"
+              }
+            ],
+            "incomplete": [],
+            "passedRules": 43
+          }
+        ],
+        "status": "failed"
+      },
+      {
+        "id": "A11Y-CHECKOUT-001",
+        "observations": [
+          {
+            "page": "CHECKOUT",
+            "axe": "4.14.1",
+            "tags": [
+              "wcag2a",
+              "wcag2aa",
+              "wcag21a",
+              "wcag21aa",
+              "best-practice"
+            ],
+            "violations": [
+              {
+                "rule": "label-content-name-mismatch",
+                "impact": "serious",
+                "nodes": [
+                  [
+                    ".brand"
+                  ],
+                  [
+                    "a[aria-label=\"Cart, 1 items\"]"
+                  ]
+                ],
+                "description": "Elements must have their visible text as part of their accessible name"
+              },
+              {
+                "rule": "region",
+                "impact": "moderate",
+                "nodes": [
+                  [
+                    ".service-bar"
+                  ]
+                ],
+                "description": "All page content should be contained by landmarks"
+              }
+            ],
+            "incomplete": [
+              "color-contrast"
+            ],
+            "passedRules": 45
+          }
+        ],
+        "status": "failed"
+      },
+      {
+        "id": "A11Y-RECEIPT-001",
+        "observations": [
+          {
+            "page": "RECEIPT",
+            "axe": "4.14.1",
+            "tags": [
+              "wcag2a",
+              "wcag2aa",
+              "wcag21a",
+              "wcag21aa",
+              "best-practice"
+            ],
+            "violations": [
+              {
+                "rule": "label-content-name-mismatch",
+                "impact": "serious",
+                "nodes": [
+                  [
+                    ".brand"
+                  ],
+                  [
+                    "a[aria-label=\"Cart, 0 items\"]"
+                  ]
+                ],
+                "description": "Elements must have their visible text as part of their accessible name"
+              },
+              {
+                "rule": "region",
+                "impact": "moderate",
+                "nodes": [
+                  [
+                    ".service-bar"
+                  ]
+                ],
+                "description": "All page content should be contained by landmarks"
+              }
+            ],
+            "incomplete": [],
+            "passedRules": 43
+          }
+        ],
+        "status": "failed"
+      },
+      {
+        "id": "A11Y-ADMIN-001",
+        "observations": [
+          {
+            "page": "ADMIN",
+            "axe": "4.14.1",
+            "tags": [
+              "wcag2a",
+              "wcag2aa",
+              "wcag21a",
+              "wcag21aa",
+              "best-practice"
+            ],
+            "violations": [
+              {
+                "rule": "label-content-name-mismatch",
+                "impact": "serious",
+                "nodes": [
+                  [
+                    ".brand"
+                  ],
+                  [
+                    "a[aria-label=\"Cart, 0 items\"]"
+                  ]
+                ],
+                "description": "Elements must have their visible text as part of their accessible name"
+              },
+              {
+                "rule": "region",
+                "impact": "moderate",
+                "nodes": [
+                  [
+                    ".service-bar"
+                  ]
+                ],
+                "description": "All page content should be contained by landmarks"
+              }
+            ],
+            "incomplete": [],
+            "passedRules": 46
+          }
+        ],
+        "status": "failed"
+      }
+    ]
+  },
+  "history": [
+    {
+      "run": "2026-11-27T06-31-51-107Z-concurrency-b9230890",
+      "path": "artifacts/phase-3/2026-11-27T06-31-51-107Z-concurrency-b9230890/summary.json",
+      "suite": "concurrency",
+      "startedAt": "2026-11-27T06:31:51.818Z",
+      "durationMs": 7846.648999999999,
+      "status": "passed",
+      "counts": {
+        "passed": 5
+      },
+      "cases": [
+        {
+          "id": "CONC-ORD-001",
+          "project": "last-unit",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "CONC-ORD-001",
+          "project": "last-unit",
+          "repeatIndex": 1,
+          "status": "passed"
+        },
+        {
+          "id": "CONC-ORD-001",
+          "project": "last-unit",
+          "repeatIndex": 2,
+          "status": "passed"
+        },
+        {
+          "id": "CONC-ORD-001",
+          "project": "last-unit",
+          "repeatIndex": 3,
+          "status": "passed"
+        },
+        {
+          "id": "CONC-ORD-001",
+          "project": "last-unit",
+          "repeatIndex": 4,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run": "2026-11-27T06-32-42-759Z-concurrency-98f1f950",
+      "path": "artifacts/phase-3/2026-11-27T06-32-42-759Z-concurrency-98f1f950/summary.json",
+      "suite": "concurrency",
+      "startedAt": "2026-11-27T06:32:43.306Z",
+      "durationMs": 11818.155,
+      "status": "passed",
+      "counts": {
+        "passed": 9
+      },
+      "cases": [
+        {
+          "id": "CONC-ORD-001",
+          "project": "last-unit",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "CONC-ORD-001",
+          "project": "last-unit",
+          "repeatIndex": 1,
+          "status": "passed"
+        },
+        {
+          "id": "CONC-ORD-001",
+          "project": "last-unit",
+          "repeatIndex": 2,
+          "status": "passed"
+        },
+        {
+          "id": "CONC-ORD-001",
+          "project": "last-unit",
+          "repeatIndex": 3,
+          "status": "passed"
+        },
+        {
+          "id": "CONC-ORD-001",
+          "project": "last-unit",
+          "repeatIndex": 4,
+          "status": "passed"
+        },
+        {
+          "id": "CONC-ORD-002",
+          "project": "contention",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "CONC-ORD-003",
+          "project": "contention",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "CONC-INV-001",
+          "project": "contention",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "CONC-INV-002",
+          "project": "contention",
+          "repeatIndex": 0,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run": "2026-11-27T06-32-42-759Z-recovery-d3fef5d5",
+      "path": "artifacts/phase-3/2026-11-27T06-32-42-759Z-recovery-d3fef5d5/summary.json",
+      "suite": "recovery",
+      "startedAt": "2026-11-27T06:32:43.316Z",
+      "durationMs": 3550.444,
+      "status": "passed",
+      "counts": {
+        "passed": 2
+      },
+      "cases": [
+        {
+          "id": "E2E-RECOVERY-001",
+          "project": "recovery",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "E2E-RECOVERY-002",
+          "project": "recovery",
+          "repeatIndex": 0,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run": "2026-11-27T06-33-28-501Z-boundary-ec5460ee",
+      "path": "artifacts/phase-3/2026-11-27T06-33-28-501Z-boundary-ec5460ee/summary.json",
+      "suite": "boundary",
+      "startedAt": "2026-11-27T06:33:29.033Z",
+      "durationMs": 2749.011,
+      "status": "passed",
+      "counts": {
+        "passed": 3
+      },
+      "cases": [
+        {
+          "id": "API-BOUND-001",
+          "project": "boundary",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "API-BOUND-002",
+          "project": "boundary",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "API-BOUND-003",
+          "project": "boundary",
+          "repeatIndex": 0,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run": "2026-11-27T06-34-24-563Z-accessibility-9e91edc7",
+      "path": "artifacts/phase-3/2026-11-27T06-34-24-563Z-accessibility-9e91edc7/summary.json",
+      "suite": "accessibility",
+      "startedAt": "2026-11-27T06:34:25.169Z",
+      "durationMs": 17118.064000000002,
+      "status": "failed",
+      "counts": {
+        "failed": 7
+      },
+      "cases": [
+        {
+          "id": "A11Y-LOGIN-001",
+          "project": "accessibility",
+          "repeatIndex": 0,
+          "status": "failed"
+        },
+        {
+          "id": "A11Y-CATALOG-001",
+          "project": "accessibility",
+          "repeatIndex": 0,
+          "status": "failed"
+        },
+        {
+          "id": "A11Y-DETAIL-001",
+          "project": "accessibility",
+          "repeatIndex": 0,
+          "status": "failed"
+        },
+        {
+          "id": "A11Y-CART-001",
+          "project": "accessibility",
+          "repeatIndex": 0,
+          "status": "failed"
+        },
+        {
+          "id": "A11Y-CHECKOUT-001",
+          "project": "accessibility",
+          "repeatIndex": 0,
+          "status": "failed"
+        },
+        {
+          "id": "A11Y-RECEIPT-001",
+          "project": "accessibility",
+          "repeatIndex": 0,
+          "status": "failed"
+        },
+        {
+          "id": "A11Y-ADMIN-001",
+          "project": "accessibility",
+          "repeatIndex": 0,
+          "status": "failed"
+        }
+      ]
+    },
+    {
+      "run": "2026-11-27T06-34-24-563Z-cross-browser-0dbb09e4",
+      "path": "artifacts/phase-3/2026-11-27T06-34-24-563Z-cross-browser-0dbb09e4/summary.json",
+      "suite": "cross-browser",
+      "startedAt": "2026-11-27T06:34:25.190Z",
+      "durationMs": 210311.458,
+      "status": "failed",
+      "counts": {
+        "passed": 12,
+        "failed": 6
+      },
+      "cases": [
+        {
+          "id": "E2E-ADMIN-003",
+          "project": "smoke-chromium",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "E2E-AUTH-001",
+          "project": "smoke-chromium",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "E2E-CART-001",
+          "project": "smoke-chromium",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "E2E-CART-002",
+          "project": "smoke-chromium",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "E2E-CAT-003",
+          "project": "smoke-chromium",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "E2E-ORD-001",
+          "project": "smoke-chromium",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "E2E-ADMIN-003",
+          "project": "smoke-firefox",
+          "repeatIndex": 0,
+          "status": "failed"
+        },
+        {
+          "id": "E2E-AUTH-001",
+          "project": "smoke-firefox",
+          "repeatIndex": 0,
+          "status": "failed"
+        },
+        {
+          "id": "E2E-CART-001",
+          "project": "smoke-firefox",
+          "repeatIndex": 0,
+          "status": "failed"
+        },
+        {
+          "id": "E2E-CART-002",
+          "project": "smoke-firefox",
+          "repeatIndex": 0,
+          "status": "failed"
+        },
+        {
+          "id": "E2E-CAT-003",
+          "project": "smoke-firefox",
+          "repeatIndex": 0,
+          "status": "failed"
+        },
+        {
+          "id": "E2E-ORD-001",
+          "project": "smoke-firefox",
+          "repeatIndex": 0,
+          "status": "failed"
+        },
+        {
+          "id": "E2E-ADMIN-003",
+          "project": "smoke-webkit",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "E2E-AUTH-001",
+          "project": "smoke-webkit",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "E2E-CART-001",
+          "project": "smoke-webkit",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "E2E-CART-002",
+          "project": "smoke-webkit",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "E2E-CAT-003",
+          "project": "smoke-webkit",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "E2E-ORD-001",
+          "project": "smoke-webkit",
+          "repeatIndex": 0,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run": "2026-11-27T06-34-25-718Z-mobile-a8ab4859",
+      "path": "artifacts/phase-3/2026-11-27T06-34-25-718Z-mobile-a8ab4859/summary.json",
+      "suite": "mobile",
+      "startedAt": "2026-11-27T06:34:26.469Z",
+      "durationMs": 4918.946,
+      "status": "passed",
+      "counts": {
+        "passed": 2
+      },
+      "cases": [
+        {
+          "id": "MOB-SHOP-001",
+          "project": "mobile-390",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "MOB-SHOP-001",
+          "project": "mobile-360",
+          "repeatIndex": 0,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run": "2026-11-27T06-36-23-022Z-accessibility-1f389754",
+      "path": "artifacts/phase-3/2026-11-27T06-36-23-022Z-accessibility-1f389754/summary.json",
+      "suite": "accessibility",
+      "startedAt": "2026-11-27T06:36:23.684Z",
+      "durationMs": 10499.257000000001,
+      "status": "passed",
+      "counts": {
+        "passed": 7
+      },
+      "cases": [
+        {
+          "id": "A11Y-LOGIN-001",
+          "project": "accessibility",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "A11Y-CATALOG-001",
+          "project": "accessibility",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "A11Y-DETAIL-001",
+          "project": "accessibility",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "A11Y-CART-001",
+          "project": "accessibility",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "A11Y-CHECKOUT-001",
+          "project": "accessibility",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "A11Y-RECEIPT-001",
+          "project": "accessibility",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "A11Y-ADMIN-001",
+          "project": "accessibility",
+          "repeatIndex": 0,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run": "2026-11-27T06-37-32-365Z-cross-browser-4a8c53aa",
+      "path": "artifacts/phase-3/2026-11-27T06-37-32-365Z-cross-browser-4a8c53aa/summary.json",
+      "suite": "cross-browser",
+      "startedAt": "2026-11-27T06:37:32.903Z",
+      "durationMs": 10499.101,
+      "status": "passed",
+      "counts": {
+        "passed": 3
+      },
+      "cases": [
+        {
+          "id": "E2E-AUTH-001",
+          "project": "smoke-chromium",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "E2E-AUTH-001",
+          "project": "smoke-firefox",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "E2E-AUTH-001",
+          "project": "smoke-webkit",
+          "repeatIndex": 0,
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "run": "2026-11-27T06-38-03-742Z-cross-browser-648176fa",
+      "path": "artifacts/phase-3/2026-11-27T06-38-03-742Z-cross-browser-648176fa/summary.json",
+      "suite": "cross-browser",
+      "startedAt": "2026-11-27T06:38:04.255Z",
+      "durationMs": 25224.322999999997,
+      "status": "passed",
+      "counts": {
+        "passed": 18
+      },
+      "cases": [
+        {
+          "id": "E2E-ADMIN-003",
+          "project": "smoke-chromium",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "E2E-AUTH-001",
+          "project": "smoke-chromium",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "E2E-CART-001",
+          "project": "smoke-chromium",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "E2E-CART-002",
+          "project": "smoke-chromium",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "E2E-CAT-003",
+          "project": "smoke-chromium",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "E2E-ORD-001",
+          "project": "smoke-chromium",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "E2E-ADMIN-003",
+          "project": "smoke-firefox",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "E2E-AUTH-001",
+          "project": "smoke-firefox",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "E2E-CART-001",
+          "project": "smoke-firefox",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "E2E-CART-002",
+          "project": "smoke-firefox",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "E2E-CAT-003",
+          "project": "smoke-firefox",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "E2E-ORD-001",
+          "project": "smoke-firefox",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "E2E-ADMIN-003",
+          "project": "smoke-webkit",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "E2E-AUTH-001",
+          "project": "smoke-webkit",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "E2E-CART-001",
+          "project": "smoke-webkit",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "E2E-CART-002",
+          "project": "smoke-webkit",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "E2E-CAT-003",
+          "project": "smoke-webkit",
+          "repeatIndex": 0,
+          "status": "passed"
+        },
+        {
+          "id": "E2E-ORD-001",
+          "project": "smoke-webkit",
+          "repeatIndex": 0,
+          "status": "passed"
+        }
+      ]
+    }
+  ],
+  "preFinal": {
+    "run": "2026-11-27T06-40-36-929Z-gate-5c4903f3",
+    "exit": 1,
+    "stage": "evidence assembly",
+    "reason": "Unregistered execution CONC-IDEMP-001",
+    "resolution": "Froze discovery for each gate, persisted evidence errors as gate failures and reran the full gate with all declarations in place."
+  }
+}

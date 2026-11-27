@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "riskScale": {
+    "critical": "Incorrect outcome can corrupt an order, expose private data or break an access boundary.",
+    "high": "Failure breaks an essential purchase, validation or accounting rule.",
+    "medium": "Failure impairs discovery or usability."
+  },
+  "requirements": [
+    {
+      "id": "AUTH-001",
+      "statement": "Valid credentials permit login.",
+      "risk": "high"
+    },
+    {
+      "id": "AUTH-002",
+      "statement": "Duplicate registration is rejected.",
+      "risk": "high"
+    },
+    {
+      "id": "AUTH-003",
+      "statement": "Customers cannot access administrative resources.",
+      "risk": "critical"
+    },
+    {
+      "id": "CAT-001",
+      "statement": "Product search returns matching products.",
+      "risk": "medium"
+    },
+    {
+      "id": "CAT-002",
+      "statement": "Filtering and sorting produce correct results.",
+      "risk": "medium"
+    },
+    {
+      "id": "CART-001",
+      "statement": "Quantities must be positive integers within the per-product maximum.",
+      "risk": "high"
+    },
+    {
+      "id": "CART-002",
+      "statement": "Quantities cannot exceed available stock.",
+      "risk": "high"
+    },
+    {
+      "id": "CART-003",
+      "statement": "Totals use authoritative product prices.",
+      "risk": "critical"
+    },
+    {
+      "id": "DISC-001",
+      "statement": "Invalid and expired discounts are rejected.",
+      "risk": "high"
+    },
+    {
+      "id": "DISC-002",
+      "statement": "Discount caps, minimums and eligibility rules are enforced.",
+      "risk": "high"
+    },
+    {
+      "id": "DISC-003",
+      "statement": "Discounts cannot produce negative totals.",
+      "risk": "high"
+    },
+    {
+      "id": "ORD-001",
+      "statement": "Checkout requires an authenticated customer and valid delivery information.",
+      "risk": "high"
+    },
+    {
+      "id": "ORD-002",
+      "statement": "Successful orders deduct correct stock.",
+      "risk": "critical"
+    },
+    {
+      "id": "ORD-003",
+      "statement": "Failed payments do not deduct inventory.",
+      "risk": "critical"
+    },
+    {
+      "id": "ORD-004",
+      "statement": "Duplicate checkout requests do not create duplicate orders.",
+      "risk": "critical"
+    },
+    {
+      "id": "ORD-005",
+      "statement": "Concurrent checkout cannot oversell inventory.",
+      "risk": "critical"
+    },
+    {
+      "id": "ORD-006",
+      "statement": "Customers can only access their own orders.",
+      "risk": "critical"
+    },
+    {
+      "id": "DATA-001",
+      "statement": "Monetary totals remain consistent.",
+      "risk": "critical"
+    },
+    {
+      "id": "DATA-002",
+      "statement": "Inventory cannot become negative.",
+      "risk": "critical"
+    },
+    {
+      "id": "DATA-003",
+      "statement": "Order records and order items remain consistent.",
+      "risk": "critical"
+    }
+  ]
+}

@@ -1,0 +1,966 @@
+{
+  "schemaVersion": 1,
+  "runs": [
+    {
+      "run": {
+        "schemaVersion": 1,
+        "id": "2026-11-27T07-13-02-423Z-smoke-2c61cdd4",
+        "scenario": "smoke",
+        "startedAt": "2026-11-27T07:13:02.423Z",
+        "finishedAt": "2026-11-27T07:13:08.678Z",
+        "k6": "k6.exe v2.4.0 (commit/dd9395906d, go1.26.11, windows/amd64)",
+        "application": {
+          "version": "0.1.0",
+          "commit": null,
+          "mode": "compiled",
+          "bundleSha256": {
+            "app": "b763bb5979d29517dcd273c77ef5753083770ff955d404807c8d759045725c13",
+            "auth": "cf3e53c461abdd02cde6602d46fc7178a093e0207cce60a10a2c2a9ec11baabf",
+            "commerce": "586606140819ea1e7601b1d7cf060bb569dcaf235afbb1571effbee91779032c",
+            "contracts": "bdf4bfd4014de856bbc430197b88f6e5f1668c3ff2f4c403cef601a1608de90c",
+            "db": "a8e0dc5f34ca75a47562cd038ea1f10b4f16cf18b257c5ee2b169ed4c795eb9d",
+            "seed": "f255a863df69dae820fe006ace8c48709434c9b28527d0d425b235d226a8ac71"
+          }
+        },
+        "environment": {
+          "platform": "win32",
+          "release": "10.0.26200",
+          "arch": "x64",
+          "node": "v26.13.0",
+          "logicalCpus": 16,
+          "cpu": "AMD Ryzen 7 4800H with Radeon Graphics         ",
+          "memoryBytes": 33737949184,
+          "businessClock": "2026-01-15"
+        },
+        "config": {
+          "peakVus": 1,
+          "pauseMs": 350,
+          "schedule": {
+            "executor": "constant-vus",
+            "vus": 1,
+            "duration": "5s",
+            "gracefulStop": "4s"
+          }
+        },
+        "database": {
+          "developmentBefore": "d6360d63b8147f8e22860f989a98960b02e8eaa9eccc67bcfae2799d4646184b",
+          "developmentAfter": "d6360d63b8147f8e22860f989a98960b02e8eaa9eccc67bcfae2799d4646184b",
+          "removed": true,
+          "invariants": {
+            "foreignKeyViolations": 0,
+            "violations": 0,
+            "orders": 0,
+            "payments": 0,
+            "cartItems": 0,
+            "integrity": "ok"
+          }
+        },
+        "process": {
+          "pid": 36304,
+          "port": 62336,
+          "ready": true,
+          "exited": true
+        },
+        "exitCode": 0,
+        "signal": null,
+        "status": "passed"
+      },
+      "metrics": {
+        "durationMs": 5282.1306,
+        "requests": 15,
+        "requestsPerSecond": 2.8397631819251115,
+        "httpRequestsIncludingReadiness": 16,
+        "unexpectedErrorRate": 0,
+        "unexpectedErrors": 0,
+        "businessCheckRate": 1,
+        "businessPassed": 15,
+        "businessFailed": 0,
+        "expectedDeclineResponses": 0,
+        "latencyMs": {
+          "avg": 1.4182200000000003,
+          "med": 1.254,
+          "p(90)": 1.6024399999999999,
+          "p(95)": 2.044629999999999,
+          "p(99)": 2.7558859999999994
+        },
+        "endpointLatencyMs": {
+          "avg": 1.4182200000000003,
+          "med": 1.254,
+          "p(90)": 1.6024399999999999,
+          "p(95)": 2.044629999999999,
+          "p(99)": 2.7558859999999994
+        },
+        "endpointScope": "catalog",
+        "thresholds": [
+          {
+            "metric": "commerce_product_latency",
+            "expression": "p(95)<500",
+            "passed": true
+          },
+          {
+            "metric": "commerce_unexpected_errors",
+            "expression": "rate<0.01",
+            "passed": true
+          },
+          {
+            "metric": "commerce_business_checks",
+            "expression": "rate>0.99",
+            "passed": true
+          }
+        ]
+      },
+      "source": {
+        "run": "artifacts/phase-4/2026-11-27T07-13-02-423Z-smoke-2c61cdd4/run.json",
+        "runSha256": "13c1132f463422578f2ad5face89d49c7607836e9e4aa554041edcf219d86714",
+        "summary": "artifacts/phase-4/2026-11-27T07-13-02-423Z-smoke-2c61cdd4/k6-summary.json",
+        "summarySha256": "b852bc6dbad8843be24d900bdfc4f90a11ca43071cb944392f0484d8b558c76d"
+      }
+    },
+    {
+      "run": {
+        "schemaVersion": 1,
+        "id": "2026-11-27T07-16-59-372Z-smoke-dc739f5c",
+        "scenario": "smoke",
+        "startedAt": "2026-11-27T07:16:59.372Z",
+        "finishedAt": "2026-11-27T07:17:05.502Z",
+        "k6": "k6.exe v2.4.0 (commit/dd9395906d, go1.26.11, windows/amd64)",
+        "application": {
+          "version": "0.1.0",
+          "commit": null,
+          "mode": "compiled",
+          "bundleSha256": {
+            "app": "b763bb5979d29517dcd273c77ef5753083770ff955d404807c8d759045725c13",
+            "auth": "cf3e53c461abdd02cde6602d46fc7178a093e0207cce60a10a2c2a9ec11baabf",
+            "commerce": "586606140819ea1e7601b1d7cf060bb569dcaf235afbb1571effbee91779032c",
+            "contracts": "bdf4bfd4014de856bbc430197b88f6e5f1668c3ff2f4c403cef601a1608de90c",
+            "db": "a8e0dc5f34ca75a47562cd038ea1f10b4f16cf18b257c5ee2b169ed4c795eb9d",
+            "seed": "f255a863df69dae820fe006ace8c48709434c9b28527d0d425b235d226a8ac71"
+          }
+        },
+        "environment": {
+          "platform": "win32",
+          "release": "10.0.26200",
+          "arch": "x64",
+          "node": "v26.13.0",
+          "logicalCpus": 16,
+          "cpu": "AMD Ryzen 7 4800H with Radeon Graphics         ",
+          "memoryBytes": 33737949184,
+          "businessClock": "2026-01-15"
+        },
+        "config": {
+          "name": "smoke",
+          "peakVus": 1,
+          "pauseMs": 350,
+          "schedule": {
+            "executor": "constant-vus",
+            "vus": 1,
+            "duration": "5s",
+            "gracefulStop": "4s"
+          }
+        },
+        "workloadSha256": {
+          "workload.js": "fbbc9a761d5a96060c28f8bf224b24413742888b8e6a21ed61b0b84d00d04ea0",
+          "transactions.js": "4c5adc9795afdbf9a0d656040141622c8da2a3d72e34e653f0e947cdb2b762d3",
+          "config.mjs": "ced7d0547e3a69f990877e9f74dfec6e3a5259762b5cbbee1111fa4970cb79ac"
+        },
+        "database": {
+          "developmentBefore": "d6360d63b8147f8e22860f989a98960b02e8eaa9eccc67bcfae2799d4646184b",
+          "developmentAfter": "d6360d63b8147f8e22860f989a98960b02e8eaa9eccc67bcfae2799d4646184b",
+          "removed": true,
+          "invariants": {
+            "foreignKeyViolations": 0,
+            "violations": 0,
+            "orders": 0,
+            "payments": 0,
+            "cartItems": 0,
+            "idempotencyRecords": 0,
+            "orderItems": 0,
+            "distinctOrderBuyers": 0,
+            "declinedPayments": 0,
+            "notebookUnitsSold": 0,
+            "orderTotalIdr": 0,
+            "initialStock": 34,
+            "remainingStock": 34,
+            "integrity": "ok"
+          }
+        },
+        "process": {
+          "pid": 20960,
+          "port": 57079,
+          "ready": true,
+          "exited": true
+        },
+        "exitCode": 0,
+        "signal": null,
+        "status": "passed"
+      },
+      "metrics": {
+        "durationMs": 5283.7935,
+        "requests": 15,
+        "requestsPerSecond": 2.838869459981735,
+        "httpRequestsIncludingReadiness": 16,
+        "unexpectedErrorRate": 0,
+        "unexpectedErrors": 0,
+        "businessCheckRate": 1,
+        "businessPassed": 15,
+        "businessFailed": 0,
+        "expectedDeclineResponses": 0,
+        "latencyMs": {
+          "avg": 1.5344133333333334,
+          "med": 1.4887,
+          "p(90)": 1.98148,
+          "p(95)": 2.17805,
+          "p(99)": 2.23377
+        },
+        "endpointLatencyMs": {
+          "avg": 1.5344133333333334,
+          "med": 1.4887,
+          "p(90)": 1.98148,
+          "p(95)": 2.17805,
+          "p(99)": 2.23377
+        },
+        "endpointScope": "catalog",
+        "thresholds": [
+          {
+            "metric": "commerce_business_checks",
+            "expression": "rate>0.99",
+            "passed": true
+          },
+          {
+            "metric": "commerce_product_latency",
+            "expression": "p(95)<500",
+            "passed": true
+          },
+          {
+            "metric": "commerce_unexpected_errors",
+            "expression": "rate<0.01",
+            "passed": true
+          }
+        ]
+      },
+      "source": {
+        "run": "artifacts/phase-4/2026-11-27T07-16-59-372Z-smoke-dc739f5c/run.json",
+        "runSha256": "1ad4d33cb7c6523542b7d4918dc29b97001d161a82278aa93059a1ed01ab78ec",
+        "summary": "artifacts/phase-4/2026-11-27T07-16-59-372Z-smoke-dc739f5c/k6-summary.json",
+        "summarySha256": "b714a3305fab612d40048ced5a6f8b61e892fc0cb58c12dd1b321e4ba49526db"
+      }
+    },
+    {
+      "run": {
+        "schemaVersion": 1,
+        "id": "2026-11-27T07-17-05-702Z-load-a4ef95b2",
+        "scenario": "load",
+        "startedAt": "2026-11-27T07:17:05.702Z",
+        "finishedAt": "2026-11-27T07:17:28.896Z",
+        "k6": "k6.exe v2.4.0 (commit/dd9395906d, go1.26.11, windows/amd64)",
+        "application": {
+          "version": "0.1.0",
+          "commit": null,
+          "mode": "compiled",
+          "bundleSha256": {
+            "app": "b763bb5979d29517dcd273c77ef5753083770ff955d404807c8d759045725c13",
+            "auth": "cf3e53c461abdd02cde6602d46fc7178a093e0207cce60a10a2c2a9ec11baabf",
+            "commerce": "586606140819ea1e7601b1d7cf060bb569dcaf235afbb1571effbee91779032c",
+            "contracts": "bdf4bfd4014de856bbc430197b88f6e5f1668c3ff2f4c403cef601a1608de90c",
+            "db": "a8e0dc5f34ca75a47562cd038ea1f10b4f16cf18b257c5ee2b169ed4c795eb9d",
+            "seed": "f255a863df69dae820fe006ace8c48709434c9b28527d0d425b235d226a8ac71"
+          }
+        },
+        "environment": {
+          "platform": "win32",
+          "release": "10.0.26200",
+          "arch": "x64",
+          "node": "v26.13.0",
+          "logicalCpus": 16,
+          "cpu": "AMD Ryzen 7 4800H with Radeon Graphics         ",
+          "memoryBytes": 33737949184,
+          "businessClock": "2026-01-15"
+        },
+        "config": {
+          "name": "load",
+          "peakVus": 15,
+          "pauseMs": 350,
+          "schedule": {
+            "executor": "ramping-vus",
+            "startVUs": 1,
+            "stages": [
+              {
+                "duration": "5s",
+                "target": 7
+              },
+              {
+                "duration": "5s",
+                "target": 15
+              },
+              {
+                "duration": "8s",
+                "target": 15
+              },
+              {
+                "duration": "4s",
+                "target": 0
+              }
+            ],
+            "gracefulRampDown": "4s",
+            "gracefulStop": "4s"
+          }
+        },
+        "workloadSha256": {
+          "workload.js": "fbbc9a761d5a96060c28f8bf224b24413742888b8e6a21ed61b0b84d00d04ea0",
+          "transactions.js": "4c5adc9795afdbf9a0d656040141622c8da2a3d72e34e653f0e947cdb2b762d3",
+          "config.mjs": "ced7d0547e3a69f990877e9f74dfec6e3a5259762b5cbbee1111fa4970cb79ac"
+        },
+        "database": {
+          "developmentBefore": "d6360d63b8147f8e22860f989a98960b02e8eaa9eccc67bcfae2799d4646184b",
+          "developmentAfter": "d6360d63b8147f8e22860f989a98960b02e8eaa9eccc67bcfae2799d4646184b",
+          "removed": true,
+          "invariants": {
+            "foreignKeyViolations": 0,
+            "violations": 0,
+            "orders": 0,
+            "payments": 0,
+            "cartItems": 0,
+            "idempotencyRecords": 0,
+            "orderItems": 0,
+            "distinctOrderBuyers": 0,
+            "declinedPayments": 0,
+            "notebookUnitsSold": 0,
+            "orderTotalIdr": 0,
+            "initialStock": 34,
+            "remainingStock": 34,
+            "integrity": "ok"
+          }
+        },
+        "process": {
+          "pid": 36324,
+          "port": 61402,
+          "ready": true,
+          "exited": true
+        },
+        "exitCode": 0,
+        "signal": null,
+        "status": "passed"
+      },
+      "metrics": {
+        "durationMs": 22336.1785,
+        "requests": 2528,
+        "requestsPerSecond": 113.17961127504421,
+        "httpRequestsIncludingReadiness": 2529,
+        "unexpectedErrorRate": 0,
+        "unexpectedErrors": 0,
+        "businessCheckRate": 1,
+        "businessPassed": 2528,
+        "businessFailed": 0,
+        "expectedDeclineResponses": 0,
+        "latencyMs": {
+          "avg": 0.9289823971518985,
+          "med": 0.92885,
+          "p(90)": 1.3079900000000004,
+          "p(95)": 1.47643,
+          "p(99)": 1.8634020000000002
+        },
+        "endpointLatencyMs": {
+          "avg": 0.9289823971518985,
+          "med": 0.92885,
+          "p(90)": 1.3079900000000004,
+          "p(95)": 1.47643,
+          "p(99)": 1.8634020000000002
+        },
+        "endpointScope": "catalog",
+        "thresholds": [
+          {
+            "metric": "commerce_unexpected_errors",
+            "expression": "rate<0.01",
+            "passed": true
+          },
+          {
+            "metric": "commerce_business_checks",
+            "expression": "rate>0.99",
+            "passed": true
+          },
+          {
+            "metric": "commerce_product_latency",
+            "expression": "p(95)<500",
+            "passed": true
+          }
+        ]
+      },
+      "source": {
+        "run": "artifacts/phase-4/2026-11-27T07-17-05-702Z-load-a4ef95b2/run.json",
+        "runSha256": "844b8e9f8f21c60c5386f3ca54671914fd7667959ed5e633ecbc93b4254c5572",
+        "summary": "artifacts/phase-4/2026-11-27T07-17-05-702Z-load-a4ef95b2/k6-summary.json",
+        "summarySha256": "0e5b0c3c21bfe4fa8fd6848168a2fc0d69d38db19c9036c4473c50a0df32de84"
+      }
+    },
+    {
+      "run": {
+        "schemaVersion": 1,
+        "id": "2026-11-27T07-17-29-102Z-stress-f755403f",
+        "scenario": "stress",
+        "startedAt": "2026-11-27T07:17:29.102Z",
+        "finishedAt": "2026-11-27T07:17:54.212Z",
+        "k6": "k6.exe v2.4.0 (commit/dd9395906d, go1.26.11, windows/amd64)",
+        "application": {
+          "version": "0.1.0",
+          "commit": null,
+          "mode": "compiled",
+          "bundleSha256": {
+            "app": "b763bb5979d29517dcd273c77ef5753083770ff955d404807c8d759045725c13",
+            "auth": "cf3e53c461abdd02cde6602d46fc7178a093e0207cce60a10a2c2a9ec11baabf",
+            "commerce": "586606140819ea1e7601b1d7cf060bb569dcaf235afbb1571effbee91779032c",
+            "contracts": "bdf4bfd4014de856bbc430197b88f6e5f1668c3ff2f4c403cef601a1608de90c",
+            "db": "a8e0dc5f34ca75a47562cd038ea1f10b4f16cf18b257c5ee2b169ed4c795eb9d",
+            "seed": "f255a863df69dae820fe006ace8c48709434c9b28527d0d425b235d226a8ac71"
+          }
+        },
+        "environment": {
+          "platform": "win32",
+          "release": "10.0.26200",
+          "arch": "x64",
+          "node": "v26.13.0",
+          "logicalCpus": 16,
+          "cpu": "AMD Ryzen 7 4800H with Radeon Graphics         ",
+          "memoryBytes": 33737949184,
+          "businessClock": "2026-01-15"
+        },
+        "config": {
+          "name": "stress",
+          "peakVus": 40,
+          "pauseMs": 350,
+          "schedule": {
+            "executor": "ramping-vus",
+            "startVUs": 1,
+            "stages": [
+              {
+                "duration": "4s",
+                "target": 10
+              },
+              {
+                "duration": "4s",
+                "target": 20
+              },
+              {
+                "duration": "5s",
+                "target": 40
+              },
+              {
+                "duration": "7s",
+                "target": 40
+              },
+              {
+                "duration": "4s",
+                "target": 0
+              }
+            ],
+            "gracefulRampDown": "4s",
+            "gracefulStop": "4s"
+          }
+        },
+        "workloadSha256": {
+          "workload.js": "fbbc9a761d5a96060c28f8bf224b24413742888b8e6a21ed61b0b84d00d04ea0",
+          "transactions.js": "4c5adc9795afdbf9a0d656040141622c8da2a3d72e34e653f0e947cdb2b762d3",
+          "config.mjs": "ced7d0547e3a69f990877e9f74dfec6e3a5259762b5cbbee1111fa4970cb79ac"
+        },
+        "database": {
+          "developmentBefore": "d6360d63b8147f8e22860f989a98960b02e8eaa9eccc67bcfae2799d4646184b",
+          "developmentAfter": "d6360d63b8147f8e22860f989a98960b02e8eaa9eccc67bcfae2799d4646184b",
+          "removed": true,
+          "invariants": {
+            "foreignKeyViolations": 0,
+            "violations": 0,
+            "orders": 0,
+            "payments": 0,
+            "cartItems": 0,
+            "idempotencyRecords": 0,
+            "orderItems": 0,
+            "distinctOrderBuyers": 0,
+            "declinedPayments": 0,
+            "notebookUnitsSold": 0,
+            "orderTotalIdr": 0,
+            "initialStock": 34,
+            "remainingStock": 34,
+            "integrity": "ok"
+          }
+        },
+        "process": {
+          "pid": 34980,
+          "port": 54291,
+          "ready": true,
+          "exited": true
+        },
+        "exitCode": 0,
+        "signal": null,
+        "status": "passed"
+      },
+      "metrics": {
+        "durationMs": 24226.146,
+        "requests": 6688,
+        "requestsPerSecond": 276.065371685616,
+        "httpRequestsIncludingReadiness": 6689,
+        "unexpectedErrorRate": 0,
+        "unexpectedErrors": 0,
+        "businessCheckRate": 1,
+        "businessPassed": 6688,
+        "businessFailed": 0,
+        "expectedDeclineResponses": 0,
+        "latencyMs": {
+          "avg": 0.9240475179425854,
+          "med": 0.87385,
+          "p(90)": 1.4450700000000003,
+          "p(95)": 1.6912199999999997,
+          "p(99)": 2.3500650000000003
+        },
+        "endpointLatencyMs": {
+          "avg": 0.9240475179425854,
+          "med": 0.87385,
+          "p(90)": 1.4450700000000003,
+          "p(95)": 1.6912199999999997,
+          "p(99)": 2.3500650000000003
+        },
+        "endpointScope": "catalog",
+        "thresholds": [
+          {
+            "metric": "commerce_business_checks",
+            "expression": "rate>0.99",
+            "passed": true
+          },
+          {
+            "metric": "commerce_product_latency",
+            "expression": "p(95)<500",
+            "passed": true
+          },
+          {
+            "metric": "commerce_unexpected_errors",
+            "expression": "rate<0.01",
+            "passed": true
+          }
+        ]
+      },
+      "source": {
+        "run": "artifacts/phase-4/2026-11-27T07-17-29-102Z-stress-f755403f/run.json",
+        "runSha256": "afeefd99af733abab346ff88dbc6b2ddfc85f7521027cc37c478ee095cdecec8",
+        "summary": "artifacts/phase-4/2026-11-27T07-17-29-102Z-stress-f755403f/k6-summary.json",
+        "summarySha256": "8866aab9881daea68a18308b12a2d901544886f1b0fb3b57fc5e1704debcd988"
+      }
+    },
+    {
+      "run": {
+        "schemaVersion": 1,
+        "id": "2026-11-27T07-17-54-409Z-spike-3b33863e",
+        "scenario": "spike",
+        "startedAt": "2026-11-27T07:17:54.409Z",
+        "finishedAt": "2026-11-27T07:18:13.337Z",
+        "k6": "k6.exe v2.4.0 (commit/dd9395906d, go1.26.11, windows/amd64)",
+        "application": {
+          "version": "0.1.0",
+          "commit": null,
+          "mode": "compiled",
+          "bundleSha256": {
+            "app": "b763bb5979d29517dcd273c77ef5753083770ff955d404807c8d759045725c13",
+            "auth": "cf3e53c461abdd02cde6602d46fc7178a093e0207cce60a10a2c2a9ec11baabf",
+            "commerce": "586606140819ea1e7601b1d7cf060bb569dcaf235afbb1571effbee91779032c",
+            "contracts": "bdf4bfd4014de856bbc430197b88f6e5f1668c3ff2f4c403cef601a1608de90c",
+            "db": "a8e0dc5f34ca75a47562cd038ea1f10b4f16cf18b257c5ee2b169ed4c795eb9d",
+            "seed": "f255a863df69dae820fe006ace8c48709434c9b28527d0d425b235d226a8ac71"
+          }
+        },
+        "environment": {
+          "platform": "win32",
+          "release": "10.0.26200",
+          "arch": "x64",
+          "node": "v26.13.0",
+          "logicalCpus": 16,
+          "cpu": "AMD Ryzen 7 4800H with Radeon Graphics         ",
+          "memoryBytes": 33737949184,
+          "businessClock": "2026-01-15"
+        },
+        "config": {
+          "name": "spike",
+          "peakVus": 25,
+          "pauseMs": 350,
+          "schedule": {
+            "executor": "ramping-vus",
+            "startVUs": 1,
+            "stages": [
+              {
+                "duration": "4s",
+                "target": 1
+              },
+              {
+                "duration": "1s",
+                "target": 25
+              },
+              {
+                "duration": "5s",
+                "target": 25
+              },
+              {
+                "duration": "1s",
+                "target": 1
+              },
+              {
+                "duration": "5s",
+                "target": 1
+              },
+              {
+                "duration": "2s",
+                "target": 0
+              }
+            ],
+            "gracefulRampDown": "4s",
+            "gracefulStop": "4s"
+          }
+        },
+        "workloadSha256": {
+          "workload.js": "fbbc9a761d5a96060c28f8bf224b24413742888b8e6a21ed61b0b84d00d04ea0",
+          "transactions.js": "4c5adc9795afdbf9a0d656040141622c8da2a3d72e34e653f0e947cdb2b762d3",
+          "config.mjs": "ced7d0547e3a69f990877e9f74dfec6e3a5259762b5cbbee1111fa4970cb79ac"
+        },
+        "database": {
+          "developmentBefore": "d6360d63b8147f8e22860f989a98960b02e8eaa9eccc67bcfae2799d4646184b",
+          "developmentAfter": "d6360d63b8147f8e22860f989a98960b02e8eaa9eccc67bcfae2799d4646184b",
+          "removed": true,
+          "invariants": {
+            "foreignKeyViolations": 0,
+            "violations": 0,
+            "orders": 0,
+            "payments": 0,
+            "cartItems": 0,
+            "idempotencyRecords": 0,
+            "orderItems": 0,
+            "distinctOrderBuyers": 0,
+            "declinedPayments": 0,
+            "notebookUnitsSold": 0,
+            "orderTotalIdr": 0,
+            "initialStock": 34,
+            "remainingStock": 34,
+            "integrity": "ok"
+          }
+        },
+        "process": {
+          "pid": 34412,
+          "port": 54340,
+          "ready": true,
+          "exited": true
+        },
+        "exitCode": 0,
+        "signal": null,
+        "status": "passed"
+      },
+      "metrics": {
+        "durationMs": 18096.7221,
+        "requests": 1876,
+        "requestsPerSecond": 103.66518254706469,
+        "httpRequestsIncludingReadiness": 1877,
+        "unexpectedErrorRate": 0,
+        "unexpectedErrors": 0,
+        "businessCheckRate": 1,
+        "businessPassed": 1876,
+        "businessFailed": 0,
+        "expectedDeclineResponses": 0,
+        "latencyMs": {
+          "avg": 0.9502037313432825,
+          "med": 0.9476,
+          "p(90)": 1.4388,
+          "p(95)": 1.599175,
+          "p(99)": 2.05565
+        },
+        "endpointLatencyMs": {
+          "avg": 0.9502037313432825,
+          "med": 0.9476,
+          "p(90)": 1.4388,
+          "p(95)": 1.599175,
+          "p(99)": 2.05565
+        },
+        "endpointScope": "catalog",
+        "thresholds": [
+          {
+            "metric": "commerce_product_latency",
+            "expression": "p(95)<500",
+            "passed": true
+          },
+          {
+            "metric": "commerce_unexpected_errors",
+            "expression": "rate<0.01",
+            "passed": true
+          },
+          {
+            "metric": "commerce_business_checks",
+            "expression": "rate>0.99",
+            "passed": true
+          }
+        ]
+      },
+      "source": {
+        "run": "artifacts/phase-4/2026-11-27T07-17-54-409Z-spike-3b33863e/run.json",
+        "runSha256": "432b49d0b98e18ea7b19d4c17886e0ddf63a2d08eb86e2fa12de91a48aa03284",
+        "summary": "artifacts/phase-4/2026-11-27T07-17-54-409Z-spike-3b33863e/k6-summary.json",
+        "summarySha256": "e1e2d9711093a383a717c32225c40f9847195a8eb32d1158687f26e1731deefe"
+      }
+    },
+    {
+      "run": {
+        "schemaVersion": 1,
+        "id": "2026-11-27T07-18-13-542Z-transactions-9437f01b",
+        "scenario": "transactions",
+        "startedAt": "2026-11-27T07:18:13.542Z",
+        "finishedAt": "2026-11-27T07:18:15.128Z",
+        "k6": "k6.exe v2.4.0 (commit/dd9395906d, go1.26.11, windows/amd64)",
+        "application": {
+          "version": "0.1.0",
+          "commit": null,
+          "mode": "compiled",
+          "bundleSha256": {
+            "app": "b763bb5979d29517dcd273c77ef5753083770ff955d404807c8d759045725c13",
+            "auth": "cf3e53c461abdd02cde6602d46fc7178a093e0207cce60a10a2c2a9ec11baabf",
+            "commerce": "586606140819ea1e7601b1d7cf060bb569dcaf235afbb1571effbee91779032c",
+            "contracts": "bdf4bfd4014de856bbc430197b88f6e5f1668c3ff2f4c403cef601a1608de90c",
+            "db": "a8e0dc5f34ca75a47562cd038ea1f10b4f16cf18b257c5ee2b169ed4c795eb9d",
+            "seed": "f255a863df69dae820fe006ace8c48709434c9b28527d0d425b235d226a8ac71"
+          }
+        },
+        "environment": {
+          "platform": "win32",
+          "release": "10.0.26200",
+          "arch": "x64",
+          "node": "v26.13.0",
+          "logicalCpus": 16,
+          "cpu": "AMD Ryzen 7 4800H with Radeon Graphics         ",
+          "memoryBytes": 33737949184,
+          "businessClock": "2026-01-15"
+        },
+        "config": {
+          "name": "transactions",
+          "peakVus": 12,
+          "pauseMs": 0,
+          "schedule": {
+            "executor": "per-vu-iterations",
+            "vus": 12,
+            "iterations": 1,
+            "maxDuration": "20s",
+            "gracefulStop": "4s"
+          }
+        },
+        "workloadSha256": {
+          "workload.js": "fbbc9a761d5a96060c28f8bf224b24413742888b8e6a21ed61b0b84d00d04ea0",
+          "transactions.js": "4c5adc9795afdbf9a0d656040141622c8da2a3d72e34e653f0e947cdb2b762d3",
+          "config.mjs": "ced7d0547e3a69f990877e9f74dfec6e3a5259762b5cbbee1111fa4970cb79ac"
+        },
+        "database": {
+          "developmentBefore": "d6360d63b8147f8e22860f989a98960b02e8eaa9eccc67bcfae2799d4646184b",
+          "developmentAfter": "d6360d63b8147f8e22860f989a98960b02e8eaa9eccc67bcfae2799d4646184b",
+          "removed": true,
+          "invariants": {
+            "foreignKeyViolations": 0,
+            "violations": 0,
+            "orders": 9,
+            "payments": 12,
+            "cartItems": 3,
+            "idempotencyRecords": 12,
+            "orderItems": 9,
+            "distinctOrderBuyers": 9,
+            "declinedPayments": 3,
+            "notebookUnitsSold": 9,
+            "orderTotalIdr": 855000,
+            "initialStock": 34,
+            "remainingStock": 25,
+            "integrity": "ok"
+          }
+        },
+        "process": {
+          "pid": 19916,
+          "port": 54373,
+          "ready": true,
+          "exited": true
+        },
+        "exitCode": 0,
+        "signal": null,
+        "status": "passed"
+      },
+      "metrics": {
+        "durationMs": 159.3212,
+        "requests": 48,
+        "requestsPerSecond": 301.27817264745687,
+        "httpRequestsIncludingReadiness": 49,
+        "unexpectedErrorRate": 0,
+        "unexpectedErrors": 0,
+        "businessCheckRate": 1,
+        "businessPassed": 48,
+        "businessFailed": 0,
+        "expectedDeclineResponses": 6,
+        "latencyMs": {
+          "avg": 37.36741458333333,
+          "med": 36.320750000000004,
+          "p(90)": 57.569840000000006,
+          "p(95)": 62.707335,
+          "p(99)": 69.66017400000001
+        },
+        "endpointLatencyMs": {
+          "avg": 35.92699166666667,
+          "med": 35.637100000000004,
+          "p(90)": 55.25971,
+          "p(95)": 56.83694,
+          "p(99)": 60.378246
+        },
+        "endpointScope": "checkout-create-and-replay",
+        "thresholds": [
+          {
+            "metric": "commerce_business_checks",
+            "expression": "rate>0.99",
+            "passed": true
+          },
+          {
+            "metric": "commerce_unexpected_errors",
+            "expression": "rate<0.01",
+            "passed": true
+          },
+          {
+            "metric": "commerce_checkout_latency",
+            "expression": "p(95)<1000",
+            "passed": true
+          }
+        ]
+      },
+      "source": {
+        "run": "artifacts/phase-4/2026-11-27T07-18-13-542Z-transactions-9437f01b/run.json",
+        "runSha256": "88cd83b2f3cb324609e8e9d9b58013b34b6f934ab468e9e2c7772bbf4db33a74",
+        "summary": "artifacts/phase-4/2026-11-27T07-18-13-542Z-transactions-9437f01b/k6-summary.json",
+        "summarySha256": "772a3e872cce20f8e62de3b6bf58985477fe4dd2ece5c144f452da400ca2ae7a"
+      }
+    },
+    {
+      "run": {
+        "schemaVersion": 1,
+        "id": "2026-11-27T07-18-15-330Z-threshold-probe-989b5ce6",
+        "scenario": "threshold-probe",
+        "startedAt": "2026-11-27T07:18:15.330Z",
+        "finishedAt": "2026-11-27T07:18:21.463Z",
+        "k6": "k6.exe v2.4.0 (commit/dd9395906d, go1.26.11, windows/amd64)",
+        "application": {
+          "version": "0.1.0",
+          "commit": null,
+          "mode": "compiled",
+          "bundleSha256": {
+            "app": "b763bb5979d29517dcd273c77ef5753083770ff955d404807c8d759045725c13",
+            "auth": "cf3e53c461abdd02cde6602d46fc7178a093e0207cce60a10a2c2a9ec11baabf",
+            "commerce": "586606140819ea1e7601b1d7cf060bb569dcaf235afbb1571effbee91779032c",
+            "contracts": "bdf4bfd4014de856bbc430197b88f6e5f1668c3ff2f4c403cef601a1608de90c",
+            "db": "a8e0dc5f34ca75a47562cd038ea1f10b4f16cf18b257c5ee2b169ed4c795eb9d",
+            "seed": "f255a863df69dae820fe006ace8c48709434c9b28527d0d425b235d226a8ac71"
+          }
+        },
+        "environment": {
+          "platform": "win32",
+          "release": "10.0.26200",
+          "arch": "x64",
+          "node": "v26.13.0",
+          "logicalCpus": 16,
+          "cpu": "AMD Ryzen 7 4800H with Radeon Graphics         ",
+          "memoryBytes": 33737949184,
+          "businessClock": "2026-01-15"
+        },
+        "config": {
+          "name": "threshold-probe",
+          "peakVus": 1,
+          "pauseMs": 350,
+          "schedule": {
+            "executor": "constant-vus",
+            "vus": 1,
+            "duration": "5s",
+            "gracefulStop": "4s"
+          }
+        },
+        "workloadSha256": {
+          "workload.js": "fbbc9a761d5a96060c28f8bf224b24413742888b8e6a21ed61b0b84d00d04ea0",
+          "transactions.js": "4c5adc9795afdbf9a0d656040141622c8da2a3d72e34e653f0e947cdb2b762d3",
+          "config.mjs": "ced7d0547e3a69f990877e9f74dfec6e3a5259762b5cbbee1111fa4970cb79ac"
+        },
+        "database": {
+          "developmentBefore": "d6360d63b8147f8e22860f989a98960b02e8eaa9eccc67bcfae2799d4646184b",
+          "developmentAfter": "d6360d63b8147f8e22860f989a98960b02e8eaa9eccc67bcfae2799d4646184b",
+          "removed": true,
+          "invariants": {
+            "foreignKeyViolations": 0,
+            "violations": 0,
+            "orders": 0,
+            "payments": 0,
+            "cartItems": 0,
+            "idempotencyRecords": 0,
+            "orderItems": 0,
+            "distinctOrderBuyers": 0,
+            "declinedPayments": 0,
+            "notebookUnitsSold": 0,
+            "orderTotalIdr": 0,
+            "initialStock": 34,
+            "remainingStock": 34,
+            "integrity": "ok"
+          }
+        },
+        "process": {
+          "pid": 36376,
+          "port": 54389,
+          "ready": true,
+          "exited": true
+        },
+        "exitCode": 99,
+        "signal": null,
+        "status": "threshold-failed"
+      },
+      "metrics": {
+        "durationMs": 5283.4579,
+        "requests": 15,
+        "requestsPerSecond": 2.839049782151193,
+        "httpRequestsIncludingReadiness": 16,
+        "unexpectedErrorRate": 0,
+        "unexpectedErrors": 0,
+        "businessCheckRate": 1,
+        "businessPassed": 15,
+        "businessFailed": 0,
+        "expectedDeclineResponses": 0,
+        "latencyMs": {
+          "avg": 1.5631533333333332,
+          "med": 1.5024,
+          "p(90)": 2.13134,
+          "p(95)": 2.3236999999999997,
+          "p(99)": 2.50402
+        },
+        "endpointLatencyMs": {
+          "avg": 1.5631533333333332,
+          "med": 1.5024,
+          "p(90)": 2.13134,
+          "p(95)": 2.3236999999999997,
+          "p(99)": 2.50402
+        },
+        "endpointScope": "catalog",
+        "thresholds": [
+          {
+            "metric": "commerce_unexpected_errors",
+            "expression": "rate<0.01",
+            "passed": true
+          },
+          {
+            "metric": "commerce_product_latency",
+            "expression": "p(95)<500",
+            "passed": true
+          },
+          {
+            "metric": "commerce_product_latency",
+            "expression": "p(95)<0",
+            "passed": false
+          },
+          {
+            "metric": "commerce_business_checks",
+            "expression": "rate>0.99",
+            "passed": true
+          }
+        ]
+      },
+      "source": {
+        "run": "artifacts/phase-4/2026-11-27T07-18-15-330Z-threshold-probe-989b5ce6/run.json",
+        "runSha256": "1048335f10200e1bdb0cfd82a64b38f56108ec8b2d551314c14a5982a717d924",
+        "summary": "artifacts/phase-4/2026-11-27T07-18-15-330Z-threshold-probe-989b5ce6/k6-summary.json",
+        "summarySha256": "8dc7b05defdb408d8cf63ec08df70eef8c9e6d9758425a116936a7141353d729"
+      }
+    }
+  ]
+}

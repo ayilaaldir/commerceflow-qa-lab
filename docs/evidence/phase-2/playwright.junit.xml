@@ -1,0 +1,164 @@
+<testsuites id="" name="" tests="69" failures="0" skipped="0" errors="0" time="38.557129">
+<testsuite name="api\authentication\sessions.spec.ts" timestamp="2026-11-27T06:16:59.546Z" tests="5" failures="0" skipped="0" time="4.439" errors="0">
+<testcase name="API-AUTH-001 Login issues a scoped session for the correct account" classname="api\authentication\sessions.spec.ts" time="0.932">
+</testcase>
+<testcase name="API-AUTH-002 Wrong credentials leave the session anonymous" classname="api\authentication\sessions.spec.ts" time="0.936">
+</testcase>
+<testcase name="API-AUTH-003 Registration requires complete synthetic credentials" classname="api\authentication\sessions.spec.ts" time="0.832">
+</testcase>
+<testcase name="API-AUTH-004 Registration normalizes email and rejects a duplicate" classname="api\authentication\sessions.spec.ts" time="0.878">
+</testcase>
+<testcase name="API-AUTH-005 Logout revokes the saved session" classname="api\authentication\sessions.spec.ts" time="0.861">
+</testcase>
+</testsuite>
+<testsuite name="api\authorization\roles.spec.ts" timestamp="2026-11-27T06:16:59.546Z" tests="5" failures="0" skipped="0" time="4.229" errors="0">
+<testcase name="API-AUTHZ-001 Anonymous sessions cannot read protected resources" classname="api\authorization\roles.spec.ts" time="0.789">
+</testcase>
+<testcase name="API-AUTHZ-002 Customer cannot update inventory or list all orders" classname="api\authorization\roles.spec.ts" time="0.847">
+</testcase>
+<testcase name="API-AUTHZ-003 Order detail and history are owner scoped" classname="api\authorization\roles.spec.ts" time="0.91">
+</testcase>
+<testcase name="API-ADMIN-001 Administrator can inspect all sales and manage inventory" classname="api\authorization\roles.spec.ts" time="0.892">
+</testcase>
+<testcase name="API-ADMIN-002 Invalid stock updates cannot persist" classname="api\authorization\roles.spec.ts" time="0.791">
+</testcase>
+</testsuite>
+<testsuite name="api\cart\items.spec.ts" timestamp="2026-11-27T06:16:59.546Z" tests="9" failures="0" skipped="0" time="7.498" errors="0">
+<testcase name="API-CART-001 Distinct cart lines use catalog prices" classname="api\cart\items.spec.ts" time="0.84">
+</testcase>
+<testcase name="API-CART-002 A nonexistent product cannot create a line" classname="api\cart\items.spec.ts" time="0.815">
+</testcase>
+<testcase name="API-CART-003 Quantity validation rejects missing, zero, negative and fractional units" classname="api\cart\items.spec.ts" time="0.822">
+</testcase>
+<testcase name="API-CART-004 Cart increments enforce the maximum cumulatively" classname="api\cart\items.spec.ts" time="0.808">
+</testcase>
+<testcase name="API-CART-005 Available stock limits both add and replacement" classname="api\cart\items.spec.ts" time="0.851">
+</testcase>
+<testcase name="API-CART-006 Replacing a quantity recalculates totals" classname="api\cart\items.spec.ts" time="0.84">
+</testcase>
+<testcase name="API-CART-007 Removing the last line clears coupon and shipping" classname="api\cart\items.spec.ts" time="0.837">
+</testcase>
+<testcase name="API-CART-008 Customer cart modifications are owner scoped" classname="api\cart\items.spec.ts" time="0.868">
+</testcase>
+<testcase name="API-DISC-001 Applying an invalid coupon preserves an existing eligible code" classname="api\cart\items.spec.ts" time="0.817">
+</testcase>
+</testsuite>
+<testsuite name="api\catalog\products.spec.ts" timestamp="2026-11-27T06:16:59.546Z" tests="7" failures="0" skipped="0" time="5.058" errors="0">
+<testcase name="API-CAT-001 Default catalog page obeys the response contract" classname="api\catalog\products.spec.ts" time="0.715">
+</testcase>
+<testcase name="API-CAT-002 Product details match independent database fields" classname="api\catalog\products.spec.ts" time="0.72">
+</testcase>
+<testcase name="API-CAT-003 Unknown product has a structured 404" classname="api\catalog\products.spec.ts" time="0.717">
+</testcase>
+<testcase name="API-CAT-004 Text search matches description and ignores case" classname="api\catalog\products.spec.ts" time="0.73">
+</testcase>
+<testcase name="API-CAT-005 Category and price bounds compose" classname="api\catalog\products.spec.ts" time="0.705">
+</testcase>
+<testcase name="API-CAT-006 Price sorting and pagination retain stable ties" classname="api\catalog\products.spec.ts" time="0.73">
+</testcase>
+<testcase name="API-CAT-007 Invalid pagination and price range return validation errors" classname="api\catalog\products.spec.ts" time="0.741">
+</testcase>
+</testsuite>
+<testsuite name="api\checkout\orders.spec.ts" timestamp="2026-11-27T06:16:59.546Z" tests="9" failures="0" skipped="0" time="7.397" errors="0">
+<testcase name="API-ORD-001 Successful multi-line order reconciles with stored order and settlement" classname="api\checkout\orders.spec.ts" time="0.839">
+</testcase>
+<testcase name="API-ORD-002 Delivery validation prevents incomplete or blank orders" classname="api\checkout\orders.spec.ts" time="0.804">
+</testcase>
+<testcase name="API-ORD-003 An empty cart cannot be submitted" classname="api\checkout\orders.spec.ts" time="0.804">
+</testcase>
+<testcase name="API-ORD-004 A decline records the attempt without reducing stock" classname="api\checkout\orders.spec.ts" time="0.829">
+</testcase>
+<testcase name="API-ORD-005 Replayed success returns the original order even after cart clearing" classname="api\checkout\orders.spec.ts" time="0.821">
+</testcase>
+<testcase name="API-ORD-006 A conflicting key reuse cannot change a settled outcome" classname="api\checkout\orders.spec.ts" time="0.809">
+</testcase>
+<testcase name="API-ORD-007 Changed cart invalidates a previously reviewed quote" classname="api\checkout\orders.spec.ts" time="0.832">
+</testcase>
+<testcase name="API-ORD-008 Checkout requires a valid idempotency key" classname="api\checkout\orders.spec.ts" time="0.8">
+</testcase>
+<testcase name="API-ORD-009 Stock is checked again at checkout" classname="api\checkout\orders.spec.ts" time="0.859">
+</testcase>
+</testsuite>
+<testsuite name="e2e\administration\inventory.spec.ts" timestamp="2026-11-27T06:16:59.546Z" tests="3" failures="0" skipped="0" time="3.885" errors="0">
+<testcase name="E2E-ADMIN-001 Administrator updates stock and storefront availability" classname="e2e\administration\inventory.spec.ts" time="1.446">
+</testcase>
+<testcase name="E2E-ADMIN-002 Negative inventory is rejected at the form" classname="e2e\administration\inventory.spec.ts" time="1.327">
+</testcase>
+<testcase name="E2E-ADMIN-003 Customer is stopped at the inventory route" classname="e2e\administration\inventory.spec.ts" time="1.112">
+</testcase>
+</testsuite>
+<testsuite name="e2e\authentication\accounts.spec.ts" timestamp="2026-11-27T06:16:59.546Z" tests="8" failures="0" skipped="0" time="9.168" errors="0">
+<testcase name="E2E-AUTH-001 Sign in and return to the requested cart" classname="e2e\authentication\accounts.spec.ts" time="1.18">
+</testcase>
+<testcase name="E2E-AUTH-002 Invalid password leaves the visitor signed out" classname="e2e\authentication\accounts.spec.ts" time="1.15">
+</testcase>
+<testcase name="E2E-AUTH-003 Unknown synthetic user cannot sign in" classname="e2e\authentication\accounts.spec.ts" time="1.118">
+</testcase>
+<testcase name="E2E-AUTH-004 Required credentials block an empty submission" classname="e2e\authentication\accounts.spec.ts" time="1.042">
+</testcase>
+<testcase name="E2E-AUTH-005 Registration creates an authenticated customer" classname="e2e\authentication\accounts.spec.ts" time="1.346">
+</testcase>
+<testcase name="E2E-AUTH-006 Duplicate registration preserves the original account" classname="e2e\authentication\accounts.spec.ts" time="1.134">
+</testcase>
+<testcase name="E2E-AUTH-007 Malformed email is rejected by the registration form" classname="e2e\authentication\accounts.spec.ts" time="1.05">
+</testcase>
+<testcase name="E2E-AUTH-008 Signing out closes access to order history" classname="e2e\authentication\accounts.spec.ts" time="1.148">
+</testcase>
+</testsuite>
+<testsuite name="e2e\cart\basket.spec.ts" timestamp="2026-11-27T06:16:59.546Z" tests="5" failures="0" skipped="0" time="6.126" errors="0">
+<testcase name="E2E-CART-001 Adding two products and repeating one merges the line" classname="e2e\cart\basket.spec.ts" time="1.447">
+</testcase>
+<testcase name="E2E-CART-002 Quantity changes reprice shipping and survive a refresh" classname="e2e\cart\basket.spec.ts" time="1.256">
+</testcase>
+<testcase name="E2E-CART-003 Removing the last line clears the cart" classname="e2e\cart\basket.spec.ts" time="1.145">
+</testcase>
+<testcase name="E2E-CART-004 The stock boundary disables further quantity increases" classname="e2e\cart\basket.spec.ts" time="1.108">
+</testcase>
+<testcase name="E2E-CART-005 The ten-unit policy applies to well-stocked products" classname="e2e\cart\basket.spec.ts" time="1.17">
+</testcase>
+</testsuite>
+<testsuite name="e2e\catalog\discovery.spec.ts" timestamp="2026-11-27T06:16:59.546Z" tests="9" failures="0" skipped="0" time="10.519" errors="0">
+<testcase name="E2E-CAT-001 Featured products match the first seed page" classname="e2e\catalog\discovery.spec.ts" time="1.099">
+</testcase>
+<testcase name="E2E-CAT-002 Product detail reflects the selected catalog item" classname="e2e\catalog\discovery.spec.ts" time="1.157">
+</testcase>
+<testcase name="E2E-CAT-003 Search finds every keyboard edition" classname="e2e\catalog\discovery.spec.ts" time="1.164">
+</testcase>
+<testcase name="E2E-CAT-004 An empty search can be cleared" classname="e2e\catalog\discovery.spec.ts" time="1.255">
+</testcase>
+<testcase name="E2E-CAT-005 Office category excludes other merchandise" classname="e2e\catalog\discovery.spec.ts" time="1.118">
+</testcase>
+<testcase name="E2E-CAT-006 Inclusive price filters accept an exact price boundary" classname="e2e\catalog\discovery.spec.ts" time="1.228">
+</testcase>
+<testcase name="E2E-CAT-007 Both price sort directions have stable ties" classname="e2e\catalog\discovery.spec.ts" time="1.191">
+</testcase>
+<testcase name="E2E-CAT-008 Pagination changes the product set and returns to the first page" classname="e2e\catalog\discovery.spec.ts" time="1.219">
+</testcase>
+<testcase name="E2E-CAT-009 Sold-out product cannot be added" classname="e2e\catalog\discovery.spec.ts" time="1.088">
+</testcase>
+</testsuite>
+<testsuite name="e2e\checkout\outcomes.spec.ts" timestamp="2026-11-27T06:16:59.546Z" tests="4" failures="0" skipped="0" time="5.221" errors="0">
+<testcase name="E2E-ORD-002 Checkout with an empty cart returns to product discovery" classname="e2e\checkout\outcomes.spec.ts" time="1.132">
+</testcase>
+<testcase name="E2E-ORD-003 Delivery fields are required and have meaningful minimum lengths" classname="e2e\checkout\outcomes.spec.ts" time="1.213">
+</testcase>
+<testcase name="E2E-ORD-004 A decline preserves the cart and permits a subsequent approval" classname="e2e\checkout\outcomes.spec.ts" time="1.438">
+</testcase>
+<testcase name="E2E-ORD-005 Review can be edited before the order is placed" classname="e2e\checkout\outcomes.spec.ts" time="1.438">
+</testcase>
+</testsuite>
+<testsuite name="e2e\checkout\purchase.spec.ts" timestamp="2026-11-27T06:16:59.546Z" tests="1" failures="0" skipped="0" time="1.949" errors="0">
+<testcase name="E2E-ORD-001 Customer purchases two headphones and finds the receipt in history" classname="e2e\checkout\purchase.spec.ts" time="1.949">
+</testcase>
+</testsuite>
+<testsuite name="e2e\discounts\coupons.spec.ts" timestamp="2026-11-27T06:16:59.546Z" tests="4" failures="0" skipped="0" time="5.016" errors="0">
+<testcase name="E2E-DISC-001 Unknown and expired codes leave the original price" classname="e2e\discounts\coupons.spec.ts" time="1.224">
+</testcase>
+<testcase name="E2E-DISC-002 A fixed discount can be applied and removed" classname="e2e\discounts\coupons.spec.ts" time="1.244">
+</testcase>
+<testcase name="E2E-DISC-003 Reducing eligible spend invalidates the applied discount" classname="e2e\discounts\coupons.spec.ts" time="1.211">
+</testcase>
+<testcase name="E2E-DISC-004 Office discount only applies to qualifying items" classname="e2e\discounts\coupons.spec.ts" time="1.337">
+</testcase>
+</testsuite>
+</testsuites>

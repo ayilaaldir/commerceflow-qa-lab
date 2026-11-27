@@ -1,0 +1,147 @@
+[
+  {
+    "id": "A11Y-001",
+    "title": "Visible control labels differ from their accessible names",
+    "classification": "genuine",
+    "requirements": [
+      "CAT-001",
+      "CART-003"
+    ],
+    "tests": [
+      "A11Y-DETAIL-001",
+      "A11Y-LOGIN-001"
+    ],
+    "component": "Store header and detail purchase button",
+    "severity": "serious",
+    "priority": "high",
+    "preconditions": "Open a populated product detail or the login page at desktop width.",
+    "reproduction": "Compare visible text and accessible name for brand, cart count and detail purchase action.",
+    "expected": "Visible label appears in the accessible name for speech input.",
+    "actual": "axe reported label-content-name-mismatch on the brand and cart across seven routes and the purchase button on detail.",
+    "rootCause": "Adjacent JSX text lacked separation and the detail action inserted the product into a different phrase.",
+    "correction": "Separate visible brand and cart text and render the same purchase phrase as its accessible name.",
+    "signature": "label-content-name-mismatch",
+    "environment": "Local Windows x64, Node 26.13, isolated synthetic store; desktop Chromium for accessibility.",
+    "limitations": "Finding limited to the tested page states and axe rules. Requirement references identify affected workflows."
+  },
+  {
+    "id": "A11Y-002",
+    "title": "Service information outside page landmarks",
+    "classification": "genuine",
+    "requirements": [
+      "CAT-001"
+    ],
+    "tests": [
+      "A11Y-CATALOG-001",
+      "A11Y-LOGIN-001"
+    ],
+    "component": "Store shell",
+    "severity": "moderate",
+    "priority": "medium",
+    "preconditions": "Open any reviewed storefront route.",
+    "reproduction": "Run the region rule and inspect the shipping information above the header.",
+    "expected": "Page information belongs to a navigable landmark.",
+    "actual": "The service-bar region fell outside all landmarks on seven routes.",
+    "rootCause": "The shell used a standalone div before the header.",
+    "correction": "Use a complementary landmark named Store information.",
+    "signature": "region",
+    "environment": "Local Windows x64, Node 26.13, isolated synthetic store; desktop Chromium for accessibility.",
+    "limitations": "Finding limited to the tested page states and axe rules. Requirement references identify affected workflows."
+  },
+  {
+    "id": "A11Y-003",
+    "title": "Catalog skips a heading level",
+    "classification": "genuine",
+    "requirements": [
+      "CAT-001"
+    ],
+    "tests": [
+      "A11Y-CATALOG-001"
+    ],
+    "component": "Product listing",
+    "severity": "moderate",
+    "priority": "medium",
+    "preconditions": "Open the standalone populated catalog.",
+    "reproduction": "Inspect headings from Shop the catalog through its first product.",
+    "expected": "Product headings follow the catalog heading by one level.",
+    "actual": "axe identified the transition from the standalone h1 to an h3.",
+    "rootCause": "The home and standalone catalog shared a fixed h3 card.",
+    "correction": "Select h2 under the standalone h1 and h3 under the home catalog h2.",
+    "signature": "heading-order",
+    "environment": "Local Windows x64, Node 26.13, isolated synthetic store; desktop Chromium for accessibility.",
+    "limitations": "Finding limited to the tested page states and axe rules. Requirement references identify affected workflows."
+  },
+  {
+    "id": "SEED-001",
+    "title": "Discount cap omitted",
+    "classification": "intentionally seeded",
+    "requirements": [
+      "DISC-002",
+      "DATA-001"
+    ],
+    "tests": [
+      "REG-DISC-001"
+    ],
+    "component": "Coupon pricing",
+    "severity": "high",
+    "priority": "high",
+    "preconditions": "Two headphones at Rp425,000 and DESK10.",
+    "reproduction": "Apply DESK10 and compare its discount to the independent cap.",
+    "expected": "Rp50,000 discount.",
+    "actual": "The faulty variant returned Rp85,000.",
+    "rootCause": "The variant omitted the coupon cap from the minimum.",
+    "correction": "Use the application's original capped calculation.",
+    "signature": "discount-cap",
+    "environment": "Local Windows x64, Node 26.13, isolated synthetic store; desktop Chromium for accessibility.",
+    "limitations": "Fault exists only in the selected test child. This is a test-effectiveness demonstration."
+  },
+  {
+    "id": "SEED-002",
+    "title": "Duplicate submission loses an approved receipt",
+    "classification": "intentionally seeded",
+    "requirements": [
+      "ORD-004",
+      "DATA-003"
+    ],
+    "tests": [
+      "REG-IDEMP-001"
+    ],
+    "component": "Checkout replay",
+    "severity": "high",
+    "priority": "high",
+    "preconditions": "A successful single-item purchase with a stored buyer-scoped key.",
+    "reproduction": "Resubmit the same request and inspect its HTTP response, order count and stock.",
+    "expected": "HTTP 200 and original receipt.",
+    "actual": "The faulty variant returned HTTP 402 for an already paid order.",
+    "rootCause": "The variant dropped the stored order ID on replay, entering the decline branch.",
+    "correction": "Return the recorded order ID on a matching replay.",
+    "signature": "approved-replay-status",
+    "environment": "Local Windows x64, Node 26.13, isolated synthetic store; desktop Chromium for accessibility.",
+    "limitations": "Fault exists only in the selected test child. This is a test-effectiveness demonstration."
+  },
+  {
+    "id": "SEED-003",
+    "title": "Only one unit deducted for a two-unit sale",
+    "classification": "intentionally seeded",
+    "requirements": [
+      "ORD-002",
+      "DATA-002",
+      "DATA-003"
+    ],
+    "tests": [
+      "REG-STOCK-001"
+    ],
+    "component": "Checkout inventory transaction",
+    "severity": "critical",
+    "priority": "high",
+    "preconditions": "A two-unit notebook order with sufficient stock.",
+    "reproduction": "Compare purchased quantity with independent before and after stock reads.",
+    "expected": "Stock falls by two units.",
+    "actual": "The faulty variant deducted one unit for a paid two-unit line.",
+    "rootCause": "The variant bound a literal one to the quantity decrement.",
+    "correction": "Bind the line quantity for each conditional stock update.",
+    "signature": "stock-deduction",
+    "environment": "Local Windows x64, Node 26.13, isolated synthetic store; desktop Chromium for accessibility.",
+    "limitations": "Fault exists only in the selected test child. This is a test-effectiveness demonstration."
+  }
+]

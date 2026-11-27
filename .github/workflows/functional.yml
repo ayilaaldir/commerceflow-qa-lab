@@ -1,0 +1,60 @@
+name: Functional quality and k6 smoke
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Check out source
+        id: checkout
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - name: Configure Node
+        id: node
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: "26.13.0"
+      - name: Install locked dependencies
+        id: dependencies
+        run: npm ci --no-audit --no-fund
+      - name: Install Playwright browser dependencies
+        id: browsers
+        run: npm run test:install:phase3 -- --with-deps
+      - name: Install pinned k6 OSS
+        id: k6
+        shell: bash
+        run: bash scripts/ci/install-k6.sh
+      - name: Execute the quality gate
+        id: gate
+        run: npm run ci:functional
+      - name: Generate and validate sanitized evidence
+        id: evidence
+        if: always() && steps.checkout.outcome == 'success'
+        env:
+          CF_CI_NODE: ${{ steps.node.outcome }}
+          CF_CI_DEPENDENCIES: ${{ steps.dependencies.outcome }}
+          CF_CI_BROWSERS: ${{ steps.browsers.outcome }}
+          CF_CI_K6: ${{ steps.k6.outcome }}
+          CF_CI_GATE: ${{ steps.gate.outcome }}
+        run: node scripts/evidence/cli.mjs generate --ci functional
+      - name: Retain sanitized reports and diagnostics
+        if: always() && steps.evidence.outputs.ready == 'true'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: functional-evidence-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            artifacts/phase-5/public/
+            artifacts/phase-5/diagnostics/
+          retention-days: 7
+          if-no-files-found: error

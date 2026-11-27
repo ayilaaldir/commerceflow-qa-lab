@@ -1,0 +1,1138 @@
+{
+  "runs": {
+    "playwright": {
+      "directory": "2026-11-27T06-16-58-472Z-all-483223de",
+      "startedAt": "2026-11-27T06:16:59.071Z",
+      "durationMs": 38557.129,
+      "status": "passed",
+      "stats": {
+        "startTime": "2026-11-27T06:16:59.071Z",
+        "duration": 38557.129,
+        "expected": 69,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "version": "1.65.1",
+      "workers": 2,
+      "retries": 0,
+      "browser": "Chromium 159.0.8154.6",
+      "revision": "1255"
+    },
+    "vitest": {
+      "directory": "2026-11-27T06-16-54-111Z-vitest-307dafe2",
+      "startedAt": "2026-11-27T06:16:54.111Z",
+      "durationMs": 3805,
+      "exitCode": 0,
+      "node": "v26.13.0",
+      "platform": "win32",
+      "version": "4.1.12"
+    }
+  },
+  "environment": {
+    "node": "v26.13.0",
+    "platform": "win32",
+    "arch": "x64",
+    "clock": "2026-01-15",
+    "lockfileSha256": "b8019acc22eb516e514bc18b91cdc84e040e5f6a8c9bdc2db6dc374ce2b2d277"
+  },
+  "results": [
+    {
+      "id": "API-AUTH-001",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 932
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "API-AUTH-002",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 936
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "API-AUTH-003",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 832
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "API-AUTH-004",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 878
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "API-AUTH-005",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 861
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "API-AUTHZ-001",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 789
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "API-AUTHZ-002",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 847
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "API-AUTHZ-003",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 910
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "API-ADMIN-001",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 892
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "API-ADMIN-002",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 791
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "API-CART-001",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 840
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "API-CART-002",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 815
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "API-CART-003",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 822
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "API-CART-004",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 808
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "API-CART-005",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 851
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "API-CART-006",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 840
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "API-CART-007",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 837
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "API-CART-008",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 868
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "API-DISC-001",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 817
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "API-CAT-001",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 715
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "API-CAT-002",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 720
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "API-CAT-003",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 717
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "API-CAT-004",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 730
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "API-CAT-005",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 705
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "API-CAT-006",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 730
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "API-CAT-007",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 741
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "API-ORD-001",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 839
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "API-ORD-002",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 804
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "API-ORD-003",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 804
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "API-ORD-004",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 829
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "API-ORD-005",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 821
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "API-ORD-006",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 809
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "API-ORD-007",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 832
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "API-ORD-008",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 800
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "API-ORD-009",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 859
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "E2E-ADMIN-001",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1446
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "E2E-ADMIN-002",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1327
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "E2E-ADMIN-003",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1112
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "E2E-AUTH-001",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1180
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "E2E-AUTH-002",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1150
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "E2E-AUTH-003",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1118
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "E2E-AUTH-004",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1042
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "E2E-AUTH-005",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1346
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "E2E-AUTH-006",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1134
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "E2E-AUTH-007",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1050
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "E2E-AUTH-008",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1148
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "E2E-CART-001",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1447
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "E2E-CART-002",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1256
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "E2E-CART-003",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1145
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "E2E-CART-004",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1108
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "E2E-CART-005",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1170
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "E2E-CAT-001",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1099
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "E2E-CAT-002",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1157
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "E2E-CAT-003",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1164
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "E2E-CAT-004",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1255
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "E2E-CAT-005",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1118
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "E2E-CAT-006",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1228
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "E2E-CAT-007",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1191
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "E2E-CAT-008",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1219
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "E2E-CAT-009",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1088
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "E2E-ORD-002",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1132
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "E2E-ORD-003",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1213
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "E2E-ORD-004",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1438
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "E2E-ORD-005",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1438
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "E2E-ORD-001",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1949
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "E2E-DISC-001",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1224
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "E2E-DISC-002",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1244
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "E2E-DISC-003",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1211
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "E2E-DISC-004",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1337
+        }
+      ],
+      "cleaned": true
+    },
+    {
+      "id": "UNIT-PRICE-001",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 2.14670000000001
+        }
+      ]
+    },
+    {
+      "id": "UNIT-PRICE-002",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 0.345799999999997
+        }
+      ]
+    },
+    {
+      "id": "UNIT-PRICE-003",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 0.11020000000002028
+        }
+      ]
+    },
+    {
+      "id": "UNIT-PRICE-004",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 0.10949999999996862
+        }
+      ]
+    },
+    {
+      "id": "UNIT-PRICE-005",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 0.712099999999964
+        }
+      ]
+    },
+    {
+      "id": "UNIT-PRICE-006",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 0.1338000000000079
+        }
+      ]
+    },
+    {
+      "id": "UNIT-PRICE-007",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 0.22329999999999472
+        }
+      ]
+    },
+    {
+      "id": "UNIT-PRICE-008",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 0.11889999999999645
+        }
+      ]
+    },
+    {
+      "id": "UNIT-PRICE-009",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 0.14079999999995607
+        }
+      ]
+    },
+    {
+      "id": "INT-STORE-001",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 302.86490000000003
+        }
+      ]
+    },
+    {
+      "id": "INT-STORE-002",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 147.6971000000001
+        }
+      ]
+    },
+    {
+      "id": "INT-STORE-003",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 161.82960000000003
+        }
+      ]
+    },
+    {
+      "id": "INT-STORE-004",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 153.31279999999992
+        }
+      ]
+    },
+    {
+      "id": "INT-STORE-005",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 158.98810000000003
+        }
+      ]
+    },
+    {
+      "id": "INT-STORE-006",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 140.1989000000001
+        }
+      ]
+    },
+    {
+      "id": "INT-STORE-007",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 191.3194000000001
+        }
+      ]
+    },
+    {
+      "id": "INT-STORE-008",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 203.6801999999998
+        }
+      ]
+    },
+    {
+      "id": "INT-STORE-009",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 227.93200000000024
+        }
+      ]
+    },
+    {
+      "id": "INT-STORE-010",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 140.14829999999984
+        }
+      ]
+    },
+    {
+      "id": "INT-STORE-011",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 208.32079999999996
+        }
+      ]
+    },
+    {
+      "id": "INT-STORE-012",
+      "status": "passed",
+      "attempts": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 177.75739999999996
+        }
+      ]
+    }
+  ],
+  "backendCoverage": {
+    "files": [
+      "apps/api/src/auth.ts",
+      "apps/api/src/commerce.ts"
+    ],
+    "total": {
+      "lines": {
+        "total": 96,
+        "covered": 93,
+        "skipped": 0,
+        "pct": 96.87
+      },
+      "statements": {
+        "total": 106,
+        "covered": 101,
+        "skipped": 0,
+        "pct": 95.28
+      },
+      "functions": {
+        "total": 21,
+        "covered": 21,
+        "skipped": 0,
+        "pct": 100
+      },
+      "branches": {
+        "total": 70,
+        "covered": 65,
+        "skipped": 0,
+        "pct": 92.85
+      },
+      "branchesTrue": {
+        "total": 0,
+        "covered": 0,
+        "skipped": 0,
+        "pct": "Unknown"
+      }
+    }
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "browser": "159.0.8154.6",
+  "checkedAt": "2026-11-27T08:15:33.394Z",
+  "desktop": [
+    1440,
+    1050
+  ],
+  "mobile": [
+    [
+      390,
+      844
+    ],
+    [
+      360,
+      780
+    ]
+  ],
+  "before": [
+    {
+      "name": "desktop overview",
+      "violations": [],
+      "incomplete": [],
+      "reasonCount": 0,
+      "reasons": []
+    },
+    {
+      "name": "desktop executions",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "reasonCount": 6,
+      "reasons": [
+        "bgImage"
+      ]
+    },
+    {
+      "name": "desktop performance",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ],
+      "reasonCount": 2,
+      "reasons": [
+        "bgImage"
+      ]
+    },
+    {
+      "name": "390px mobile overview",
+      "violations": [],
+      "incomplete": [],
+      "reasonCount": 0,
+      "reasons": []
+    }
+  ],
+  "after": [
+    {
+      "name": "desktop overview",
+      "violations": [],
+      "incomplete": [],
+      "contrastReview": []
+    },
+    {
+      "name": "desktop executions",
+      "violations": [],
+      "incomplete": [],
+      "contrastReview": []
+    },
+    {
+      "name": "desktop performance",
+      "violations": [],
+      "incomplete": [],
+      "contrastReview": []
+    },
+    {
+      "name": "390px mobile overview",
+      "violations": [],
+      "incomplete": [],
+      "contrastReview": []
+    }
+  ],
+  "representativeMeasurements": [
+    {
+      "name": "Executions table header",
+      "ratio": 6.61,
+      "minimum": 4.5,
+      "foreground": "rgb(66, 87, 115)",
+      "background": "rgb(237, 243, 250)"
+    },
+    {
+      "name": "Executions select text",
+      "ratio": 7.85,
+      "minimum": 4.5,
+      "foreground": "rgb(64, 83, 109)",
+      "background": "rgb(255, 255, 255)"
+    },
+    {
+      "name": "Executions control boundary",
+      "ratio": 3.75,
+      "minimum": 3,
+      "foreground": "rgb(116, 133, 160)",
+      "background": "rgb(255, 255, 255)"
+    },
+    {
+      "name": "Passing run label",
+      "ratio": 6.61,
+      "minimum": 4.5,
+      "foreground": "rgb(18, 96, 79)",
+      "background": "rgb(228, 245, 238)"
+    },
+    {
+      "name": "Failed run label",
+      "ratio": 6.47,
+      "minimum": 4.5,
+      "foreground": "rgb(154, 42, 58)",
+      "background": "rgb(252, 232, 236)"
+    },
+    {
+      "name": "Keyboard focus indicator",
+      "ratio": 4.15,
+      "minimum": 3,
+      "foreground": "rgb(67, 123, 216)",
+      "background": "rgb(255, 255, 255)"
+    },
+    {
+      "name": "Performance select text",
+      "ratio": 7.85,
+      "minimum": 4.5,
+      "foreground": "rgb(64, 83, 109)",
+      "background": "rgb(255, 255, 255)"
+    },
+    {
+      "name": "Performance control boundary",
+      "ratio": 3.75,
+      "minimum": 3,
+      "foreground": "rgb(116, 133, 160)",
+      "background": "rgb(255, 255, 255)"
+    },
+    {
+      "name": "Chart reading",
+      "ratio": 7.85,
+      "minimum": 4.5,
+      "foreground": "rgb(64, 83, 109)",
+      "background": "rgb(255, 255, 255)"
+    },
+    {
+      "name": "Chart bar against track",
+      "ratio": 4.03,
+      "minimum": 3,
+      "foreground": "rgb(57, 115, 201)",
+      "background": "rgb(231, 238, 249)"
+    },
+    {
+      "name": "Threshold failure label",
+      "ratio": 6.47,
+      "minimum": 4.5,
+      "foreground": "rgb(154, 42, 58)",
+      "background": "rgb(252, 232, 236)"
+    }
+  ]
+}
