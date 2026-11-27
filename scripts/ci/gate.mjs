@@ -153,6 +153,14 @@ function runGate(mode) {
             /artifacts\/phase-4\/([0-9A-Za-z-]+)/,
           )?.[1] ?? null;
       }
+      if (name === "test:advanced" && r.status !== 0) {
+        // Forward only fixed checkout stages and numeric layout measurements.
+        const log = readFileSync(logPath, "utf8").replace(/\r/g, "\n");
+        const layoutFailures = log.matchAll(
+          /^Mobile checkout failure \[(?:mobile-360|mobile-390)\] at (?:navigation|detail|cart|checkout|confirmation)(?: \(\d{2,4}\/\d{2,4} CSS px\))?$/gm,
+        );
+        for (const [failure] of layoutFailures) console.log(failure);
+      }
       console.log(
         command +
           ": " +
