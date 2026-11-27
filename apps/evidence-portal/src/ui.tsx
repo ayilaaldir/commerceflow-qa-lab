@@ -2,6 +2,16 @@ import { CircleAlert, CircleCheck, CircleDot, CircleMinus } from "lucide-react";
 import type { ReactNode } from "react";
 import type { Run } from "./evidence";
 
+export function ActionsLink({ run }: { run: Run }) {
+  const actions = run.context.actions;
+  if (!actions || !/^[1-9]\d*$/.test(actions.runId)) return null;
+  return (
+    <a href={"https://github.com/ayilaaldir/commerceflow-qa-lab/actions/runs/" + actions.runId}>
+      GitHub Actions run #{actions.runId}
+    </a>
+  );
+}
+
 export const labels: Record<string, string> = {
   passed: "Passed",
   failed: "Failed",

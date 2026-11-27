@@ -10,6 +10,7 @@
 import type { Evidence, Regression } from "./evidence";
 import { latestRegression } from "./evidence";
 import {
+  ActionsLink,
   asset,
   date,
   Empty,
@@ -85,9 +86,8 @@ export function Overview({
   data: Evidence;
   generatedAt: string;
 }) {
-  const baseline =
-    latestRegression(data, "local", "latestSuccessful") ??
-    latestRegression(data, "github-actions", "latestSuccessful");
+  const hostedBaseline = latestRegression(data, "github-actions", "latestSuccessful");
+  const baseline = hostedBaseline ?? latestRegression(data, "local", "latestSuccessful");
   const recent = [
     latestRegression(data, "local", "latest"),
     latestRegression(data, "github-actions", "latest"),
@@ -287,14 +287,14 @@ export function Overview({
             <div>
               <dt>Hosted CI</dt>
               <dd>
-                {hosted
-                  ? "Hosted records available"
-                  : "No hosted execution records"}
+                {hostedBaseline ? (
+                  <ActionsLink run={hostedBaseline} />
+                ) : hosted ? "Hosted records available" : "No hosted execution records"}
               </dd>
             </div>
             <div>
-              <dt>Deployment</dt>
-              <dd>Local preview</dd>
+              <dt>Portal</dt>
+              <dd>Static evidence site</dd>
             </div>
             <div>
               <dt>Project</dt>

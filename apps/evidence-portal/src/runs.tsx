@@ -2,6 +2,7 @@ import { useState } from "react";
 import type { Evidence, Regression, Run } from "./evidence";
 import { latestRegression } from "./evidence";
 import {
+  ActionsLink,
   date,
   Empty,
   env,
@@ -228,7 +229,7 @@ function RunOverview({ run }: { run: Run }) {
           <div>
             <dt>Actions run</dt>
             <dd>
-              #{run.context.actions.runId} · attempt{" "}
+              <ActionsLink run={run} /> · attempt{" "}
               {run.context.actions.attempt}
             </dd>
           </div>

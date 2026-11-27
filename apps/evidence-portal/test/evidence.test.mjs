@@ -36,14 +36,15 @@ test("loads the reviewed manifest and evidence at a repository-relative path", a
   );
   assert.equal(result.kind, "ready");
   const run = latestRegression(result.data, "local", "latestSuccessful");
-  assert.equal(result.data.runs.length, 20);
+  assert.equal(result.data.runs.filter((r) => r.context.environment === "local").length, 20);
   assert.equal(run.totals.uniqueExecuted, 112);
   assert.equal(run.totals.executedInstances, 135);
   assert.equal(run.requirements.counts.criticalVerified, 10);
-  assert.equal(
-    latestRegression(result.data, "github-actions", "latest"),
-    undefined,
-  );
+  const hosted = latestRegression(result.data, "github-actions", "latestSuccessful");
+  assert.equal(hosted.context.environment, "github-actions");
+  assert.notEqual(hosted.id, run.id);
+  assert.equal(hosted.totals.outcomes.passed, 135);
+  assert.equal(result.data.runs.filter((r) => r.kind === "regression" && r.context.environment === "github-actions" && r.status === "failed").length, 2);
 });
 test("distinguishes missing manifest, missing payload and network error", async () => {
   for (const read of [

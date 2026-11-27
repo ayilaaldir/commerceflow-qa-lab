@@ -99,8 +99,8 @@ function App() {
   const local = data?.runs.some((r) => r.context.environment === "local");
   const verified =
     data &&
-    (latestRegression(data, "local", "latestSuccessful") ??
-      latestRegression(data, "github-actions", "latestSuccessful"));
+    (latestRegression(data, "github-actions", "latestSuccessful") ??
+      latestRegression(data, "local", "latestSuccessful"));
   const tests = new Map(metadata?.tests.map((test) => [test.id, test]) ?? []);
   const title = section[1],
     key = section[0];

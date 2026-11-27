@@ -55,6 +55,12 @@ assert.equal(
 const baseline = evidence.runs.find(
   (r) => r.id === evidence.latest["regression-local"].latestSuccessful,
 );
+const hosted = evidence.runs.filter((r) => r.context.environment === "github-actions");
+const hostedRegression = hosted.find(
+  (r) => r.id === evidence.latest["regression-github-actions"]?.latestSuccessful,
+);
+const shown = hostedRegression ?? baseline;
+const published = process.argv.includes("--published");
 const extensions = {
   html: "text/html",
   js: "text/javascript",
@@ -77,12 +83,16 @@ const server = createServer((request, response) => {
     .writeHead(200, { "Content-Type": extensions[file.split(".").at(-1)] })
     .end(readFileSync(join(dist, file)));
 });
-server.listen(0, "127.0.0.1");
-await once(server, "listening");
-const base = "http://127.0.0.1:" + server.address().port + prefix;
+if (!published) {
+  server.listen(0, "127.0.0.1");
+  await once(server, "listening");
+}
+const base = published
+  ? "https://ayilaaldir.github.io" + prefix
+  : "http://127.0.0.1:" + server.address().port + prefix;
 const releaseAudit = process.argv.includes("--release-audit");
 const proof = resolve(
-  releaseAudit ? "artifacts/phase-7/portal" : "docs/evidence/phase-6",
+  published ? "artifacts/phase-8c/public-browser" : releaseAudit ? "artifacts/phase-7/portal" : "docs/evidence/phase-6",
 );
 mkdirSync(proof, { recursive: true });
 let browser;
@@ -207,17 +217,20 @@ try {
   const page = await desktopContext.newPage();
   const faults = [];
   page.on("pageerror", (error) => faults.push(error.message));
+  page.on("console", (event) => {
+    if (event.type() === "error") faults.push(event.text());
+  });
   await page.goto(base);
   await heading(page, "Quality evidence at a glance");
   await page.getByText("Distinct cases executed", { exact: true }).waitFor();
   assert.ok(
     (await page.locator(".metrics").innerText()).includes(
-      String(baseline.totals.uniqueExecuted),
+      String(shown.totals.uniqueExecuted),
     ),
   );
   assert.ok(
     (await page.locator(".metrics").innerText()).includes(
-      String(baseline.totals.executedInstances),
+      String(shown.totals.executedInstances),
     ),
   );
   assert.equal(
@@ -293,11 +306,21 @@ try {
   }
   await audit(page, "desktop executions");
   await page.getByLabel("Environment").selectOption("github-actions");
-  await page
-    .getByText("No hosted GitHub Actions evidence is available.", {
-      exact: true,
-    })
-    .waitFor();
+  if (hostedRegression) {
+    const history = page.locator(".run-history");
+    await history.getByText("Latest successful regression", { exact: false }).waitFor();
+    await history.getByText("Latest completed regression", { exact: false }).waitFor();
+    assert.equal(await history.getByRole("button").count(), hosted.length);
+    const successLink = page.getByRole("link", { name: "GitHub Actions run #" + hostedRegression.context.actions.runId });
+    assert.equal(await successLink.getAttribute("href"), "https://github.com/ayilaaldir/commerceflow-qa-lab/actions/runs/" + hostedRegression.context.actions.runId);
+    for (const failed of hosted.filter((r) => r.kind === "regression" && r.status === "failed")) {
+      await page.getByLabel("Select execution").selectOption(failed.id);
+      await page.getByRole("link", { name: "GitHub Actions run #" + failed.context.actions.runId }).waitFor();
+      await page.locator("code").filter({ hasText: failed.context.commit.slice(0, 12) }).first().waitFor();
+    }
+  } else {
+    await page.getByText("No hosted GitHub Actions evidence is available.", { exact: true }).waitFor();
+  }
 
   await go(page, "Requirements Coverage", "Requirements coverage");
   await page.getByLabel("Risk").selectOption("critical");
@@ -362,6 +385,14 @@ try {
     path: join(proof, "performance-desktop.png"),
     animations: "disabled",
   });
+  const hostedSmoke = hosted.find((r) => r.kind === "performance" && r.scenario === "smoke");
+  if (hostedSmoke) {
+    await page.getByLabel("Execution environment").selectOption("github-actions");
+    await page.getByText("No measured run is available for this workload and environment.", { exact: true }).waitFor();
+    await page.getByLabel("Workload").selectOption("smoke");
+    await page.getByRole("link", { name: "GitHub Actions run #" + hostedSmoke.context.actions.runId }).waitFor();
+    assert.ok((await page.getByRole("region", { name: "Latency percentiles table" }).innerText()).includes(hostedSmoke.metrics.endpointLatencyMs["p(95)"].toFixed(2)));
+  }
 
   await go(page, "Defect Laboratory", "Defect laboratory");
   await page
@@ -375,7 +406,7 @@ try {
   );
   await go(page, "Architecture and CI/CD");
   await page
-    .getByText("No hosted execution records", { exact: true })
+    .getByText(hosted.length ? "Hosted records available" : "No hosted execution records", { exact: true })
     .waitFor();
   await go(page, "Documentation");
   for (const link of await page.locator("main a[download]").all()) {
@@ -497,6 +528,7 @@ try {
     {
       executedAt: new Date().toISOString(),
       browser: browser.version(),
+      target: published ? base : "local static server",
       staticSubpath: prefix,
       desktop: [1440, 1050],
       mobile: [
@@ -515,5 +547,5 @@ try {
   console.log(result);
 } finally {
   await browser?.close();
-  await new Promise((resolve) => server.close(resolve));
+  if (server.listening) await new Promise((resolve) => server.close(resolve));
 }

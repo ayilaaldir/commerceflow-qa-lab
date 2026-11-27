@@ -1,6 +1,7 @@
 import { useState } from "react";
 import type { Evidence, Performance } from "./evidence";
 import {
+  ActionsLink,
   date,
   Empty,
   env,
@@ -116,6 +117,7 @@ function Measurement({ run }: { run: Performance }) {
       <p className="panel-copy">
         <strong>Schedule</strong> · {profile}
       </p>
+      {run.context.actions && <ActionsLink run={run} />}
       {m ? (
         <>
           <div

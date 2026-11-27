@@ -9,7 +9,7 @@ import {
   PackageCheck,
 } from "lucide-react";
 import type { Evidence } from "./evidence";
-import { asset, Empty, env, PageHeading, Panel, Status } from "./ui";
+import { ActionsLink, asset, Empty, PageHeading, Panel, Status } from "./ui";
 
 export function Architecture({ data }: { data?: Evidence }) {
   const hosted =
@@ -127,15 +127,15 @@ export function Architecture({ data }: { data?: Evidence }) {
             </dd>
           </div>
           <div>
-            <dt>Pages deployment</dt>
-            <dd>Local preview</dd>
+            <dt>Portal hosting</dt>
+            <dd>Static GitHub Pages build</dd>
           </div>
         </dl>
         {hosted.length ? (
           <ul className="plain-list">
             {hosted.map((job) => (
               <li key={job.id}>
-                {env(job)} #{job.context.actions?.runId} ·{" "}
+                <ActionsLink run={job} /> ·{" "}
                 <Status value={job.status} />
               </li>
             ))}
