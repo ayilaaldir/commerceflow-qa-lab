@@ -30,12 +30,22 @@ test(
         .getByRole("navigation", { name: "Main", exact: true })
         .getByRole("link", { name: "Shop" })
         .tap();
-      phase = "detail";
+      await expect(shopper).toHaveURL(/\/shop$/);
+      phase = "search";
       const catalog = new CatalogPage(shopper);
       await catalog.search(headphones.name);
+      await expect(catalog.names).toHaveCount(8);
+      phase = "detail";
       await catalog.detail(headphones.name);
+      await expect(shopper).toHaveURL(
+        new URL("/products/" + headphones.id, shopper.url()).href,
+      );
       await expect(
-        shopper.getByRole("heading", { name: headphones.name }),
+        shopper.getByRole("heading", {
+          name: headphones.name,
+          level: 1,
+          exact: true,
+        }),
       ).toBeVisible();
       await fits("detail");
       await shopper
