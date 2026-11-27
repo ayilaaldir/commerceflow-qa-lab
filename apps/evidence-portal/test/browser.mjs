@@ -236,7 +236,10 @@ try {
   assert.equal(
     await page
       .locator(".storefront")
-      .evaluate((img) => img.complete && img.naturalWidth > 0),
+      .evaluate(async (img) => {
+        await img.decode();
+        return img.complete && img.naturalWidth > 0;
+      }),
     true,
   );
   await page.keyboard.press("Tab");

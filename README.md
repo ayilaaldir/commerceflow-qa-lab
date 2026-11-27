@@ -40,6 +40,8 @@ Install k6 OSS, build the API and run `npm.cmd run test:performance:smoke`. Larg
 
 ## Evidence portal
 
+Browse the public evidence portal for reviewed local and hosted executions, requirements coverage, and k6 smoke results. The storefront runs locally. [Live evidence portal](https://ayilaaldir.github.io/commerceflow-qa-lab/)
+
 ```powershell
 npm.cmd run portal:dev
 npm.cmd run portal:build
@@ -49,11 +51,11 @@ The development portal serves at [localhost:4179](http://127.0.0.1:4179/). The s
 
 ## Verified results
 
-The reviewed local baseline records **112 distinct cases, 135 passing ordinary executions, and 20/20 requirements verified within scope**, including 10/10 critical requirements. Browser smoke covers Chromium, Firefox and WebKit. Five k6 workload types and three seeded-defect detections have separate evidence. [Regression results](docs/evidence/phase-3/executions.json) · [Performance results](docs/evidence/phase-4/runs.json) · [Defect evidence](docs/evidence/phase-3/defects.json)
+The reviewed hosted baseline records **112 distinct cases, 135 passing ordinary executions, and 20/20 requirements verified within scope**, including 10/10 critical requirements. Browser smoke covers Chromium, Firefox and WebKit. The evidence archive keeps hosted smoke, local performance workloads and seeded-defect demonstrations separate. [Hosted CI status](https://github.com/ayilaaldir/commerceflow-qa-lab/actions/workflows/functional.yml) · [Local performance results](docs/evidence/phase-4/runs.json) · [Defect evidence](docs/evidence/phase-3/defects.json)
 
 ## Known limitations
 
-Hosted CI and GitHub Pages remain unverified. Accessibility evidence covers representative states. Short loopback workloads provide no production capacity estimate. [Evidence interpretation](docs/advanced-quality.md)
+Accessibility evidence covers representative states. The portal is a reviewed snapshot of selected runs. Short loopback workloads provide no production capacity estimate. [Evidence interpretation](docs/advanced-quality.md)
 
 ## License
 
